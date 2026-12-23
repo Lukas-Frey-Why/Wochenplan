@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vocabulary</title>
+<meta name="robots" content="noindex">
+<link rel="apple-touch-icon" href="vocabulary-icon.png">
+<link rel="icon" href="vocabulary-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Vocabulary">
+<meta name="theme-color" content="#f2f5f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1624" media="(prefers-color-scheme: dark)">
+<style>
+:root{--bg:#f2f5f9;--card:#fff;--ink:#14213d;--mut:#5d6b82;--acc:#1d4e89;--accbg:#dfe9f5;--hl:#ffd166;--line:#d9e0ea;--bad:#a63d2f;--badbg:#f7e1dd;--ok:#2b7a4b;--okbg:#dff1e6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1624;--card:#18223a;--ink:#e8edf6;--mut:#98a5bc;--acc:#8fb8ee;--accbg:#22335a;--hl:#ffd166;--line:#2a3856;--bad:#f0a496;--badbg:#42241f;--ok:#7fd1a0;--okbg:#1b3a2a}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1624;--card:#18223a;--ink:#e8edf6;--mut:#98a5bc;--acc:#8fb8ee;--accbg:#22335a;--hl:#ffd166;--line:#2a3856;--bad:#f0a496;--badbg:#42241f;--ok:#7fd1a0;--okbg:#1b3a2a}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+#app{max-width:640px;margin:0 auto;padding:16px 16px 96px}
+h1{font:700 1.5rem/1.2 Georgia,"Times New Roman",serif;margin:4px 0 12px}
+h2{font:700 1.1rem/1.3 system-ui,sans-serif;margin:20px 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
+.mut{color:var(--mut);font-size:.9rem}
+.word{font:700 1.7rem/1.2 Georgia,serif;margin:2px 0}
+.badge{display:inline-block;background:var(--accbg);color:var(--acc);border-radius:99px;padding:2px 10px;font-size:.8rem;font-weight:600}
+.def{font-size:1.2rem;line-height:1.45;margin:10px 0}
+button{font:inherit;cursor:pointer;border:0;border-radius:10px;padding:12px 16px;background:var(--acc);color:var(--card);font-weight:600}
+button.sec{background:var(--accbg);color:var(--acc)}
+button.bad{background:var(--badbg);color:var(--bad)}
+button.ok{background:var(--okbg);color:var(--ok)}
+button.full{width:100%}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--hl);outline-offset:2px}
+.row{display:flex;gap:10px;margin-top:12px}.row>*{flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 10px}
+.chip{border:1px solid var(--line);border-radius:8px;padding:3px 10px;font-size:.92rem;background:var(--bg)}
+.chip.link{border-color:var(--acc);color:var(--acc);font-weight:600;cursor:pointer}
+.tr{display:block;font-size:.78rem;font-weight:400;color:var(--mut)}
+.lab{font-weight:600;font-size:.88rem;color:var(--mut);margin-top:8px}
+.ex{border-left:4px solid var(--hl);padding:2px 12px;margin:10px 0;font-style:italic}
+textarea,input[type=text]{width:100%;box-sizing:border-box;font:inherit;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+textarea{min-height:84px;resize:vertical}
+.stats{display:flex;gap:10px}.stat{flex:1;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font:700 1.6rem Georgia,serif}
+.item{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.bar{height:6px;background:var(--line);border-radius:9px;overflow:hidden;margin:6px 0}.bar i{display:block;height:100%;background:var(--acc)}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+nav button{flex:1;border-radius:0;background:none;color:var(--mut);padding:14px 4px}
+nav button.on{color:var(--acc);box-shadow:inset 0 3px 0 var(--hl)}
+.dots{display:inline-flex;gap:3px}.dots i{width:8px;height:8px;border-radius:50%;background:var(--line)}.dots i.f{background:var(--acc)}
+.pg{margin:4px 0 14px}.pgt{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.bar.big{height:12px;border-radius:99px}.bar i{transition:width .4s ease}
+.stack{display:flex;height:12px;border-radius:99px;overflow:hidden;gap:2px;margin:8px 0}.stack i{display:block;min-width:0}
+.s0{background:var(--line)}.s1{background:var(--hl)}.s2{background:#7ea6d6}.s3{background:var(--acc)}
+.leg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.82rem;color:var(--mut)}.leg b{color:var(--ink)}
+.wk{display:flex;gap:8px;margin-top:4px}.wd{flex:1;text-align:center;font-size:.75rem;color:var(--mut)}.wb{height:44px;display:flex;align-items:flex-end;background:var(--bg);border-radius:6px;overflow:hidden;margin-bottom:2px}.wb i{display:block;width:100%;background:var(--acc);opacity:.45}.wb i.hit{opacity:1}
+input.gap{width:9.5rem;display:inline-block;padding:4px 8px;margin:0 4px}select{font:inherit;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}.good{color:var(--ok)}.wrong{color:var(--bad)}.res{font-size:.9rem;margin-top:4px;font-weight:600}
+.mg{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;text-align:center;margin-top:8px}.mh{font-size:.72rem;color:var(--mut)}.mc{aspect-ratio:1;display:flex;align-items:center;justify-content:center;border-radius:8px;font-size:.85rem;background:var(--bg);cursor:pointer}.mc.part{background:var(--accbg);color:var(--acc)}.mc.ok{background:var(--ok);color:var(--card);font-weight:600}.mc.td{box-shadow:0 0 0 2px var(--acc)}.mc.sel{outline:2px solid var(--ink);outline-offset:1px}.calh{display:flex;justify-content:space-between;align-items:center;font-weight:600}.calh button.nv{background:none;color:var(--ink);font-size:1.4rem;padding:0 12px}.gd{margin-top:12px;padding-top:12px;border-top:1px solid var(--line);font-size:.92rem}
+.dr h2{margin-top:12px}
+.sy{display:flex;align-items:baseline;gap:8px;margin:-6px 0 14px}.sy i{flex:none;width:8px;height:8px;border-radius:50%;background:var(--mut)}.sy i.ok{background:var(--ok)}.sy i.go{background:var(--hl)}.sy i.no{background:var(--bad)}.card .sy{margin:10px 0 0}
+@media (min-width:860px){#app:has(.dg){max-width:1120px}.dg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}.dg .mc{aspect-ratio:auto;height:42px}.dg{zoom:1.2}}
+label.btn{position:relative;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:600;border-radius:10px;padding:12px 16px;cursor:pointer;background:var(--accbg);color:var(--acc);overflow:hidden}label.btn input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}details{margin-top:14px}summary{cursor:pointer}
+</style></head><body>
+<div id="app"></div>
+<nav id="nav"></nav>
+<script>
+const BASE=[
+{w:"take sth with a pinch of salt",t:"idiom",ipa:"/teɪk wɪð ə pɪntʃ əv sɔːlt/",de:"etw. mit Vorsicht genießen",d:"to not fully believe something because it may not be completely true",ex:"My uncle tends to exaggerate, so I take his stories with a pinch of salt.",syn:["be sceptical about","doubt"],ant:["swallow sth whole","believe every word"],rel:["reliable","exaggerate"],fam:[],col:["take it with a pinch of salt","take what sb says with a pinch of salt"],reg:"neutral bis informell"},
+{w:"be paid peanuts",t:"idiom",ipa:"/biː peɪd ˈpiːnʌts/",de:"einen Hungerlohn bekommen",d:"to be paid very little for doing a job",ex:"I work as an intern, and I am being paid peanuts for my work.",syn:["a pittance","be underpaid"],ant:["earn a fortune","be overpaid"],rel:[],fam:["pay","payment","underpaid"],col:["be paid peanuts for sth"],reg:"informell"},
+{w:"spill the beans",t:"idiom",ipa:"/spɪl ðə biːnz/",de:"ein Geheimnis ausplaudern",d:"to reveal secret information unintentionally or indiscreetly",ex:"Just don’t spill the beans and ruin the surprise!",syn:["let the cat out of the bag"],ant:["keep sth under your hat","keep it a secret"],rel:["no use crying over spilled milk","indiscreetly","ruin"],fam:[],col:["spill the beans about sth","spill the beans to sb"],reg:"informell"},
+{w:"no use crying over spilled milk",t:"idiom",ipa:"/nəʊ juːz ˈkraɪɪŋ ˈəʊvə spɪld mɪlk/",de:"Es hat keinen Sinn, dem Vergangenen nachzutrauern",d:"it does not make sense to worry about something bad that has already happened because it cannot be changed",ex:"There is no use crying over spilled milk. He lost all the money, and there is nothing we can do about it.",syn:["what is done is done","let bygones be bygones"],ant:["dwell on the past"],rel:["spill the beans","upset"],fam:[],col:["there is no use crying over spilled milk"],reg:"neutral, Sprichwort"},
+{w:"cut down on",t:"phrasal verb",ipa:"/kʌt daʊn ɒn/",de:"etw. reduzieren, einschränken",d:"to reduce your consumption of a particular food or drink",ex:"My doctor told me to cut down on fast food.",syn:["cut back on","reduce"],ant:["increase","eat more of"],rel:["cut out"],fam:[],col:["cut down on sugar / salt / meat / smoking"],reg:"neutral"},
+{w:"go off",t:"phrasal verb",ipa:"/gəʊ ɒf/",de:"schlecht werden, verderben",d:"to become old and unsafe to eat",ex:"Don’t use that milk! It has been in the fridge for ages and has definitely gone off.",syn:["spoil","turn bad"],ant:["stay fresh","keep"],rel:["ages"],fam:[],col:["milk / meat / fish goes off"],reg:"neutral. Achtung, Polysemie: auch „losgehen“ (alarm, bomb, gun go off)"},
+{w:"pick at",t:"phrasal verb",ipa:"/pɪk æt/",de:"im Essen herumstochern",d:"to only eat a small amount of food because you have no appetite",ex:"She just picks at her food and leaves everything.",syn:["nibble at","toy with"],ant:["dig in","tuck in"],rel:["pick on","pick up"],fam:[],col:["pick at your food / dinner"],reg:"neutral. Nicht verwechseln mit pick on (schikanieren)"},
+{w:"dig in",t:"phrasal verb",ipa:"/dɪg ɪn/",de:"reinhauen, kräftig zulangen",d:"to begin eating a meal with enthusiasm",ex:"Don’t wait for the food to get cold, everyone. Please, dig in!",syn:["tuck in"],ant:["pick at"],rel:["enthusiasm"],fam:[],col:["Dig in!"],reg:"informell"},
+{w:"enthusiasm",t:"noun",ipa:"/ɪnˈθjuːziæzəm/",de:"Begeisterung",d:"a strong feeling of excitement and interest in something",ex:"She started eating with great enthusiasm.",syn:["eagerness","passion"],ant:["apathy","indifference"],rel:["dig in"],fam:["enthusiastic","enthusiastically","enthusiast"],col:["with enthusiasm","show enthusiasm for sth"],reg:"neutral"},
+{w:"upset",t:"adjective",ipa:"/ʌpˈset/",de:"aufgebracht, bestürzt",d:"unhappy, worried or disappointed because of something that has happened",ex:"Getting upset won’t fix my phone.",syn:["distressed","unhappy"],ant:["calm","content"],rel:["no use crying over spilled milk"],fam:["upset (v)","upsetting"],col:["get upset about sth","be upset with sb"],reg:"neutral. Achtung: upset, upset, upset (unregelmäßig)"},
+{w:"ages",t:"noun (informal)",ipa:"/ˈeɪdʒɪz/",de:"eine Ewigkeit",d:"a very long time",ex:"The milk has been in the fridge for ages.",syn:["a long time","forever"],ant:["a moment","a second"],rel:["go off"],fam:["age"],col:["for ages","it takes ages","ages ago"],reg:"informell"},
+{w:"reliable",t:"adjective",ipa:"/rɪˈlaɪəbl/",de:"zuverlässig",d:"able to be trusted or believed because it works or happens well",ex:"Social media is not a very reliable source.",syn:["dependable","trustworthy"],ant:["unreliable"],rel:["take sth with a pinch of salt"],fam:["rely on","reliability","reliably","unreliable"],col:["a reliable source / friend / car"],reg:"neutral"},
+{w:"ruin",t:"verb",ipa:"/ˈruːɪn/",de:"ruinieren, verderben",d:"to spoil or destroy something completely",ex:"Don’t spill the beans and ruin the surprise!",syn:["spoil","wreck","destroy"],ant:["improve","save"],rel:["spill the beans"],fam:["ruin (n)","ruined"],col:["ruin the surprise / the evening / your chances"],reg:"neutral"},
+{w:"indiscreetly",t:"adverb",ipa:"/ˌɪndɪˈskriːtli/",de:"unbedacht, taktlos",d:"in a way that shows a lack of care about keeping secrets or being polite",ex:"He revealed the plan indiscreetly.",syn:["carelessly","tactlessly"],ant:["discreetly"],rel:["spill the beans"],fam:["indiscreet","indiscretion","discreet","discreetly"],col:["act / speak indiscreetly"],reg:"formell"}
+];
+BASE.push(
+{"w": "(be) in hot water", "t": "idiom", "ipa": "/biː ɪn hɒt ˈwɔːtə/", "de": "in Schwierigkeiten stecken, in der Patsche sitzen", "d": "to be in trouble with somebody because of something bad you have done", "ex": "I can't believe you crashed your car! When your parents return home, you're going to be in hot water!", "syn": ["be in trouble", "be in the doghouse"], "ant": ["be off the hook", "be in the clear"], "rel": ["trouble"], "fam": [], "col": ["land in hot water", "get into hot water"], "reg": "informell", "unit": 2},
+{"w": "the pot calling the kettle black", "t": "idiom", "ipa": "/ðə pɒt ˈkɔːlɪŋ ðə ˈketl blæk/", "de": "Wer im Glashaus sitzt, sollte nicht mit Steinen werfen", "d": "used when someone criticises another person for something they do themselves", "ex": "He called me messy? That's the pot calling the kettle black!", "syn": ["double standards"], "ant": [], "rel": ["hypocrite", "criticise"], "fam": [], "col": ["a case of the pot calling the kettle black"], "reg": "informell", "unit": 2},
+{"w": "drink like a fish", "t": "idiom", "ipa": "/drɪŋk laɪk ə fɪʃ/", "de": "wie ein Loch saufen", "d": "to drink a lot of alcohol, regularly", "ex": "Did you see her drink an entire bottle of wine last night? When she's upset, she drinks like a fish.", "syn": ["drink heavily", "booze"], "ant": ["be teetotal", "stay sober"], "rel": ["hangover", "thirsty"], "fam": ["drink", "drinker", "drunk"], "col": ["drink like a fish at parties"], "reg": "informell", "unit": 2},
+{"w": "raise a glass to sb", "t": "expression", "ipa": "/reɪz ə ɡlɑːs tuː/", "de": "das Glas auf jdn. erheben, einen Toast auf jdn. ausbringen", "d": "to give a speech in honour of somebody and drink to their health", "ex": "Let us all raise a glass to the happy couple and wish them a wonderful wedding day.", "syn": ["toast sb", "propose a toast to sb"], "ant": [], "rel": ["speech"], "fam": ["glass"], "col": ["raise a glass to the bride and groom"], "reg": "neutral bis formell", "unit": 2},
+{"w": "drink up", "t": "phrasal verb", "ipa": "/drɪŋk ʌp/", "de": "austrinken", "d": "to quickly consume the rest of a drink", "ex": "We've got another five minutes before the pub closes, so we should drink up.", "syn": ["finish your drink", "down"], "ant": [], "rel": ["knock back", "fill up"], "fam": ["drink"], "col": ["drink up, please", "drink up before the pub closes"], "reg": "neutral", "unit": 2},
+{"w": "water down", "t": "phrasal verb", "ipa": "/ˈwɔːtə daʊn/", "de": "verdünnen, (fig.) abschwächen", "d": "to dilute a liquid by adding more water to it", "ex": "It may be a cheap bar, but they water down the beer to compensate.", "syn": ["dilute", "thin"], "ant": ["concentrate"], "rel": ["strong"], "fam": ["water", "watery"], "col": ["water down a drink", "water down a proposal"], "reg": "neutral", "unit": 2},
+{"w": "knock back", "t": "phrasal verb", "ipa": "/nɒk bæk/", "de": "hinunterkippen", "d": "to take a small amount of an alcoholic drink all at once", "ex": "After the accident, James knocked back three whiskeys to calm his nerves.", "syn": ["down", "neck"], "ant": ["sip"], "rel": ["drink up"], "fam": [], "col": ["knock back a shot", "knock back a whiskey"], "reg": "informell", "unit": 2},
+{"w": "fill up", "t": "phrasal verb", "ipa": "/fɪl ʌp/", "de": "auffüllen, nachfüllen", "d": "to add liquid to a space or container to make it full", "ex": "Could you fill up my glass with orange juice while you're in the kitchen?", "syn": ["top up", "refill"], "ant": ["empty"], "rel": ["drink up"], "fam": ["full", "refill"], "col": ["fill up a glass", "fill up the tank"], "reg": "neutral", "unit": 2},
+{"w": "hangover", "t": "noun", "ipa": "/ˈhæŋəʊvə/", "de": "Kater", "d": "the unpleasant feeling you have the day after drinking too much alcohol", "ex": "Last night was New Year's Eve, and I woke up with a terrible hangover.", "syn": ["the morning after"], "ant": ["be sober"], "rel": ["thirsty", "drink like a fish"], "fam": [], "col": ["have a hangover", "a terrible hangover", "cure a hangover"], "reg": "neutral", "unit": 2},
+{"w": "thirsty", "t": "adjective", "ipa": "/ˈθɜːsti/", "de": "durstig", "d": "wanting or needing to drink something", "ex": "My glass of water is empty, but I'm still thirsty.", "syn": ["parched"], "ant": ["quenched"], "rel": ["drink up", "fill up"], "fam": ["thirst"], "col": ["feel thirsty", "thirsty work"], "reg": "neutral", "unit": 2},
+{"w": "speech", "t": "noun", "ipa": "/spiːtʃ/", "de": "Rede, Ansprache", "d": "a formal talk given to an audience", "ex": "The best man gave a funny speech at the wedding.", "syn": ["address", "talk"], "ant": ["silence"], "rel": ["raise a glass to sb"], "fam": ["speak", "speaker"], "col": ["give a speech", "make a speech", "a wedding speech"], "reg": "neutral", "unit": 2},
+{"w": "hypocrite", "t": "noun", "ipa": "/ˈhɪpəkrɪt/", "de": "Heuchler/in, Scheinheilige/r", "d": "a person who criticises others for something they do themselves", "ex": "He's such a hypocrite: he lectures us about recycling but never does it himself.", "syn": ["two-faced person"], "ant": ["honest person"], "rel": ["the pot calling the kettle black"], "fam": ["hypocrisy", "hypocritical"], "col": ["a complete hypocrite", "call sb a hypocrite"], "reg": "neutral", "unit": 2},
+{"w": "(be) a picture of health", "t": "idiom", "ipa": "/ə ˈpɪktʃər əv helθ/", "de": "vor Gesundheit strotzen", "d": "to look especially healthy, robust, or full of vitality", "ex": "She has smoked forty cigarettes a day for her entire life, but amazingly, she is a picture of health.", "syn": ["be in the pink", "glow with health"], "ant": ["look ill", "look run down"], "rel": ["vitality", "healthy"], "fam": ["health", "healthy"], "col": ["look a picture of health", "the picture of health"], "reg": "neutral", "unit": 3},
+{"w": "(be) back on (one's) feet", "t": "idiom", "ipa": "/bæk ɒn fiːt/", "de": "wieder auf den Beinen sein", "d": "to recover and return to your normal life with full energy after an illness", "ex": "Thankfully, Jimmy is back on his feet after a terrible case of gastroenteritis.", "syn": ["recover", "be up and about"], "ant": ["be laid up", "be bedridden"], "rel": ["get over (sth)", "sickness"], "fam": [], "col": ["get back on your feet", "back on your feet again"], "reg": "neutral", "unit": 3},
+{"w": "a bitter pill to swallow", "t": "idiom", "ipa": "/ə ˈbɪtə pɪl tə ˈswɒləʊ/", "de": "eine bittere Pille", "d": "an unpleasant situation that must be accepted", "ex": "Losing all his money at the casino was a bitter pill to swallow, but he was aware of the risks.", "syn": ["a hard blow", "a tough pill to swallow"], "ant": ["a blessing", "good news"], "rel": ["unpleasant", "risk"], "fam": [], "col": ["be a bitter pill to swallow", "find it a bitter pill to swallow"], "reg": "neutral", "unit": 3},
+{"w": "get a taste of (one's) own medicine", "t": "idiom", "ipa": "/ɡet ə teɪst əv əʊn ˈmedsɪn/", "de": "die eigene Medizin zu schmecken bekommen", "d": "to receive the same bad treatment that you have given to another person", "ex": "The movie is about a thief who gets a taste of his own medicine when his car is stolen.", "syn": ["be paid back in your own coin", "reap what you sow"], "ant": ["get off scot-free"], "rel": ["the pot calling the kettle black"], "fam": ["medicine"], "col": ["give sb a taste of their own medicine", "finally get a taste of your own medicine"], "reg": "informell", "unit": 3},
+{"w": "get over (sth)", "t": "phrasal verb", "ipa": "/ɡet ˈəʊvə/", "de": "etw. überwinden, sich von etw. erholen", "d": "to overcome an illness or accident", "ex": "It took me weeks to get over salmonella; I lost 5 kilos in weight.", "syn": ["recover from", "shake off"], "ant": ["come down with", "succumb to"], "rel": ["overcome", "be back on your feet"], "fam": [], "col": ["get over a cold", "get over an illness", "get over a shock"], "reg": "neutral", "unit": 3},
+{"w": "fight off (sth)", "t": "phrasal verb", "ipa": "/faɪt ɒf/", "de": "etw. abwehren, gegen etw. ankämpfen", "d": "to resist an illness so that you don't become ill", "ex": "I'm hoping my immune system will fight off this virus, as I'm going on holiday tomorrow.", "syn": ["resist", "ward off"], "ant": ["come down with", "catch"], "rel": ["get over (sth)"], "fam": ["fight", "fighter"], "col": ["fight off a cold", "fight off an infection", "fight off a virus"], "reg": "neutral", "unit": 3},
+{"w": "break out in", "t": "phrasal verb", "ipa": "/breɪk aʊt ɪn/", "de": "einen Ausschlag bekommen, sich mit etw. bedecken", "d": "to become covered in acne, spots, or a rash", "ex": "She had an allergic reaction and broke out in a rash all over her body.", "syn": ["develop a rash"], "ant": ["clear up"], "rel": ["rash"], "fam": ["outbreak"], "col": ["break out in a rash", "break out in spots", "break out in a sweat"], "reg": "neutral", "unit": 3},
+{"w": "come down with", "t": "phrasal verb", "ipa": "/kʌm daʊn wɪð/", "de": "sich etw. einfangen, an etw. erkranken", "d": "to contract an illness or virus and get sick as a result", "ex": "He came down with a virus during his first week at university and missed the welcome party.", "syn": ["catch", "contract"], "ant": ["get over (sth)", "fight off (sth)"], "rel": ["sickness", "miss"], "fam": [], "col": ["come down with a cold", "come down with the flu", "come down with a virus"], "reg": "neutral", "unit": 3},
+{"w": "overcome", "t": "verb", "ipa": "/ˌəʊvəˈkʌm/", "de": "überwinden, bezwingen", "d": "to successfully deal with a problem, difficulty or illness", "ex": "She overcame her fear of flying after taking a course.", "syn": ["conquer", "get over"], "ant": ["give in to", "succumb to"], "rel": ["get over (sth)", "fight off (sth)"], "fam": ["overcame", "overcome (pp)"], "col": ["overcome a difficulty", "overcome an obstacle", "overcome an illness"], "reg": "neutral", "unit": 3},
+{"w": "rash", "t": "noun", "ipa": "/ræʃ/", "de": "Hautausschlag", "d": "an area of red spots on the skin, often itchy, caused by an illness or allergy", "ex": "The new soap gave me a rash on my hands.", "syn": ["skin irritation", "spots"], "ant": [], "rel": ["break out in", "allergic reaction"], "fam": [], "col": ["develop a rash", "an itchy rash", "a rash on your skin"], "reg": "neutral", "unit": 3},
+{"w": "sickness", "t": "noun", "ipa": "/ˈsɪknəs/", "de": "Krankheit, Übelkeit", "d": "the state of being ill, or a particular illness", "ex": "Many employees took time off work because of sickness.", "syn": ["illness", "disease"], "ant": ["health"], "rel": ["come down with", "get over (sth)"], "fam": ["sick", "sicken"], "col": ["suffer from sickness", "sickness absence", "morning sickness"], "reg": "neutral", "unit": 3},
+{"w": "miss", "t": "verb", "ipa": "/mɪs/", "de": "verpassen", "d": "to fail to attend or take part in something", "ex": "He was ill and missed the welcome party.", "syn": ["skip", "not make it to"], "ant": ["attend", "catch"], "rel": ["come down with"], "fam": ["missing", "missed"], "col": ["miss a lesson", "miss the bus", "miss an opportunity"], "reg": "neutral", "unit": 3},
+{"w": "unpleasant", "t": "adjective", "ipa": "/ʌnˈpleznt/", "de": "unangenehm", "d": "not enjoyable or nice", "ex": "Losing his job was a very unpleasant experience.", "syn": ["disagreeable", "nasty"], "ant": ["pleasant", "enjoyable"], "rel": ["a bitter pill to swallow"], "fam": ["pleasant", "pleasantly", "unpleasantly"], "col": ["an unpleasant surprise", "an unpleasant smell", "unpleasant experience"], "reg": "neutral", "unit": 3},
+{"w": "risk", "t": "noun", "ipa": "/rɪsk/", "de": "Risiko", "d": "the possibility that something bad or unpleasant will happen", "ex": "Gambling is fun, but you have to accept the risk of losing money.", "syn": ["danger", "hazard"], "ant": ["safety", "certainty"], "rel": ["a bitter pill to swallow"], "fam": ["risky", "risk (v)"], "col": ["take a risk", "run the risk of", "at risk", "a high risk"], "reg": "neutral", "unit": 3}
+);
+const DAY=864e5,IV=[0,1,2,4,8,16];
+const TR={"be sceptical about":"skeptisch gegenüber sein","doubt":"bezweifeln","swallow sth whole":"etw. unkritisch glauben","believe every word":"jedes Wort glauben","a pittance":"ein Hungerlohn","be underpaid":"unterbezahlt sein","earn a fortune":"ein Vermögen verdienen","be overpaid":"überbezahlt sein","let the cat out of the bag":"die Katze aus dem Sack lassen","keep sth under your hat":"etw. für sich behalten","keep it a secret":"es geheim halten","what is done is done":"was geschehen ist, ist geschehen","let bygones be bygones":"Vergangenes ruhen lassen","dwell on the past":"der Vergangenheit nachhängen","cut back on":"etw. einschränken","reduce":"reduzieren","increase":"erhöhen, steigern","eat more of":"mehr davon essen","spoil":"verderben","turn bad":"schlecht werden","stay fresh":"frisch bleiben","keep":"sich halten (Essen)","nibble at":"knabbern an","toy with":"herumstochern in","tuck in":"zulangen, reinhauen","eagerness":"Eifer","passion":"Leidenschaft","apathy":"Teilnahmslosigkeit","indifference":"Gleichgültigkeit","distressed":"bestürzt, verzweifelt","unhappy":"unglücklich","calm":"ruhig","content":"zufrieden","a long time":"eine lange Zeit","forever":"für immer","a moment":"ein Moment","a second":"eine Sekunde","dependable":"verlässlich","trustworthy":"vertrauenswürdig","unreliable":"unzuverlässig","wreck":"zerstören, ruinieren","destroy":"zerstören","improve":"verbessern","save":"retten","carelessly":"nachlässig","tactlessly":"taktlos","discreetly":"diskret","cut out":"etw. ganz weglassen","pick on":"schikanieren","pick up":"aufheben, abholen","exaggerate":"übertreiben","pay":"bezahlen","payment":"Bezahlung","underpaid":"unterbezahlt","enthusiastic":"begeistert","enthusiastically":"begeistert (Adverb)","enthusiast":"Fan, Enthusiast","upset (v)":"aufregen, verärgern","upsetting":"aufwühlend","age":"Alter","rely on":"sich verlassen auf","reliability":"Zuverlässigkeit","reliably":"zuverlässig (Adverb)","ruin (n)":"Ruin, Untergang","ruined":"ruiniert","indiscreet":"indiskret","indiscretion":"Indiskretion, Taktlosigkeit","discreet":"diskret"};
+const TR2={"be in trouble": "in Schwierigkeiten sein", "be in the doghouse": "in Ungnade sein, Ärger haben", "be off the hook": "aus dem Schneider sein", "be in the clear": "aus dem Schneider sein, nichts zu befürchten haben", "trouble": "Ärger, Schwierigkeiten", "land in hot water": "in Schwierigkeiten geraten", "get into hot water": "in Teufels Küche kommen", "double standards": "Doppelmoral", "criticise": "kritisieren", "a case of the pot calling the kettle black": "ein Fall von „Wer im Glashaus sitzt …“", "drink heavily": "viel trinken", "booze": "saufen, zechen", "be teetotal": "abstinent sein, keinen Alkohol trinken", "stay sober": "nüchtern bleiben", "drink": "trinken", "drinker": "Trinker/in", "drunk": "betrunken", "drink like a fish at parties": "auf Partys wie ein Loch saufen", "toast sb": "auf jdn. anstoßen", "propose a toast to sb": "einen Toast auf jdn. ausbringen", "glass": "Glas", "raise a glass to the bride and groom": "das Glas auf Braut und Bräutigam erheben", "finish your drink": "austrinken", "down": "runterkippen", "drink up, please": "Bitte austrinken", "drink up before the pub closes": "austrinken, bevor der Pub schließt", "dilute": "verdünnen", "thin": "verdünnen, strecken", "concentrate": "konzentrieren, eindicken", "strong": "stark", "water": "Wasser", "watery": "wässrig", "water down a drink": "ein Getränk verdünnen", "water down a proposal": "einen Vorschlag abschwächen", "neck": "runterkippen", "sip": "nippen", "knock back a shot": "einen Shot hinunterkippen", "knock back a whiskey": "einen Whiskey hinunterkippen", "top up": "nachfüllen, auffüllen", "refill": "nachfüllen", "empty": "leeren, leer", "full": "voll", "fill up a glass": "ein Glas auffüllen", "fill up the tank": "volltanken", "the morning after": "der Morgen danach", "be sober": "nüchtern sein", "have a hangover": "einen Kater haben", "a terrible hangover": "ein schrecklicher Kater", "cure a hangover": "einen Kater kurieren", "parched": "völlig ausgedörrt, sehr durstig", "quenched": "gestillt", "thirst": "Durst", "feel thirsty": "Durst haben", "thirsty work": "durstig machende Arbeit", "address": "Ansprache", "talk": "Vortrag, Rede", "silence": "Stille, Schweigen", "speak": "sprechen", "speaker": "Redner/in, Sprecher/in", "give a speech": "eine Rede halten", "make a speech": "eine Rede halten", "a wedding speech": "eine Hochzeitsrede", "two-faced person": "falscher Mensch, Heuchler/in", "honest person": "ehrlicher Mensch", "hypocrisy": "Heuchelei", "hypocritical": "scheinheilig", "a complete hypocrite": "ein kompletter Heuchler", "call sb a hypocrite": "jdn. einen Heuchler nennen", "be in the pink": "kerngesund sein", "glow with health": "vor Gesundheit strahlen", "look ill": "krank aussehen", "look run down": "abgekämpft aussehen", "vitality": "Vitalität, Lebenskraft", "healthy": "gesund", "health": "Gesundheit", "look a picture of health": "kerngesund aussehen", "the picture of health": "die Gesundheit in Person", "recover": "sich erholen", "be up and about": "wieder auf den Beinen sein", "be laid up": "bettlägerig sein, außer Gefecht sein", "be bedridden": "bettlägerig sein", "be back on your feet": "wieder auf den Beinen sein", "get back on your feet": "wieder auf die Beine kommen", "back on your feet again": "wieder auf den Beinen", "a hard blow": "ein harter Schlag", "a tough pill to swallow": "eine schwer zu schluckende Pille", "a blessing": "ein Segen", "good news": "gute Nachrichten", "be a bitter pill to swallow": "eine bittere Pille sein", "find it a bitter pill to swallow": "es als bittere Pille empfinden", "be paid back in your own coin": "mit gleicher Münze heimgezahlt bekommen", "reap what you sow": "ernten, was man sät", "get off scot-free": "ungeschoren davonkommen", "medicine": "Medizin", "give sb a taste of their own medicine": "jdm. die eigene Medizin zu schmecken geben", "finally get a taste of your own medicine": "endlich die eigene Medizin zu schmecken bekommen", "recover from": "sich erholen von", "shake off": "abschütteln", "succumb to": "erliegen", "overcome": "überwinden", "get over": "überwinden, sich erholen", "get over a cold": "eine Erkältung überstehen", "get over an illness": "eine Krankheit überwinden", "get over a shock": "einen Schock verkraften", "resist": "widerstehen, abwehren", "ward off": "abwehren", "catch": "sich einfangen, erwischen", "fight": "kämpfen", "fighter": "Kämpfer/in", "fight off a cold": "eine Erkältung abwehren", "fight off an infection": "eine Infektion abwehren", "fight off a virus": "ein Virus abwehren", "develop a rash": "einen Ausschlag bekommen", "clear up": "abheilen, sich bessern", "outbreak": "Ausbruch", "break out in a rash": "einen Ausschlag bekommen", "break out in spots": "Pickel bekommen", "break out in a sweat": "ins Schwitzen geraten", "allergic reaction": "allergische Reaktion", "contract": "sich zuziehen", "come down with a cold": "sich eine Erkältung einfangen", "come down with the flu": "die Grippe bekommen", "come down with a virus": "sich ein Virus einfangen", "conquer": "besiegen", "give in to": "nachgeben", "overcame": "überwand", "overcome (pp)": "überwunden", "overcome a difficulty": "eine Schwierigkeit überwinden", "overcome an obstacle": "ein Hindernis überwinden", "overcome an illness": "eine Krankheit überwinden", "skin irritation": "Hautreizung", "spots": "Pickel, Flecken", "an itchy rash": "ein juckender Ausschlag", "a rash on your skin": "ein Hautausschlag", "illness": "Krankheit", "disease": "Krankheit", "sick": "krank", "sicken": "krank machen, anwidern", "suffer from sickness": "unter Krankheit leiden", "sickness absence": "krankheitsbedingte Abwesenheit", "morning sickness": "Schwangerschaftsübelkeit", "skip": "auslassen, schwänzen", "not make it to": "es nicht schaffen zu", "attend": "teilnehmen", "missing": "fehlend", "missed": "verpasst", "miss a lesson": "eine Stunde verpassen", "miss the bus": "den Bus verpassen", "miss an opportunity": "eine Gelegenheit verpassen", "disagreeable": "unangenehm", "nasty": "fies, unangenehm", "pleasant": "angenehm", "enjoyable": "erfreulich", "pleasantly": "angenehm (Adverb)", "unpleasantly": "unangenehm (Adverb)", "an unpleasant surprise": "eine unangenehme Überraschung", "an unpleasant smell": "ein unangenehmer Geruch", "unpleasant experience": "unangenehme Erfahrung", "danger": "Gefahr", "hazard": "Gefahr, Risiko", "safety": "Sicherheit", "certainty": "Gewissheit", "risky": "riskant", "risk (v)": "riskieren", "take a risk": "ein Risiko eingehen", "run the risk of": "Gefahr laufen", "at risk": "gefährdet", "a high risk": "ein hohes Risiko"};Object.keys(TR2).forEach(k=>{if(!TR[k])TR[k]=TR2[k]});
+let S={words:[],prog:{},own:{},unit:{}},tab="learn",sess=null,open=null,msg="",bmsg="";
+const $=s=>document.querySelector(s);let cmo=null,cdk=null;
+const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const slug=w=>w.toLowerCase().replace(/[^a-z0-9äöüß]+/g,"-");
+BASE.forEach(b=>{b.id=slug(b.w);b.unit=b.unit||1});
+// Kennung dieses Geräts: Jedes Gerät zählt seine Abrufe pro Tag selbst, die Summe steht in S.st.days.
+const DEV=(()=>{let d="";try{d=localStorage.getItem("ml-geraet")||""}catch(e){}
+ if(!/^g[a-z0-9]+$/.test(d)){d="g"+Math.random().toString(36).slice(2,8)+"x";try{localStorage.setItem("ml-geraet",d)}catch(e){}}return d})();
+const tot=v=>Object.keys(v).reduce((a,g)=>a+(+v[g]||0),0);
+// Bringt einen Stand (auch ältere Backups) in die jetzige Form. Tage ohne Gerätezähler laufen unter "alt".
+function fix(o){if(!Array.isArray(o.words))o.words=[];o.prog=o.prog||{};o.own=o.own||{};o.ownT=o.ownT||{};o.st=o.st||{};o.st.days=o.st.days||{};o.st.dv=o.st.dv||{};
+ for(const d in o.st.days){const v=o.st.dv[d]=o.st.dv[d]||{},m=(+o.st.days[d]||0)-tot(v);if(m>0)v.alt=(v.alt||0)+m}
+ return o}
+function load(){try{const r=localStorage.getItem("ml-v1"),o=r?JSON.parse(r):null;if(o&&typeof o==="object"){S=o;if(!localStorage.getItem("ml-v1-vor-abgleich"))localStorage.setItem("ml-v1-vor-abgleich",r)}}catch(e){}
+ fix(S);BASE.forEach(b=>{if(!byId(b.id))S.words.push(b)})}
+function keep(){try{localStorage.setItem("ml-v1",JSON.stringify(S))}catch(e){}}
+function save(ms){keep();soon(ms||400)}
+function bump(n){const d=dk(Date.now()),v=S.st.dv[d]=S.st.dv[d]||{};v[DEV]=(v[DEV]||0)+n;S.st.days[d]=tot(v)}
+const byId=id=>S.words.find(x=>x.id===id);
+const dk=t=>{const x=new Date(t);return x.getFullYear()+"-"+(x.getMonth()+1)+"-"+x.getDate()},GOAL=10;
+const cnt=t=>(S.st&&S.st.days&&S.st.days[dk(t)])||0;
+function streak(){let n=0,t=Date.now();if(!cnt(t))t-=DAY;while(cnt(t)>0){n++;t-=DAY}return n}
+const CZ={'take-sth-with-a-pinch-of-salt':[['My brother says he can run a marathon without training, but I ___.','take it with a pinch of salt|take that with a pinch of salt|take him with a pinch of salt']],
+'be-paid-peanuts':[['Nobody wants this job anymore. The workers ___, and the hours are terrible.','are paid peanuts|are being paid peanuts']],
+'spill-the-beans':[['Please don’t ___ about the party. It is meant to be a surprise.','spill the beans'],['Somebody ___ about the new job before the boss had announced it.','spilled the beans|spilt the beans']],
+'no-use-crying-over-spilled-milk':[['I know you failed the exam, but ___. Let us plan how to prepare for the next one.','there is no use crying over spilled milk|there’s no use crying over spilled milk|it’s no use crying over spilled milk|no use crying over spilled milk']],
+'cut-down-on':[['My dentist advised me to ___ sweets.','cut down on']],
+'go-off':[['The yoghurt smells strange. I think it has ___.','gone off']],
+'pick-at':[['After the argument, she lost her appetite and only ___ her salad.','picked at']],
+'dig-in':[['The soup is hot and the bread is fresh. Everybody, ___!','dig in']],
+'enthusiasm':[['The students showed great ___ for the project.','enthusiasm']],
+'upset':[['He was ___ when he heard that his flight had been cancelled.','upset']],
+'ages':[['I have not seen my cousin for ___.','ages']],
+'reliable':[['I need a ___ car because I drive to work every day.','reliable']],
+'ruin':[['Do not ___ the surprise by telling her!','ruin']],
+'indiscreetly':[['He ___ mentioned the secret at the dinner table in front of everyone.','indiscreetly']]};
+const SC={'take-sth-with-a-pinch-of-salt':['A friend claims he met a famous actor at the supermarket, but he often makes up stories.','You should take it with a pinch of salt.'],
+'be-paid-peanuts':['You work full time as a trainee, but your salary barely covers your rent.','You are paid peanuts.'],
+'spill-the-beans':['You promised to keep the surprise party secret, but you told the birthday girl about it.','You spilled the beans.'],
+'no-use-crying-over-spilled-milk':['You missed the last bus, and your friend tells you to stop complaining about it.','There is no use crying over spilled milk.'],
+'cut-down-on':['Your doctor says you eat too much sugar.','You need to cut down on sweets.'],
+'go-off':['You find a carton of milk at the back of the fridge from three weeks ago.','It has gone off.'],
+'pick-at':['Your little brother is not hungry and only moves the rice around his plate.','He is picking at his food.'],
+'dig-in':['The host puts a big pizza on the table, and everybody is hungry.','Dig in!']};
+let ex=null;
+const norm=s=>String(s).toLowerCase().replace(/[’‘']/g,'').replace(/[.!?,;]/g,'').split(' ').filter(Boolean).join(' ');
+const shuf=a=>a.slice().sort(()=>Math.random()-.5);
+const ea=s=>esc(s).replace(/'/g,'&#39;');
+function pool(k){const r=[];S.words.forEach(x=>{const a=k==='cl'?(x.cl||CZ[x.id]):(x.sc||SC[x.id]);if(!a)return;if(k==='cl')a.forEach(i=>r.push({id:x.id,w:x.w,q:i[0],a:i[1]}));else r.push({id:x.id,w:x.w,q:a[0],a:a[1]})});return r}
+function startEx(k){const p=shuf(pool(k==='cl'?'cl':'sc'));let it=[];
+ if(k==='cl'){const seen={};p.forEach(x=>{if(it.length<8&&!seen[x.id]){seen[x.id]=1;it.push(x)}})}else it=p.slice(0,6);
+ ex={k:k,items:it,ans:[],res:null};ex.bank=shuf(it.map(x=>x.w));ex.opts=shuf(it.map(x=>x.a))}
+function chk(){ex.res=ex.items.map((it,i)=>{const v=ex.ans[i]||'';if(!norm(v))return false;if(ex.k==='cl')return it.a.split('|').some(a=>norm(a)===norm(v));return v==='ABCDEF'[ex.opts.indexOf(it.a)]});
+ bump(ex.items.length);save()}
+function vEx(){
+ if(!ex){const nc=pool('cl').length,nm=pool('sc').length;
+  return `<h1>Üben</h1><div class='card'><b>Cloze: Lückentext</b><p class='mut'>Ergänze jeden Satz mit dem passenden Begriff aus deinem Lexikon. Kleine Anpassungen (Zeitform, Plural) können nötig sein. ${nc} Sätze verfügbar.</p><button class='full' data-act='exs' data-id='cl'>Cloze starten</button></div><div class='card'><b>Matching: Szenarien zuordnen</b><p class='mut'>Ordne Alltagssituationen den passenden Wendungen zu, wie in deinem Buch. ${nm} Szenarien verfügbar.</p><button class='full' data-act='exs' data-id='mt' ${nm<6?'disabled':''}>Matching starten</button></div><p class='mut'>Jeder bearbeitete Satz zählt auch für dein Tagesziel.</p>`}
+ const r=ex.res,L='ABCDEF'.split('');let h=`<button class='sec' data-act='exx'>Zurück</button><h1>${ex.k==='cl'?'Cloze':'Matching'}</h1>`;
+ if(ex.k==='cl'){
+  h+=`<div class='mut'>Finish the sentence with the correct term from your lexicon. You might need small alterations (verb form, plurals, agreement).</div><div class='chips'>${ex.bank.map(w=>`<span class='chip'>${esc(w)}</span>`).join('')}</div>`;
+  ex.items.forEach((it,i)=>{const v=ex.ans[i]||'';
+   const gap=r?`<b class='${r[i]?'good':'wrong'}'>${esc(v||'___')}</b>`:`<input type='text' class='gap' data-cl='${i}' value='${ea(v)}' autocapitalize='off' autocorrect='off' spellcheck='false'>`;
+   h+=`<div class='card'>${i+1}. ${esc(it.q).replace('___',()=>gap)}${r&&!r[i]?`<div class='res wrong'>Richtig: ${esc(it.a.split('|')[0])}</div>`:''}</div>`});
+ }else{
+  h+=`<div class='mut'>Read the scenarios (1–${ex.items.length}) and match them to the correct use of the term from your lexicon (A–${L[ex.items.length-1]}).</div>`;
+  ex.items.forEach((it,i)=>{const v=ex.ans[i]||'',ok=r&&r[i];
+   h+=`<div class='card'>${i+1}. ${esc(it.q)}<div class='row' style='align-items:center'><select data-m='${i}' ${r?'disabled':''}><option value=''>–</option>${L.slice(0,ex.items.length).map(l=>`<option ${l===v?'selected':''}>${l}</option>`).join('')}</select>${r?`<span class='res ${ok?'good':'wrong'}'>${ok?'Richtig':'Richtig wäre '+L[ex.opts.indexOf(it.a)]}</span>`:'<span></span>'}</div></div>`});
+  h+=`<div class='card'>${ex.opts.map((o,i)=>`<div><b>${L[i]}.</b> ${esc(o)}</div>`).join('')}</div>`}
+ if(r){const n=r.filter(Boolean).length;h+=`<div class='card'><b>${n} von ${r.length} richtig</b></div><div class='row'><button data-act='exs' data-id='${ex.k}'>Neue Runde</button></div>`}
+ else h+=`<button class='full' data-act='exc'>Prüfen</button>`;
+ return h}
+function prog(){const t=sess.total,d=sess.done,pc=t?Math.round(d/t*100):0;return `<div class="pg"><div class="pgt"><b>${d} von ${t} geschafft</b><span class="mut">${pc} %</span></div><div class="bar big"><i style="width:${pc}%"></i></div></div>`}
+function monthCard(){
+ const now=new Date();if(!cmo)cmo=new Date(now.getFullYear(),now.getMonth(),1);
+ const y=cmo.getFullYear(),m=cmo.getMonth(),off=(new Date(y,m,1).getDay()+6)%7,dim=new Date(y,m+1,0).getDate(),ti=dk(Date.now()),DLn=["Sonntag","Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag"];
+ let h=["Mo","Di","Mi","Do","Fr","Sa","So"].map(n=>`<div class="mh">${n}</div>`).join(""),ok=0;
+ for(let i=0;i<off;i++)h+="<div></div>";
+ for(let d=1;d<=dim;d++){const t=new Date(y,m,d).getTime(),k=dk(t),c=cnt(t);let cl="mc";if(c>=GOAL){cl+=" ok";ok++}else if(c>0)cl+=" part";if(k===ti)cl+=" td";if(k===cdk)cl+=" sel";
+  h+=`<div class="${cl}" data-act="mday" data-id="${k}">${d}</div>`}
+ let det="";
+ if(cdk){const p=cdk.split("-"),dt=new Date(+p[0],+p[1]-1,+p[2]),c=cnt(dt.getTime());
+  det=`<div class="gd"><b>${DLn[dt.getDay()]}, ${dt.getDate()}.${dt.getMonth()+1}.${dt.getFullYear()}</b><div>${c?c+" von "+GOAL+" Abrufen"+(c>=GOAL?". Tagesziel geschafft.":"."):"An diesem Tag wurde nichts geübt."}</div></div>`}
+ return `<h2>Monatsübersicht</h2><div class="card"><div class="calh"><button class="nv" data-act="mprev" aria-label="Vorheriger Monat">‹</button><span>${cmo.toLocaleDateString("de-DE",{month:"long",year:"numeric"})}</span><button class="nv" data-act="mnext" aria-label="Nächster Monat">›</button></div><div class="mg">${h}</div><div class="mut" style="margin-top:10px">${ok} von ${dim} Tagen Tagesziel geschafft</div>${det}</div>`}
+function dash(){const s=streak(),t=cnt(Date.now()),pc=Math.min(100,Math.round(t/GOAL*100)),g=[0,0,0,0],nm=["Neu","In Arbeit","Gefestigt","Verankert"],wd=["So","Mo","Di","Mi","Do","Fr","Sa"];
+ S.words.forEach(x=>{const b=(S.prog[x.id]||{box:0}).box||0;g[b===0?0:b<3?1:b<5?2:3]++});
+ let wk="";for(let i=6;i>=0;i--){const tt=Date.now()-i*DAY,c=cnt(tt);wk+=`<div class="wd"><div class="wb"><i class="${c>=GOAL?"hit":""}" style="height:${c?Math.max(10,Math.min(100,Math.round(c/GOAL*100))):0}%"></i></div>${wd[new Date(tt).getDay()]}</div>`}
+ return `<div class="stats"><div class="stat"><b>${S.words.length}</b>Wörter</div><div class="stat"><b>${due().length}</b>fällig</div><div class="stat"><b>${s}</b>${s===1?"Tag":"Tage"} in Folge</div></div>
+ <div class="card"><div class="pgt"><b>Tagesziel</b><span class="mut">${t} von ${GOAL} Abrufen</span></div><div class="bar big"><i style="width:${pc}%"></i></div><div class="mut">${t>=GOAL?"Tagesziel erreicht. Deine Serie läuft weiter.":"Noch "+(GOAL-t)+" bis zum Tagesziel."}</div><div class="lab">Letzte 7 Tage</div><div class="wk">${wk}</div></div>
+ <div class="card"><b>Dein Wortschatz</b><div class="stack">${g.map((c,i)=>`<i class="s${i}" style="flex:${c}"></i>`).join("")}</div><div class="leg">${g.map((c,i)=>`<span><i class="s${i}" style="display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:5px"></i><b>${c}</b> ${nm[i]}</span>`).join("")}</div></div></div><div class="dr">${monthCard()}`}
+const findW=t=>S.words.find(x=>x.w.toLowerCase()===String(t).toLowerCase());
+const due=()=>S.words.filter(x=>!S.prog[x.id]||S.prog[x.id].due<=Date.now()).map(x=>x.id);
+function chips(l,a){if(!a||!a.length)return"";
+ return `<div class="lab">${l}</div><div class="chips">`+a.map(raw=>{const p=String(raw).split("|"),t=p[0],m=findW(t),g=p[1]||TR[t.toLowerCase()]||(m?m.de:""),tr=g?`<span class="tr">${esc(g)}</span>`:"";
+ return m?`<span class="chip link" data-act="go" data-id="${m.id}">${esc(t)}${tr}</span>`:`<span class="chip">${esc(t)}${tr}</span>`}).join("")+`</div>`}
+function net(x){return chips("Synonyme",x.syn)+chips("Gegenteile",x.ant)+chips("Verwandt / Abgrenzung",x.rel)+chips("Wortfamilie",x.fam)+chips("Kollokationen",x.col)+
+ (x.reg?`<div class="lab">Register / Hinweis</div><div>${esc(x.reg)}</div>`:"")}
+function own(x){return `<div class="lab">Dein eigener Satz mit persönlichem Bezug</div><textarea data-own="${x.id}" placeholder="Schreibe einen Satz, der etwas mit deinem Leben zu tun hat.">${esc(S.own[x.id]||"")}</textarea>`}
+function full(x){return `<div class="word">${esc(x.w)}</div><div class="mut">${esc(x.ipa)} · <span class="badge">${esc(x.t)}</span></div>
+ <div class="def">${esc(x.d)}</div><div class="mut">Deutsch: ${esc(x.de)}</div><div class="ex">${esc(x.ex)}</div>`+net(x)+own(x)}
+function dots(id){const b=(S.prog[id]||{box:0}).box;let h='<span class="dots">';for(let i=1;i<=5;i++)h+=`<i class="${i<=b?"f":""}"></i>`;return h+"</span>"}
+function render(){
+ $("#nav").innerHTML=[["learn","Lernen"],["lex","Lexikon"],["ex","Üben"],["add","Neue Unit"]].map(([k,l])=>`<button class="${tab===k&&!open?"on":""}" data-act="tab" data-id="${k}">${l}</button>`).join("");
+ let h="";
+ if(open){const x=byId(open);h=`<button class="sec" data-act="back">Zurück</button><div class="card">${full(x)}</div>`}
+ else if(tab==="learn")h=vLearn();
+ else if(tab==="lex")h=`<h1>Lexikon</h1><input type="text" id="q" placeholder="Wort suchen (Englisch oder Deutsch)"><div id="list"></div>`;
+ else if(tab==="ex")h=vEx();
+ else h=vAdd();
+ $("#app").innerHTML=h;if(tab==="lex"&&!open)list("")}
+function vLearn(){
+ const n=S.words.length,d=due().length,k=S.words.filter(x=>(S.prog[x.id]||{box:0}).box>=3).length;
+ if(sess&&sess.q.length){const x=byId(sess.q[0]);
+  if(!sess.rev)return `${prog()}<div class="card"><span class="badge">${esc(x.t)}</span><div class="def">${esc(x.d)}</div><div class="mut">Welches Wort oder welche Wendung ist gemeint? Rufe sie erst aus dem Gedächtnis ab.</div></div><button class="full" data-act="rev">Antwort zeigen</button>`;
+  return `${prog()}<div class="card">${full(x)}</div><div class="row"><button class="bad" data-act="no">Nochmal</button><button class="ok" data-act="yes">Gewusst</button></div>`}
+ if(sess){const s=streak();msg="Runde geschafft: "+sess.total+" Karten, "+sess.first+" davon beim ersten Versuch ("+Math.round(sess.first/sess.total*100)+" %). Serie: "+s+(s===1?" Tag":" Tage")+".";sess=null}
+ return `<h1>Vocabulary</h1>${syLine()}${msg?`<div class="card">${esc(msg)}</div>`:""}
+ <div class="dg"><div class="dl"><div style="margin:12px 0"><button class="full" data-act="start" ${d?"":"disabled style=opacity:.5"}>${d?"Lernen starten ("+d+" fällig)":"Heute nichts fällig"}</button></div>
+ ${dash()}</div></div>`}
+function list(q){q=q.toLowerCase();const a=S.words.filter(x=>!q||x.w.toLowerCase().includes(q)||x.de.toLowerCase().includes(q));
+ $("#list").innerHTML=a.length?a.map(x=>`<div class="item" data-act="go" data-id="${x.id}"><div><b>${esc(x.w)}</b><div class="mut">${esc(x.de)} · Unit ${esc(x.unit||"?")}</div></div>${dots(x.id)}</div>`).join(""):'<p class="mut">Nichts gefunden.</p>'}
+function vAdd(){return `<h1>Neue Unit</h1><div class="card"><p>Schick mir den Screenshot der nächsten Unit im Chat. Ich gebe dir einen Block im JSON-Format zurück. Den fügst du hier ein.</p>
+ <textarea id="imp" placeholder='[{"w":"...","t":"idiom","ipa":"/.../","de":"...","d":"...","ex":"...","syn":[],"ant":[],"rel":[],"fam":[],"col":[],"reg":""}]'></textarea>
+ <div class="row"><button data-act="imp">Wörter hinzufügen</button></div><p class="mut" id="impmsg">${esc(msg)}</p></div>
+ <div class="card"><b>Sicherung</b>${syLine()}<p class="mut" id="bktxt">${bkTxt()}</p>
+ <div class="row"><button data-act="fexp">Backup als Datei speichern</button><label class="btn sec">Backup aus Datei laden<input type="file" id="bfile" accept=".json,application/json,text/plain"></label></div>
+ <p class="mut" id="bmsg">${esc(bmsg)}</p>
+ <details><summary class="mut">Alternative: als Text kopieren oder einfügen</summary>
+ <div class="row"><button class="sec" data-act="exp">Backup kopieren</button><button class="sec" data-act="rst">Backup einfügen</button></div>
+ <p class="mut">Zum Einfügen den Text oben in das große Feld setzen.</p></details></div>`}
+function setBMsg(t){bmsg=t;const e=$("#bmsg");if(e)e.textContent=t}
+function setMsg(t){msg=t;const e=$("#impmsg");if(e)e.textContent=t}
+document.addEventListener("click",e=>{const t=e.target.closest("[data-act]");if(!t)return;const a=t.dataset.act,id=t.dataset.id;
+ if(a==="tab"){tab=id;open=null;msg="";render()}
+ else if(a==="mprev"||a==="mnext"){cmo=new Date(cmo.getFullYear(),cmo.getMonth()+(a==="mnext"?1:-1),1);render()}
+ else if(a==="mday"){cdk=(cdk===id)?null:id;render()}
+ else if(a==="go"){open=id;render();scrollTo(0,0)}
+ else if(a==="back"){open=null;render()}
+ else if(a==="exs"){startEx(id);render()}else if(a==="exc"){chk();render()}else if(a==="exx"){ex=null;render()}
+ else if(a==="start"){const q0=due().sort(()=>Math.random()-.5);sess={q:q0,rev:false,total:q0.length,done:0,first:0,miss:{}};msg="";render()}
+ else if(a==="rev"){sess.rev=true;render()}
+ else if(a==="yes"||a==="no"){const k=sess.q.shift(),p=S.prog[k]||{box:0};bump(1);
+  if(a==="yes"){p.box=Math.min(5,(p.box||0)+1);p.due=Date.now()+IV[p.box]*DAY;sess.done++;if(!sess.miss[k])sess.first++}else{p.box=0;p.due=Date.now();sess.miss[k]=1;sess.q.push(k)}
+  S.prog[k]=p;save();sess.rev=false;render()}
+ else if(a==="imp"){try{const arr=JSON.parse($("#imp").value.replace(/```json|```/g,""));let n=0;const u=Math.max(1,...S.words.map(x=>+x.unit||1))+1; // ein Block = eine Unit
+  (Array.isArray(arr)?arr:[arr]).forEach(o=>{if(!o||!o.w||!o.d)return;const id=slug(o.w);if(byId(id))return;
+   S.words.push({id,w:o.w,t:o.t||"",ipa:o.ipa||"",de:o.de||"",d:o.d,ex:o.ex||"",syn:o.syn||[],ant:o.ant||[],rel:o.rel||[],fam:o.fam||[],col:o.col||[],reg:o.reg||"",cl:o.cl,sc:o.sc,unit:o.unit||u});n++});
+  save();setMsg(n+" neue Wörter hinzugefügt. Sie sind jetzt im Lernen fällig.");$("#imp").value=""}catch(err){setMsg("Das Format passt nicht. Kopiere den kompletten Block, den ich dir gegeben habe.")}}
+ else if(a==="fexp"){const d=new Date(),p=n=>String(n).padStart(2,"0"),fn="Vocabulary-Backup-"+d.getFullYear()+"-"+p(d.getMonth()+1)+"-"+p(d.getDate())+".json",txt=JSON.stringify(S);
+  (async()=>{try{
+   if(window.claude&&claude.use){const dl=await claude.use("downloads");if(!dl){setBMsg("Speichern ist hier nicht möglich. Nutze unten die Textvariante.");return}
+    await dl.save({filename:fn,data:txt});setBMsg("Backup gespeichert: "+fn);return}
+   const f=new File([txt],fn,{type:"application/json"});
+   if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f]});setBMsg("Backup weitergegeben: "+fn);return}
+   const l=document.createElement("a");l.href=URL.createObjectURL(f);l.download=fn;document.body.append(l);l.click();l.remove();setBMsg("Backup gespeichert: "+fn)
+  }catch(err){setBMsg(err&&(err.code==="declined"||err.name==="AbortError")?"Speichern abgebrochen.":"Speichern hat nicht geklappt. Nutze unten die Textvariante.")}})()}
+ else if(a==="exp"){const s=JSON.stringify(S);(navigator.clipboard?navigator.clipboard.writeText(s):Promise.reject()).then(()=>setMsg("Backup kopiert. Speichere es in einer Notiz.")).catch(()=>{$("#imp").value=s;setMsg("Kopieren nicht möglich. Der Text steht im Feld oben, kopiere ihn von dort.")})}
+ else if(a==="rst"){try{const o=JSON.parse($("#imp").value);if(!o||!Array.isArray(o.words))throw 0;mix(fix(o));save();setMsg("Backup übernommen. Dein Lexikon hat jetzt "+S.words.length+" Wörter.")}catch(err){setMsg("Füge das Backup in das Feld oben ein und tippe dann erneut.")}}
+});
+document.addEventListener("change",e=>{const t=e.target;if(t.id!=="bfile"||!t.files||!t.files[0])return;const f=t.files[0],r=new FileReader();
+ r.onload=()=>{try{const o=JSON.parse(String(r.result));if(!o||!Array.isArray(o.words))throw 0;mix(fix(o));save();render();setBMsg("Backup übernommen. Dein Lexikon hat jetzt "+S.words.length+" Wörter.")}catch(err){setBMsg("Diese Datei ist kein gültiges Backup.")}t.value=""};
+ r.onerror=()=>setBMsg("Datei konnte nicht gelesen werden.");r.readAsText(f)});
+document.addEventListener("input",e=>{const t=e.target;
+ if(t.dataset.cl!=null){ex.ans[t.dataset.cl]=t.value}
+ else if(t.dataset.m!=null){ex.ans[t.dataset.m]=t.value}
+ else if(t.dataset.own){S.own[t.dataset.own]=t.value;S.ownT[t.dataset.own]=Date.now();save(1200)}
+ else if(t.id==="q")list(t.value)});
+/* Abgleich zwischen Geräten.
+   Der Stand S liegt weiter auf dem Gerät (schnell, auch ohne Netz). Dieselben Daten liegen in der Datenbank dieser Seite
+   unter data/users/<id>/, dort sieht sie nur die angemeldete Person selbst:
+     stand   {prog:{wort:{box,due}}, days:{tag:{gerät:anzahl}}}
+     saetze  {m:{wort:{x:satz,t:zeit}}}
+     w0,w1…  {list:[wörter]}
+   Zusammengeführt wird Eintrag für Eintrag, der neuere gewinnt. Gelöscht wird dabei nie etwas. */
+const copy=x=>JSON.parse(JSON.stringify(x)),flat=x=>JSON.stringify(x,Object.keys(x).sort()),size=x=>new TextEncoder().encode(JSON.stringify(x)).length;
+const pt=p=>(+p.due||0)-(IV[p.box||0]||0)*DAY; // Zeitpunkt des letzten Abrufs
+const newer=(a,b)=>!b||b.due==null||pt(a)>pt(b)||(pt(a)===pt(b)&&(a.box||0)>(b.box||0));
+const join=(a,b)=>{const o=Object.assign({},a);for(const k in b)o[k]=b[k]&&typeof b[k]==="object"&&!Array.isArray(b[k])?join(o[k]||{},b[k]):b[k];return o};
+const wKeys=r=>Object.keys(r).filter(k=>/^w\d+$/.test(k)).sort((a,b)=>a.slice(1)-b.slice(1)),some=o=>Object.keys(o).length>0;
+// Nimmt einen anderen Stand in S auf. db: Er kommt aus der Datenbank, nicht aus einem Backup.
+function mix(o,db){let ch=false;const at={};S.words.forEach((x,i)=>{at[x.id]=i});
+ o.words.forEach(x=>{if(!x||!x.w||!/^[a-z0-9äöüß-]+$/.test(x.id))return;const i=at[x.id];
+  if(i==null){at[x.id]=S.words.length;S.words.push(copy(x));ch=true}
+  else if(db&&flat(x)!==flat(S.words[i])){S.words[i]=copy(x);ch=true}});
+ for(const k in o.prog){const b=o.prog[k];if(b&&b.due!=null&&newer(b,S.prog[k])){S.prog[k]={box:b.box||0,due:b.due};ch=true}}
+ for(const k in o.own){const a=S.own[k]||"",b=o.own[k]||"",ta=S.ownT[k]||0,tb=o.ownT[k]||0;if(a===b)continue;
+  if(tb>ta||(!a&&!ta)){S.own[k]=b;S.ownT[k]=tb;ch=true}
+  else if(db&&tb===ta&&b){S.own[k]=a.includes(b)?a:b.includes(a)?b:a+"\n"+b;S.ownT[k]=Date.now();ch=true}} // zwei alte Sätze ohne Zeit: beide behalten
+ for(const d in o.st.dv){const v=S.st.dv[d]=S.st.dv[d]||{},w=o.st.dv[d];for(const g in w)if((+w[g]||0)>(v[g]||0)){v[g]=+w[g];ch=true}S.st.days[d]=tot(v)}
+ return ch}
+let col=null,far={},known=false,busy=false,again=false,tmr=0,errs=0,last="",same=0,sy="go";
+const SY={go:["go","Wird abgeglichen …"],ok:["ok","Gespeichert für alle deine Geräte"],off:["no","Abgleich gerade nicht möglich. Dein Fortschritt bleibt auf diesem Gerät und wird später abgeglichen."],
+ loc:["","Auf diesem Gerät gespeichert"],full:["no","Der Speicher für den Abgleich ist voll. Neues bleibt nur auf diesem Gerät."]};
+const syIn=()=>`<i class="${SY[sy][0]}"></i><span>${SY[sy][1]}</span>`,syLine=()=>`<p class="mut sy" id="sync" role="status">${syIn()}</p>`;
+const bkTxt=()=>sy==="loc"?"Um auf einem anderen Gerät weiterzulernen, speichere hier ein Backup und lade es dort. Es ergänzt den Stand auf dem anderen Gerät, neuere Einträge bleiben.":"Zusätzlich kannst du deinen Fortschritt als Datei sichern. Beim Laden ergänzt das Backup deinen jetzigen Stand, neuere Einträge bleiben.";
+function setSy(k){if(k===sy)return;sy=k;const e=$("#sync"),b=$("#bktxt");if(e)e.innerHTML=syIn();if(b)b.textContent=bkTxt()}
+// Was dieses Gerät hat und die Datenbank noch nicht.
+function diff(){const J=[],p={},d={},o={},f=far.stand||{},rp=f.prog||{},rd=f.days||{},ro=(far.saetze||{}).m||{};
+ for(const k in S.prog){const a=S.prog[k];if(a&&a.due!=null&&newer(a,rp[k]))p[k]={box:a.box||0,due:a.due}}
+ for(const k in S.st.dv)for(const g in S.st.dv[k]){const n=S.st.dv[k][g];if(n>((rd[k]||{})[g]||0))(d[k]=d[k]||{})[g]=n}
+ for(const k in S.own){const t=S.ownT[k]||0,r=ro[k];if(r?t>(r.t||0):(S.own[k]||t))o[k]={x:S.own[k]||"",t:t}}
+ const ks=wKeys(far),h=new Set();ks.forEach(k=>(far[k].list||[]).forEach(x=>h.add(x.id)));const neu=S.words.filter(x=>!h.has(x.id));
+ if(neu.length){let n=ks.length?+ks[ks.length-1].slice(1):0,l=ks.length?(far["w"+n].list||[]).slice():[],z=size(l);const out={};
+  neu.forEach(x=>{const c=size(x);if(l.length&&z+c>150000){n++;l=[];z=0}l.push(x);z+=c;out["w"+n]=l});
+  for(const k in out)J.push({id:k,list:out[k]})}
+ if(some(p)||some(d)){const b={};if(some(p))b.prog=p;if(some(d))b.days=d;J.push({id:"stand",body:b})}
+ if(some(o))J.push({id:"saetze",body:{m:o}});
+ return J}
+async function put(j){const ref=col.doc(j.id);
+ if(j.list){const s=await ref.get(),l=(s.exists&&s.data().list)||[],h=new Set(l.map(x=>x.id)),n=copy(l.concat(j.list.filter(x=>!h.has(x.id))));await ref.set({list:n});far[j.id]={list:n};return}
+ if(!far[j.id]){const s=await ref.get();if(!s.exists){await ref.set(j.body);far[j.id]=j.body;return}}
+ await ref.update(j.body);far[j.id]=join(far[j.id]||{},j.body)}
+const docs=s=>{const r={};s.docs.forEach(d=>{r[d.id]=d.data()});return r};
+const stop=c=>/^(revoked|not_granted|capability_disabled|capability_removed)$/.test(c);
+function soon(ms){if(!col)return;clearTimeout(tmr);tmr=setTimeout(flush,ms)}
+async function flush(){clearTimeout(tmr);if(!col||!known)return;if(busy){again=true;return}
+ const J=diff();if(!J.length){errs=0;last="";setSy("ok");return}
+ const sig=JSON.stringify(J);if(sig!==last){last=sig;same=0}else if(++same>3){setSy("off");return}
+ busy=true;setSy("go");const slow=setTimeout(()=>setSy("off"),12000);
+ try{for(const j of J)await Promise.race([put(j),new Promise((_,no)=>setTimeout(()=>no({code:"timeout"}),45000))]);
+  errs=0;again=again||diff().length>0;setSy(again?"go":"ok")}
+ catch(e){const c=e&&e.code;errs++;last="";
+  if(stop(c)||(c==="invalid_argument"&&errs>3)){col=null;setSy("loc")}
+  else if(c==="quota_exceeded")setSy("full")
+  else{setSy("off");if(c==="invalid_argument")try{far=docs(await col.get())}catch(_){}
+   if(errs<9)tmr=setTimeout(flush,Math.min(60000,1500*2**errs)*(1+Math.random()/2))}}
+ clearTimeout(slow);busy=false;if(again&&!errs){again=false;soon(400)}}
+// Neuer Stand von einem anderen Gerät: Anzeige erneuern, aber niemandem das Eingabefeld wegnehmen.
+function show(){if(tab==="lex"&&!open){const q=$("#q");list(q?q.value:"");return}
+ const f=document.activeElement;if((f&&/^(INPUT|TEXTAREA|SELECT)$/.test(f.tagName))||(!open&&(tab==="add"||(tab==="ex"&&ex))))return;render()}
+function listen(){const wait=setTimeout(()=>{if(!known)setSy("off")},10000);
+ col.onSnapshot(s=>{const r=docs(s),f=r.stand||{},m=(r.saetze||{}).m||{},o={words:[],prog:f.prog||{},own:{},ownT:{},st:{dv:f.days||{}}};
+  if(!s.metadata.fromCache||!known)far=r;
+  if(!s.metadata.fromCache){known=true;clearTimeout(wait)}
+  wKeys(r).forEach(k=>o.words.push(...(r[k].list||[])));for(const k in m){o.own[k]=m[k].x;o.ownT[k]=m[k].t}
+  if(mix(o,true)){keep();show()}
+  if(known&&!busy)soon(300)},
+ e=>{const c=e&&e.code;clearTimeout(wait);if(stop(c)||c==="invalid_argument"){col=null;setSy("loc")}else{known=false;setSy("off");setTimeout(()=>{if(col)listen()},20000)}})}
+async function connect(){let c=null;
+ try{if(window.claude&&claude.use){const [db,user]=await Promise.all([claude.use("db"),claude.use("user")]),id=db&&user?await user.id():null;if(id)c=db.collection("data/users/"+id)}}catch(e){}
+ if(!c){setSy("loc");return}col=c;listen()}
+addEventListener("online",()=>{errs=0;soon(500)});addEventListener("pagehide",()=>flush());
+document.addEventListener("visibilitychange",()=>{errs=0;flush()});
+load();render();connect();
+if(!window.claude&&navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{});
+// Wird die Seite aktualisiert, während sie offen ist, geht es an derselben Stelle weiter.
+const hot=window.claude&&claude.hot,val=s=>{const e=$(s);return e?e.value:""};
+if(hot&&hot.snapshot)hot.snapshot(()=>({tab,open,sess,ex,cdk,msg,q:val("#q"),imp:val("#imp")}));
+function back(d){if(!d||!d.tab)return;
+ try{tab=d.tab;open=d.open&&byId(d.open)?d.open:null;sess=d.sess&&d.sess.q&&d.sess.q.every(k=>byId(k))?d.sess:null;ex=d.ex&&d.ex.items&&d.ex.items.length?d.ex:null;cdk=d.cdk||null;msg=d.msg||"";render();
+  if(d.q&&$("#q")){$("#q").value=d.q;list(d.q)}if(d.imp&&$("#imp"))$("#imp").value=d.imp}
+ catch(e){tab="learn";open=sess=ex=null;render()}}
+if(hot&&hot.ready)hot.ready(back);else if(hot)back(hot.data);
+</script></body></html>
