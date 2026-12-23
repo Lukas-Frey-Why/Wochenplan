@@ -11,9 +11,9 @@
 <meta name="theme-color" content="#f2f5f9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0f1624" media="(prefers-color-scheme: dark)">
 <style>
-:root{--bg:#f2f5f9;--card:#fff;--ink:#14213d;--mut:#5d6b82;--acc:#1d4e89;--accbg:#dfe9f5;--hl:#ffd166;--line:#d9e0ea;--bad:#a63d2f;--badbg:#f7e1dd;--ok:#2b7a4b;--okbg:#dff1e6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1624;--card:#18223a;--ink:#e8edf6;--mut:#98a5bc;--acc:#8fb8ee;--accbg:#22335a;--hl:#ffd166;--line:#2a3856;--bad:#f0a496;--badbg:#42241f;--ok:#7fd1a0;--okbg:#1b3a2a}}
-:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1624;--card:#18223a;--ink:#e8edf6;--mut:#98a5bc;--acc:#8fb8ee;--accbg:#22335a;--hl:#ffd166;--line:#2a3856;--bad:#f0a496;--badbg:#42241f;--ok:#7fd1a0;--okbg:#1b3a2a}
+:root{--bg:#f2f5f9;--card:#fff;--ink:#14213d;--mut:#5d6b82;--acc:#1d4e89;--accbg:#dfe9f5;--hl:#ffd166;--line:#d9e0ea;--bad:#a63d2f;--badbg:#f7e1dd;--ok:#2b7a4b;--okbg:#dff1e6;--near:#8a5a00;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1624;--card:#18223a;--ink:#e8edf6;--mut:#98a5bc;--acc:#8fb8ee;--accbg:#22335a;--hl:#ffd166;--line:#2a3856;--bad:#f0a496;--badbg:#42241f;--ok:#7fd1a0;--okbg:#1b3a2a;--near:#ffd166}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1624;--card:#18223a;--ink:#e8edf6;--mut:#98a5bc;--acc:#8fb8ee;--accbg:#22335a;--hl:#ffd166;--line:#2a3856;--bad:#f0a496;--badbg:#42241f;--ok:#7fd1a0;--okbg:#1b3a2a;--near:#ffd166}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 #app{max-width:640px;margin:0 auto;padding:16px 16px 96px}
@@ -53,11 +53,22 @@ nav button.on{color:var(--acc);box-shadow:inset 0 3px 0 var(--hl)}
 .s0{background:var(--line)}.s1{background:var(--hl)}.s2{background:#7ea6d6}.s3{background:var(--acc)}
 .leg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.82rem;color:var(--mut)}.leg b{color:var(--ink)}
 .wk{display:flex;gap:8px;margin-top:4px}.wd{flex:1;text-align:center;font-size:.75rem;color:var(--mut)}.wb{height:44px;display:flex;align-items:flex-end;background:var(--bg);border-radius:6px;overflow:hidden;margin-bottom:2px}.wb i{display:block;width:100%;background:var(--acc);opacity:.45}.wb i.hit{opacity:1}
-input.gap{width:9.5rem;display:inline-block;padding:4px 8px;margin:0 4px}select{font:inherit;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}.good{color:var(--ok)}.wrong{color:var(--bad)}.res{font-size:.9rem;margin-top:4px;font-weight:600}
+input.gap{width:9.5rem;display:inline-block;padding:4px 8px;margin:0 4px}select{font:inherit;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}.good{color:var(--ok)}.wrong{color:var(--bad)}.near{color:var(--near)}.res u{text-decoration-thickness:2px;text-underline-offset:3px}.res{font-size:.9rem;margin-top:4px;font-weight:600}
 .mg{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;text-align:center;margin-top:8px}.mh{font-size:.72rem;color:var(--mut)}.mc{aspect-ratio:1;display:flex;align-items:center;justify-content:center;border-radius:8px;font-size:.85rem;background:var(--bg);cursor:pointer}.mc.part{background:var(--accbg);color:var(--acc)}.mc.ok{background:var(--ok);color:var(--card);font-weight:600}.mc.td{box-shadow:0 0 0 2px var(--acc)}.mc.sel{outline:2px solid var(--ink);outline-offset:1px}.calh{display:flex;justify-content:space-between;align-items:center;font-weight:600}.calh button.nv{background:none;color:var(--ink);font-size:1.4rem;padding:0 12px}.gd{margin-top:12px;padding-top:12px;border-top:1px solid var(--line);font-size:.92rem}
 .dr h2{margin-top:12px}
 .sy{display:flex;align-items:baseline;gap:8px;margin:-6px 0 14px}.sy i{flex:none;width:8px;height:8px;border-radius:50%;background:var(--mut)}.sy i.ok{background:var(--ok)}.sy i.go{background:var(--hl)}.sy i.no{background:var(--bad)}.card .sy{margin:10px 0 0}
 @media (min-width:860px){#app:has(.dg){max-width:1120px}.dg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}.dg .mc{aspect-ratio:auto;height:42px}.dg{zoom:1.2}}
+.xw .mut{margin:0 0 10px}.xh{display:flex;align-items:center;gap:14px;margin:0 0 8px}.xh h1{margin:0}.xh button{padding:9px 14px}#app:has(.xw){padding-bottom:66px}
+.mt,.ms,.mo,.ma,.cz{display:grid;gap:8px;align-content:start}.mt{gap:12px}.mo{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.q,.o{display:grid;align-items:center;gap:10px;width:100%;box-sizing:border-box;min-height:50px;padding:7px 9px 7px 14px;text-align:left;font-weight:400;line-height:1.35;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px}
+.q{grid-template-columns:1.1em minmax(0,1fr) auto}.o{grid-template-columns:auto minmax(0,1fr) auto;padding-left:8px}.q.on{background:var(--accbg);border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc)}.o.used{opacity:.55}.o small{color:var(--mut);font-weight:600}
+.lts{display:flex;gap:5px}.lt{width:32px;height:32px;box-sizing:border-box;display:grid;place-items:center;border-radius:9px;font-style:normal;font-weight:700;background:var(--bg);color:var(--mut);border:1px solid var(--line)}.o .lt{color:var(--acc)}.lt.f{background:var(--acc);border-color:var(--acc);color:var(--card)}.lt.yes{background:var(--okbg);border-color:var(--ok);color:var(--ok)}.lt.no{background:var(--badbg);border-color:var(--bad);color:var(--bad);text-decoration:line-through}
+.act{position:sticky;bottom:calc(53px + env(safe-area-inset-bottom,0px));z-index:1;margin:0;padding:10px 0 12px;background:var(--bg)}
+.fin{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.ma{position:sticky;bottom:calc(53px + env(safe-area-inset-bottom,0px));background:var(--bg);padding:8px 0 10px}
+.bank{position:sticky;top:env(safe-area-inset-top,0px);z-index:1;background:var(--bg);margin:0;padding:6px 0 10px}.cz{margin-bottom:12px}.cz .card{margin:0;padding:9px 14px;line-height:1.75}.cz .res{margin-top:0;line-height:1.4}
+@media (max-width:599px){.q,.o{font-size:.9rem;min-height:46px;gap:8px;padding:5px 7px 5px 10px}.o{padding-left:6px;line-height:1.25}.lt{width:28px;height:28px}.xw .mut{font-size:.82rem;line-height:1.35}}
+@media (min-width:860px){#app:has(.xw){max-width:1120px}.mt{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:20px}.mo{grid-template-columns:minmax(0,1fr)}.ma{position:static;padding:0}#app:has(.act),#app:has(.fu){max-width:1080px}#app:has(.act){padding-top:10px;padding-bottom:54px}#app:has(.act) .card{margin:0;padding:13px 16px}#app:has(.act) .pg{margin:0 0 8px}.act{padding:8px 0 9px}.fu{display:grid;grid-template:"a b" auto "c b" 1fr/minmax(0,1fr) minmax(0,1fr);gap:0 32px}.fa{grid-area:a}.fb{grid-area:b}.fc{grid-area:c}.fu .lab{margin-top:5px}.fu .chips{gap:5px;margin:3px 0 5px}.fc textarea{min-height:110px}.cz{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 label.btn{position:relative;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:600;border-radius:10px;padding:12px 16px;cursor:pointer;background:var(--accbg);color:var(--acc);overflow:hidden}label.btn input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}details{margin-top:14px}summary{cursor:pointer}
 </style></head><body>
 <div id="app"></div>
@@ -135,7 +146,7 @@ function streak(){let n=0,t=Date.now();if(!cnt(t))t-=DAY;while(cnt(t)>0){n++;t-=
 const CZ={'take-sth-with-a-pinch-of-salt':[['My brother says he can run a marathon without training, but I ___.','take it with a pinch of salt|take that with a pinch of salt|take him with a pinch of salt']],
 'be-paid-peanuts':[['Nobody wants this job anymore. The workers ___, and the hours are terrible.','are paid peanuts|are being paid peanuts']],
 'spill-the-beans':[['Please don’t ___ about the party. It is meant to be a surprise.','spill the beans'],['Somebody ___ about the new job before the boss had announced it.','spilled the beans|spilt the beans']],
-'no-use-crying-over-spilled-milk':[['I know you failed the exam, but ___. Let us plan how to prepare for the next one.','there is no use crying over spilled milk|there’s no use crying over spilled milk|it’s no use crying over spilled milk|no use crying over spilled milk']],
+'no-use-crying-over-spilled-milk':[['I know you failed the exam, but ___. Let us plan how to prepare for the next one.','there is no use crying over spilled milk|there’s no use crying over spilled milk|it’s no use crying over spilled milk|no use crying over spilled milk|it is no use crying over spilled milk|there is no use crying over spilt milk|there’s no use crying over spilt milk|it’s no use crying over spilt milk|it is no use crying over spilt milk|no use crying over spilt milk']],
 'cut-down-on':[['My dentist advised me to ___ sweets.','cut down on']],
 'go-off':[['The yoghurt smells strange. I think it has ___.','gone off']],
 'pick-at':[['After the argument, she lost her appetite and only ___ her salad.','picked at']],
@@ -161,26 +172,41 @@ const ea=s=>esc(s).replace(/'/g,'&#39;');
 function pool(k){const r=[];S.words.forEach(x=>{const a=k==='cl'?(x.cl||CZ[x.id]):(x.sc||SC[x.id]);if(!a)return;if(k==='cl')a.forEach(i=>r.push({id:x.id,w:x.w,q:i[0],a:i[1]}));else r.push({id:x.id,w:x.w,q:a[0],a:a[1]})});return r}
 function startEx(k){const p=shuf(pool(k==='cl'?'cl':'sc'));let it=[];
  if(k==='cl'){const seen={};p.forEach(x=>{if(it.length<8&&!seen[x.id]){seen[x.id]=1;it.push(x)}})}else it=p.slice(0,6);
- ex={k:k,items:it,ans:[],res:null};ex.bank=shuf(it.map(x=>x.w));ex.opts=shuf(it.map(x=>x.a))}
+ ex={k:k,items:it,ans:[],sel:0,res:null};ex.bank=shuf(it.map(x=>x.w));ex.opts=shuf(it.map(x=>x.a))}
+function lev(a,b){let p=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){const q=[i];for(let j=1;j<=b.length;j++)q[j]=Math.min(p[j]+1,q[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=q}return p[b.length]}
+function best(it,v){const n=norm(v),o=it.a.split('|');if(!n)return{s:o[0],near:false};
+ const [d,s]=o.map(x=>[lev(n,norm(x)),x]).sort((a,b)=>a[0]-b[0])[0];return{s,near:d<=(norm(s).length<8?1:2)}}
+// Lösung anzeigen und die Wörter unterstreichen, die anders sind als in der Antwort
+function hint(v,s){const a=norm(v).split(' '),w=s.split(' ');return w.map((x,i)=>a.length===w.length&&norm(x)!==a[i]?`<u>${esc(x)}</u>`:esc(x)).join(' ')}
 function chk(){ex.res=ex.items.map((it,i)=>{const v=ex.ans[i]||'';if(!norm(v))return false;if(ex.k==='cl')return it.a.split('|').some(a=>norm(a)===norm(v));return v==='ABCDEF'[ex.opts.indexOf(it.a)]});
  bump(ex.items.length);save()}
 function vEx(){
  if(!ex){const nc=pool('cl').length,nm=pool('sc').length;
   return `<h1>Üben</h1><div class='card'><b>Cloze: Lückentext</b><p class='mut'>Ergänze jeden Satz mit dem passenden Begriff aus deinem Lexikon. Kleine Anpassungen (Zeitform, Plural) können nötig sein. ${nc} Sätze verfügbar.</p><button class='full' data-act='exs' data-id='cl'>Cloze starten</button></div><div class='card'><b>Matching: Szenarien zuordnen</b><p class='mut'>Ordne Alltagssituationen den passenden Wendungen zu, wie in deinem Buch. ${nm} Szenarien verfügbar.</p><button class='full' data-act='exs' data-id='mt' ${nm<6?'disabled':''}>Matching starten</button></div><p class='mut'>Jeder bearbeitete Satz zählt auch für dein Tagesziel.</p>`}
- const r=ex.res,L='ABCDEF'.split('');let h=`<button class='sec' data-act='exx'>Zurück</button><h1>${ex.k==='cl'?'Cloze':'Matching'}</h1>`;
+ const r=ex.res,L='ABCDEF'.split(''),N=ex.items.length,T=r?'div':'button',act=(a,id)=>r?'':`data-act='${a}' data-id='${id}'`,
+  nah=r&&ex.k==='cl'?ex.items.filter((it,i)=>!r[i]&&best(it,ex.ans[i]||'').near).length:0,
+  end=r?`<div class='fin'><b>${r.filter(Boolean).length} von ${N} richtig${nah?', '+nah+' fast richtig':''}</b><button data-act='exs' data-id='${ex.k}'>Neue Runde</button></div>`:`<button class='full' data-act='exc'>Prüfen</button>`;
+ let h=`<div class='xw'><div class='xh'><button class='sec' data-act='exx'>Zurück</button><h1>${ex.k==='cl'?'Cloze':'Matching'}</h1></div>`;
  if(ex.k==='cl'){
-  h+=`<div class='mut'>Finish the sentence with the correct term from your lexicon. You might need small alterations (verb form, plurals, agreement).</div><div class='chips'>${ex.bank.map(w=>`<span class='chip'>${esc(w)}</span>`).join('')}</div>`;
+  h+=`<p class='mut'>Finish the sentence with the correct term from your lexicon. You might need small alterations (verb form, plurals, agreement).</p><div class='chips bank'>${ex.bank.map(w=>`<span class='chip'>${esc(w)}</span>`).join('')}</div><div class='cz'>`;
   ex.items.forEach((it,i)=>{const v=ex.ans[i]||'';
-   const gap=r?`<b class='${r[i]?'good':'wrong'}'>${esc(v||'___')}</b>`:`<input type='text' class='gap' data-cl='${i}' value='${ea(v)}' autocapitalize='off' autocorrect='off' spellcheck='false'>`;
-   h+=`<div class='card'>${i+1}. ${esc(it.q).replace('___',()=>gap)}${r&&!r[i]?`<div class='res wrong'>Richtig: ${esc(it.a.split('|')[0])}</div>`:''}</div>`});
- }else{
-  h+=`<div class='mut'>Read the scenarios (1–${ex.items.length}) and match them to the correct use of the term from your lexicon (A–${L[ex.items.length-1]}).</div>`;
-  ex.items.forEach((it,i)=>{const v=ex.ans[i]||'',ok=r&&r[i];
-   h+=`<div class='card'>${i+1}. ${esc(it.q)}<div class='row' style='align-items:center'><select data-m='${i}' ${r?'disabled':''}><option value=''>–</option>${L.slice(0,ex.items.length).map(l=>`<option ${l===v?'selected':''}>${l}</option>`).join('')}</select>${r?`<span class='res ${ok?'good':'wrong'}'>${ok?'Richtig':'Richtig wäre '+L[ex.opts.indexOf(it.a)]}</span>`:'<span></span>'}</div></div>`});
-  h+=`<div class='card'>${ex.opts.map((o,i)=>`<div><b>${L[i]}.</b> ${esc(o)}</div>`).join('')}</div>`}
- if(r){const n=r.filter(Boolean).length;h+=`<div class='card'><b>${n} von ${r.length} richtig</b></div><div class='row'><button data-act='exs' data-id='${ex.k}'>Neue Runde</button></div>`}
- else h+=`<button class='full' data-act='exc'>Prüfen</button>`;
- return h}
+   const m=r&&!r[i]?best(it,v):null,c=m?(m.near?'near':'wrong'):'good',gap=r?`<b class='${c}'>${esc(v||'___')}</b>`:`<input type='text' class='gap' data-cl='${i}' value='${ea(v)}' autocapitalize='off' autocorrect='off' spellcheck='false'>`;
+   h+=`<div class='card'>${i+1}. ${esc(it.q).replace('___',()=>gap)}${m?`<div class='res ${c}'>${m.near?'Fast richtig: '+hint(v,m.s):'Richtig: '+esc(m.s)}</div>`:''}</div>`});
+  return h+`</div>${end}</div>`}
+ h+=`<p class='mut'>Read the scenarios (1–${N}) and match them to the correct use of the term from your lexicon (A–${L[N-1]}).${r?'':' Tippe auf eine Situation, dann auf die passende Antwort.'}</p><div class='mt'><div class='ms'>`;
+ ex.items.forEach((it,i)=>{const v=ex.ans[i]||'';
+  h+=`<${T} class='q ${!r&&ex.sel===i?'on':''}' ${act('ms',i)}><b>${i+1}.</b><span>${esc(it.q)}</span><span class='lts'>${r&&!r[i]?`<i class='lt no'>${v||'–'}</i>`:''}<i class='lt ${r?'yes':v?'f':''}'>${r?L[ex.opts.indexOf(it.a)]:v||'–'}</i></span></${T}>`});
+ h+=`</div><div class='ma'><div class='mo'>`;
+ ex.opts.forEach((o,k)=>{const at=r?ex.items.findIndex(x=>x.a===o):ex.ans.indexOf(L[k]);
+  h+=`<${T} class='o ${!r&&at>=0?'used':''}' ${act('mo',L[k])}><i class='lt'>${L[k]}</i><span>${esc(o)}</span>${at>=0?`<small>zu ${at+1}</small>`:''}</${T}>`});
+ return h+`</div>${end}</div></div></div>`}
+// Auf dem Handy: die markierte Situation über den festen Antwortblock holen.
+function seeQ(){const q=$(".q.on"),m=$(".ma");if(!q||!m)return;const a=q.getBoundingClientRect(),b=m.getBoundingClientRect();
+ if(b.left<a.right&&a.bottom>b.top-4)scrollBy(0,a.bottom-b.top+10);else if(a.top<64)scrollBy(0,a.top-80)}
+// Antwort der markierten Situation zuordnen und zur nächsten offenen springen. Noch einmal tippen nimmt sie zurück.
+function pick(l){const i=ex.sel||0,N=ex.items.length;if(ex.ans[i]===l){ex.ans[i]='';return}
+ const j=ex.ans.indexOf(l);if(j>=0)ex.ans[j]='';ex.ans[i]=l;
+ for(let k=1;k<=N;k++){const m=(i+k)%N;if(!ex.ans[m]){ex.sel=m;return}}}
 function prog(){const t=sess.total,d=sess.done,pc=t?Math.round(d/t*100):0;return `<div class="pg"><div class="pgt"><b>${d} von ${t} geschafft</b><span class="mut">${pc} %</span></div><div class="bar big"><i style="width:${pc}%"></i></div></div>`}
 function monthCard(){
  const now=new Date();if(!cmo)cmo=new Date(now.getFullYear(),now.getMonth(),1);
@@ -207,8 +233,8 @@ function chips(l,a){if(!a||!a.length)return"";
 function net(x){return chips("Synonyme",x.syn)+chips("Gegenteile",x.ant)+chips("Verwandt / Abgrenzung",x.rel)+chips("Wortfamilie",x.fam)+chips("Kollokationen",x.col)+
  (x.reg?`<div class="lab">Register / Hinweis</div><div>${esc(x.reg)}</div>`:"")}
 function own(x){return `<div class="lab">Dein eigener Satz mit persönlichem Bezug</div><textarea data-own="${x.id}" placeholder="Schreibe einen Satz, der etwas mit deinem Leben zu tun hat.">${esc(S.own[x.id]||"")}</textarea>`}
-function full(x){return `<div class="word">${esc(x.w)}</div><div class="mut">${esc(x.ipa)} · <span class="badge">${esc(x.t)}</span></div>
- <div class="def">${esc(x.d)}</div><div class="mut">Deutsch: ${esc(x.de)}</div><div class="ex">${esc(x.ex)}</div>`+net(x)+own(x)}
+function full(x){return `<div class="fu"><div class="fa"><div class="word">${esc(x.w)}</div><div class="mut">${esc(x.ipa)} · <span class="badge">${esc(x.t)}</span></div>
+ <div class="def">${esc(x.d)}</div><div class="mut">Deutsch: ${esc(x.de)}</div><div class="ex">${esc(x.ex)}</div></div><div class="fb">${net(x)}</div><div class="fc">${own(x)}</div></div>`}
 function dots(id){const b=(S.prog[id]||{box:0}).box;let h='<span class="dots">';for(let i=1;i<=5;i++)h+=`<i class="${i<=b?"f":""}"></i>`;return h+"</span>"}
 function render(){
  $("#nav").innerHTML=[["learn","Lernen"],["lex","Lexikon"],["ex","Üben"],["add","Neue Unit"]].map(([k,l])=>`<button class="${tab===k&&!open?"on":""}" data-act="tab" data-id="${k}">${l}</button>`).join("");
@@ -222,8 +248,8 @@ function render(){
 function vLearn(){
  const n=S.words.length,d=due().length,k=S.words.filter(x=>(S.prog[x.id]||{box:0}).box>=3).length;
  if(sess&&sess.q.length){const x=byId(sess.q[0]);
-  if(!sess.rev)return `${prog()}<div class="card"><span class="badge">${esc(x.t)}</span><div class="def">${esc(x.d)}</div><div class="mut">Welches Wort oder welche Wendung ist gemeint? Rufe sie erst aus dem Gedächtnis ab.</div></div><button class="full" data-act="rev">Antwort zeigen</button>`;
-  return `${prog()}<div class="card">${full(x)}</div><div class="row"><button class="bad" data-act="no">Nochmal</button><button class="ok" data-act="yes">Gewusst</button></div>`}
+  if(!sess.rev)return `${prog()}<div class="card"><span class="badge">${esc(x.t)}</span><div class="def">${esc(x.d)}</div><div class="mut">Welches Wort oder welche Wendung ist gemeint? Rufe sie erst aus dem Gedächtnis ab.</div></div><div class="act"><button class="full" data-act="rev">Antwort zeigen</button></div>`;
+  return `${prog()}<div class="card">${full(x)}</div><div class="row act"><button class="bad" data-act="no">Nochmal</button><button class="ok" data-act="yes">Gewusst</button></div>`}
  if(sess){const s=streak();msg="Runde geschafft: "+sess.total+" Karten, "+sess.first+" davon beim ersten Versuch ("+Math.round(sess.first/sess.total*100)+" %). Serie: "+s+(s===1?" Tag":" Tage")+".";sess=null}
  return `<h1>Vocabulary</h1>${syLine()}${msg?`<div class="card">${esc(msg)}</div>`:""}
  <div class="dg"><div class="dl"><div style="margin:12px 0"><button class="full" data-act="start" ${d?"":"disabled style=opacity:.5"}>${d?"Lernen starten ("+d+" fällig)":"Heute nichts fällig"}</button></div>
@@ -238,7 +264,7 @@ function vAdd(){return `<h1>Neue Unit</h1><div class="card"><p>Schick mir den Sc
  <p class="mut" id="bmsg">${esc(bmsg)}</p>
  <details><summary class="mut">Alternative: als Text kopieren oder einfügen</summary>
  <div class="row"><button class="sec" data-act="exp">Backup kopieren</button><button class="sec" data-act="rst">Backup einfügen</button></div>
- <p class="mut">Zum Einfügen den Text oben in das große Feld setzen.</p></details></div>`}
+ <p class="mut">Zum Einfügen den Text oben in das große Feld setzen.</p></details></div><p class="mut">Fassung 3 vom 23.12.2026</p>`}
 function setBMsg(t){bmsg=t;const e=$("#bmsg");if(e)e.textContent=t}
 function setMsg(t){msg=t;const e=$("#impmsg");if(e)e.textContent=t}
 document.addEventListener("click",e=>{const t=e.target.closest("[data-act]");if(!t)return;const a=t.dataset.act,id=t.dataset.id;
@@ -247,12 +273,12 @@ document.addEventListener("click",e=>{const t=e.target.closest("[data-act]");if(
  else if(a==="mday"){cdk=(cdk===id)?null:id;render()}
  else if(a==="go"){open=id;render();scrollTo(0,0)}
  else if(a==="back"){open=null;render()}
- else if(a==="exs"){startEx(id);render()}else if(a==="exc"){chk();render()}else if(a==="exx"){ex=null;render()}
+ else if(a==="exs"){startEx(id);render()}else if(a==="ms"){ex.sel=+id;render()}else if(a==="mo"){pick(id);render();seeQ()}else if(a==="exc"){chk();render();scrollTo(0,0)}else if(a==="exx"){ex=null;render()}
  else if(a==="start"){const q0=due().sort(()=>Math.random()-.5);sess={q:q0,rev:false,total:q0.length,done:0,first:0,miss:{}};msg="";render()}
- else if(a==="rev"){sess.rev=true;render()}
+ else if(a==="rev"){sess.rev=true;render();scrollTo(0,0)}
  else if(a==="yes"||a==="no"){const k=sess.q.shift(),p=S.prog[k]||{box:0};bump(1);
   if(a==="yes"){p.box=Math.min(5,(p.box||0)+1);p.due=Date.now()+IV[p.box]*DAY;sess.done++;if(!sess.miss[k])sess.first++}else{p.box=0;p.due=Date.now();sess.miss[k]=1;sess.q.push(k)}
-  S.prog[k]=p;save();sess.rev=false;render()}
+  S.prog[k]=p;save();sess.rev=false;render();scrollTo(0,0)}
  else if(a==="imp"){try{const arr=JSON.parse($("#imp").value.replace(/```json|```/g,""));let n=0;const u=Math.max(1,...S.words.map(x=>+x.unit||1))+1; // ein Block = eine Unit
   (Array.isArray(arr)?arr:[arr]).forEach(o=>{if(!o||!o.w||!o.d)return;const id=slug(o.w);if(byId(id))return;
    S.words.push({id,w:o.w,t:o.t||"",ipa:o.ipa||"",de:o.de||"",d:o.d,ex:o.ex||"",syn:o.syn||[],ant:o.ant||[],rel:o.rel||[],fam:o.fam||[],col:o.col||[],reg:o.reg||"",cl:o.cl,sc:o.sc,unit:o.unit||u});n++});
@@ -273,7 +299,6 @@ document.addEventListener("change",e=>{const t=e.target;if(t.id!=="bfile"||!t.fi
  r.onerror=()=>setBMsg("Datei konnte nicht gelesen werden.");r.readAsText(f)});
 document.addEventListener("input",e=>{const t=e.target;
  if(t.dataset.cl!=null){ex.ans[t.dataset.cl]=t.value}
- else if(t.dataset.m!=null){ex.ans[t.dataset.m]=t.value}
  else if(t.dataset.own){S.own[t.dataset.own]=t.value;S.ownT[t.dataset.own]=Date.now();save(1200)}
  else if(t.id==="q")list(t.value)});
 /* Abgleich zwischen Geräten.
