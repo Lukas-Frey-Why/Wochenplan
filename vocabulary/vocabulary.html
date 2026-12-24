@@ -58,6 +58,7 @@ input.gap{width:9.5rem;display:inline-block;padding:4px 8px;margin:0 4px}select{
 .dr h2{margin-top:12px}
 .sy{display:flex;align-items:baseline;gap:8px;margin:-6px 0 14px}.sy i{flex:none;width:8px;height:8px;border-radius:50%;background:var(--mut)}.sy i.ok{background:var(--ok)}.sy i.go{background:var(--hl)}.sy i.no{background:var(--bad)}.card .sy{margin:10px 0 0}
 @media (min-width:860px){#app:has(.dg){max-width:1120px}.dg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}.dg .mc{aspect-ratio:auto;height:42px}.dg{zoom:1.2}}
+html.app #app,html.app #app:has(.act){padding-top:32px}
 .xw .mut{margin:0 0 10px}.xh{display:flex;align-items:center;gap:14px;margin:0 0 8px}.xh h1{margin:0}.xh button{padding:9px 14px}#app:has(.xw){padding-bottom:66px}
 .mt,.ms,.mo,.ma,.cz{display:grid;gap:8px;align-content:start}.mt{gap:12px}.mo{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 .q,.o{display:grid;align-items:center;gap:10px;width:100%;box-sizing:border-box;min-height:50px;padding:7px 9px 7px 14px;text-align:left;font-weight:400;line-height:1.35;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px}
@@ -66,10 +67,29 @@ input.gap{width:9.5rem;display:inline-block;padding:4px 8px;margin:0 4px}select{
 .act{position:sticky;bottom:calc(53px + env(safe-area-inset-bottom,0px));z-index:1;margin:0;padding:10px 0 12px;background:var(--bg)}
 .fin{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .ma{position:sticky;bottom:calc(53px + env(safe-area-inset-bottom,0px));background:var(--bg);padding:8px 0 10px}
-.bank{position:sticky;top:env(safe-area-inset-top,0px);z-index:1;background:var(--bg);margin:0;padding:6px 0 10px}.cz{margin-bottom:12px}.cz .card{margin:0;padding:9px 14px;line-height:1.75}.cz .res{margin-top:0;line-height:1.4}
+.bank{position:sticky;top:env(safe-area-inset-top,0px);z-index:1;background:var(--bg);margin:0;padding:6px 0 10px}.bank{align-items:center;min-height:36px}.bt{padding:6px 14px;min-height:36px;font-size:.92rem}.cz{margin-bottom:12px}.cz .card{margin:0;padding:9px 14px;line-height:1.75}.cz .res{margin-top:0;line-height:1.4}
 @media (max-width:599px){.q,.o{font-size:.9rem;min-height:46px;gap:8px;padding:5px 7px 5px 10px}.o{padding-left:6px;line-height:1.25}.lt{width:28px;height:28px}.xw .mut{font-size:.82rem;line-height:1.35}}
-@media (min-width:860px){#app:has(.xw){max-width:1120px}.mt{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:20px}.mo{grid-template-columns:minmax(0,1fr)}.ma{position:static;padding:0}#app:has(.act),#app:has(.fu){max-width:1080px}#app:has(.act){padding-top:10px;padding-bottom:54px}#app:has(.act) .card{margin:0;padding:13px 16px}#app:has(.act) .pg{margin:0 0 8px}.act{padding:8px 0 9px}.fu{display:grid;grid-template:"a b" auto "c b" 1fr/minmax(0,1fr) minmax(0,1fr);gap:0 32px}.fa{grid-area:a}.fb{grid-area:b}.fc{grid-area:c}.fu .lab{margin-top:5px}.fu .chips{gap:5px;margin:3px 0 5px}.fc textarea{min-height:110px}.cz{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
-label.btn{position:relative;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:600;border-radius:10px;padding:12px 16px;cursor:pointer;background:var(--accbg);color:var(--acc);overflow:hidden}label.btn input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}details{margin-top:14px}summary{cursor:pointer}
+@media (min-width:860px){#app:has(.xw){max-width:1120px}.mt{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:20px}.mo{grid-template-columns:minmax(0,1fr)}.ma{position:static;padding:0}#app:has(.act),#app:has(.fu){max-width:1080px}#app:has(.act){padding-top:10px;padding-bottom:54px}#app:has(.act) .card{margin:0;padding:13px 16px}#app:has(.act) .pg{margin:0 0 8px}.act{padding:8px 0 9px}.fu{display:grid;grid-template:"a b" auto "c b" 1fr/minmax(0,1fr) minmax(0,1fr);gap:0 32px}.fa{grid-area:a}.fb{grid-area:b}.fc{grid-area:c}.fu .lab{margin-top:5px}.fu .chips{gap:5px;margin:3px 0 5px}.cz{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+a.btn{text-decoration:none}label.btn,a.btn{position:relative;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:600;border-radius:10px;padding:12px 16px;cursor:pointer;background:var(--accbg);color:var(--acc);overflow:hidden}label.btn input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}details{margin-top:14px}summary{cursor:pointer}
+.wz{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.wz .word{flex:0 1 auto}.ton{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:5px;min-width:42px;min-height:38px;padding:5px 11px;border-radius:99px;background:var(--accbg);color:var(--acc);font-size:.8rem;line-height:1}.ton.an{background:var(--acc);color:var(--card)}.ton svg{display:block}
+.ex:has(.ton){display:flex;align-items:center;gap:10px;padding:3px 10px}.ex .tr{font-style:normal}.nur{font-weight:500}.ex .ton{min-width:38px;min-height:34px;padding:4px 8px}.hs{margin-top:6px}
+a.lk{color:var(--acc);font-weight:600;font-size:.86rem;text-underline-offset:3px;white-space:nowrap}
+/* Fotos: --r ist Breite zu Höhe, so wird möglichst wenig abgeschnitten */
+.bi{container-type:size;display:flex;gap:8px;height:200px;margin:10px 0 2px}.bi:has(figure+figure){height:136px}.bi figure{position:relative;margin:0;flex:0 1 auto;min-width:0;height:100%;width:calc(100cqh*var(--r,1.5));border-radius:12px;overflow:hidden;background:var(--line)}.bi img{display:block;width:100%;height:100%;object-fit:cover}.bi figcaption{position:absolute;left:0;right:0;bottom:0;padding:12px 8px 4px;font-size:.6rem;line-height:1.25;background:linear-gradient(transparent,rgba(0,0,0,.62));overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bi figcaption a{color:#fff;text-decoration:none}
+.fc .lab{margin-top:8px}
+.kz{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.kb{flex:none;padding:8px 13px;font-size:.88rem;white-space:nowrap}.kw{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:6px 10px;font-weight:600;font-size:.88rem}.info{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 8px}.info button{flex:none;padding:6px 12px}.gr{font-size:1.15rem}
+.nw{display:grid;gap:12px;align-items:start}.nw>div{display:grid;gap:12px;min-width:0}.nw .card{margin:0}.sr{display:flex;gap:10px;margin-top:10px}.sr input{flex:1;min-width:0}.sr button{flex:none}
+.bd{display:grid;gap:8px}.b{display:block;width:100%;text-align:left;font-weight:400;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:9px 14px;line-height:1.35}.b.on{background:var(--accbg);border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc)}.b b{display:block}.b span{color:var(--mut);font-size:.88rem}
+.th{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px;margin:10px 0}.th button{position:relative;padding:0;aspect-ratio:4/3;background:var(--line);border:0;border-radius:10px;overflow:hidden}.th img{display:block;width:100%;height:100%;object-fit:cover}.th .on{box-shadow:0 0 0 2px var(--card),0 0 0 5px var(--acc)}
+.fm label{display:block;font-weight:600;font-size:.88rem;color:var(--mut);margin-top:8px}.fm input,.fm textarea{margin-top:3px;font-weight:400;color:var(--ink)}.fm textarea{min-height:62px}
+.pv{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px}.pv .bi{flex:0 1 calc(200px*var(--s,1.5))}.pv .bi:has(figure+figure){flex-basis:calc(136px*var(--s,3) + 16px)}.pv .rw{flex:1 1 180px}.dr3>*:first-child{flex:1.8}.rw{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.rw>*{flex:0 1 auto;padding:10px 14px}.src{font-size:.78rem;line-height:1.45;color:var(--mut);margin:0}
+nav{z-index:2}.act{box-shadow:0 5px 0 var(--bg)}
+@media (max-width:759px){.fu{display:flex;flex-direction:column}.fu>*{min-width:0}.fu>.kz{order:-2}.fc{display:contents}.fc .bi{order:-1;margin:10px 0 6px}}
+@media (max-width:420px){nav button{flex:1 1 auto;font-size:.88rem;line-height:22px;padding:14px 2px;white-space:nowrap}.dr3{gap:6px}.dr3>*{padding:10px 4px;min-width:0;font-size:.88rem;line-height:1.25}.dr3>*:first-child{flex:1.4}}
+@media (min-width:860px){.fu{grid-template:"k k" auto "a b" auto "c b" 1fr/minmax(0,1fr) minmax(0,1fr)}.fu>.kz{grid-area:k}#app:has(.nw){max-width:1120px}.nw{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}.fc{display:flex;flex-direction:column;min-height:0}.fc textarea{min-height:56px;height:56px}.fc .bi,.fc .bi:has(figure+figure){flex:1 1 118px;min-height:112px;max-height:270px;height:auto;margin:6px 0 0}.fc.n1{flex-direction:row;gap:14px}.fc.n1 .bi{flex:0 0 calc(30% + 18%*var(--r,1.5))}.fc.n1 .es{flex:1;display:flex;flex-direction:column}.fc.n1 textarea{flex:1;height:auto}
+#app:has(.act) .fu{min-height:min(620px,calc(100dvh - 216px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px)))}html.app #app:has(.act) .fu{min-height:min(620px,calc(100dvh - 238px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px)))}#app:has(.dt) .fu{min-height:min(580px,calc(100dvh - 285px - env(safe-area-inset-bottom,0px)))}html.app #app:has(.dt) .fu{min-height:min(580px,calc(100dvh - 303px - env(safe-area-inset-bottom,0px)))}
+#app:has(.nw),#app:has(.dt),#app:has(.dg){padding-bottom:calc(58px + env(safe-area-inset-bottom,0px))}.nw #imp{min-height:58px;height:58px}.pv .bi,.pv .bi:has(figure+figure){height:140px;flex-basis:calc(140px*var(--s,1.5) + 16px)}}
+@media (min-width:760px) and (max-width:859px){#app:has(.fu){max-width:788px}.fu{display:grid;grid-template:"k k" auto "a b" auto "c b" 1fr/minmax(0,1fr) minmax(0,1fr);gap:0 24px}.fu>.kz{grid-area:k}.fa{grid-area:a}.fb{grid-area:b}.fc{grid-area:c}}
 </style></head><body>
 <div id="app"></div>
 <nav id="nav"></nav>
@@ -118,10 +138,529 @@ BASE.push(
 {"w": "unpleasant", "t": "adjective", "ipa": "/ʌnˈpleznt/", "de": "unangenehm", "d": "not enjoyable or nice", "ex": "Losing his job was a very unpleasant experience.", "syn": ["disagreeable", "nasty"], "ant": ["pleasant", "enjoyable"], "rel": ["a bitter pill to swallow"], "fam": ["pleasant", "pleasantly", "unpleasantly"], "col": ["an unpleasant surprise", "an unpleasant smell", "unpleasant experience"], "reg": "neutral", "unit": 3},
 {"w": "risk", "t": "noun", "ipa": "/rɪsk/", "de": "Risiko", "d": "the possibility that something bad or unpleasant will happen", "ex": "Gambling is fun, but you have to accept the risk of losing money.", "syn": ["danger", "hazard"], "ant": ["safety", "certainty"], "rel": ["a bitter pill to swallow"], "fam": ["risky", "risk (v)"], "col": ["take a risk", "run the risk of", "at risk", "a high risk"], "reg": "neutral", "unit": 3}
 );
+/* Fotos und Aufnahmen von Muttersprachlern zu den mitgelieferten Karten, alle geprüft:
+   [Fotos, Aufnahme des Worts bei Wikimedia Commons, Akzent, Nummer des Satzes mit Aufnahme bei Tatoeba, Satz, Deutsch] */
+const MED={"take-sth-with-a-pinch-of-salt":[["f/ff/Seasalt.jpg|Relativity, CC BY-SA 4.0|150",
+"f/f7/Onzeker.jpg|ambroo, CC0|137"],
+"2f/En-us-pinch of salt.ogg","US|pinch of salt",2985685,"I always take what Tom says with a grain of salt.","Was Tom sagt, nehme ich nie ganz ernst. (US: grain, GB: pinch)"],
+"be-paid-peanuts":[["3/36/Roasted_Peanuts_with_shell.jpg|Sanjay Acharya, CC BY-SA 4.0|151",
+"f/f9/Euro_coins_in_hand.jpg|Santeri Viinamäki, CC BY-SA 4.0|133"],
+"76/En-us-peanuts.ogg","US|peanuts",9037234,"We're working for peanuts.","Wir arbeiten für einen Hungerlohn."],
+"spill-the-beans":[["d/d0/Coffee_beans_spilling_out_of_a_cup.jpg|Christoph, CC0|150",
+"9/9b/Telling_Secrets_(Unsplash).jpg|Ben White, CC0|150"],
+"65/En-au-spill the beans.ogg","AU",2958535,"Tom was going to lie, but he ended up spilling the beans.","Tom wollte lügen, aber schließlich hat er alles ausgeplaudert."],
+"no-use-crying-over-spilled-milk":[["3/36/Badam_milk_spilled.jpg|DEEPAN RAJA .M, CC BY-SA 4.0|133",
+"3/39/Emotion_(Unsplash).jpg|Lily & Moon, Tom Pumford, CC0|162"],
+"f3/En-uk-dont cry over spilt milk.ogg","UK|don’t cry over spilt milk",51897,"There's no use crying over spilt milk.","Was vorbei ist, ist vorbei."],
+"cut-down-on":[["a/ac/Würfelzucker_--_2018_--_3582.jpg|Dietmar Rabich, CC BY-SA 4.0|150",
+"b/b7/Have_you_tried_quit_smoking.jpg|Sarah Johnson, CC BY-SA 2.5|150"],
+"91/En-au-cut down.ogg","AU|cut down",7735701,"My doctor told me to cut down on salt.","Mein Arzt hat mir gesagt, ich solle meinen Salzkonsum einschränken."],
+"go-off":[["1/13/Mouldy_bread.jpg|Matt Wharton, CC BY-SA 2.0|133",
+"d/d1/Rotten_Apple_05.jpg|Shams948, CC0|118"],
+"60/En-au-go off.ogg","AU"],
+"pick-at":[["f/fc/Set_breakfast_leftover_Rose_Cafe_West_Green_Road_Tottenham_London_England_01.jpg|Acabashi, CC BY-SA 4.0|150"],
+"c8/En-au-pick at.ogg","AU",239059,"Don't pick at your food.","Stochere nicht in deinem Essen herum."],
+"dig-in":[["e/e0/Friends_eating_lunch_in_diner_(Unsplash).jpg|Dan Gold, CC0|133",
+"f/f2/Burger_Brezel_02_ies.jpg|Frank Vincentz, CC BY-SA 3.0|134"],
+"a3/En-au-dig in.ogg","AU"],
+"enthusiasm":[["5/53/Cheering_concertgoers_(Unsplash).jpg|Ezra Jeffrey, CC0|150",
+"c/c9/Joyful_sunset._(Unsplash).jpg|Austin Schmid, CC0|178"],
+"a7/En-uk-enthusiasm.ogg","UK",8383972,"Your enthusiasm is contagious.","Deine Begeisterung ist ansteckend."],
+"upset":[["1/19/Frustrated_woman_working_on_laptop_in_a_bright_kitchen.jpg|Shixart1985, CC BY 2.0|150",
+"c/c4/Scared_woman_sitting_by_window_covering_her_face_with_hands_in_a_room_during_a_rainy_day.jpg|Shixart1985, CC BY 2.0|67"],
+"c7/En-us-upset-verb-adj.ogg","US",4500114,"I was very upset.","Ich war sehr verärgert."],
+"ages":[["3/38/Hourglass_with_sand.jpg|John Morgan, CC BY 2.0|68",
+"5/58/Roman_numerals_on_alarm_clock_(Unsplash).jpg|Ales Krivec, CC0|134"],
+"c8/En-us-ages.ogg","US",7835764,"I haven't seen them for ages.","Ich habe sie schon seit einer Ewigkeit nicht mehr gesehen."],
+"reliable":[["8/8a/Guide_dog_and_Sydney_Trains_EMU_Waratah_priority_seating_North_Shore_Northern_and_Western_Line_Sydney_P1350338.jpg|John Robert McPherson, CC BY-SA 4.0|75",
+"6/69/Hermandad_-_friendship.jpg|Rufino, CC BY-SA 2.0|138"],
+"01/En-us-reliable.ogg","US",2187825,"I heard it from a reliable source.","Das habe ich aus zuverlässiger Quelle gehört."],
+"ruin":[["1/18/Caterpillar_349EL_at_a_demolition_site_in_Sunnyvale.jpg|Grendelkhan, CC BY-SA 4.0|178",
+"a/a1/Broken_Plate.jpg|ProjectManhattan, CC BY-SA 3.0|178"],
+"85/En-us-ruin.ogg","US",11175737,"You've ruined the party.","Du hast die Party ruiniert."],
+"indiscreetly":[["d/d9/Whispering_girls.jpg|Kayla Kay, CC BY 2.0|150",
+"e/e1/Secret_(Unsplash).jpg|Kristina Flour, CC0|156"],
+"ab/LL-Q1860 (eng)-Vealhurl-indiscreet.wav","UK|indiscreet",3436782,"Tom was indiscreet.","Tom war indiskret."],
+"-be-in-hot-water":[["1/14/Boiling_water.jpg|GRAN, CC BY 3.0|133",
+"1/1a/Japanese_car_accident.jpg|Shuets Udono, CC BY-SA 2.0|178"],
+"ce/En-au-hot water.ogg","AU|hot water",2195463,"He's in hot water.","Er sitzt in der Patsche."],
+"the-pot-calling-the-kettle-black":[["9/98/Mad_Anthony_Wayne_kettle.jpg|Niagara, CC BY-SA 3.0|151",
+"b/b7/Pot_Kettle_Black.jpg|J Horsefjord, CC BY 2.0|133"],
+"cb/En-au-pot calling the kettle black.ogg","AU",7120487,"That's the pot calling the kettle black.","Da schimpft ein Esel den anderen Langohr."],
+"drink-like-a-fish":[["9/96/Carassius_wild_golden_fish_2013_G1.jpg|George Chernilevsky, gemeinfrei|170",
+"b/b7/Open_beer_bottles_(Unsplash).jpg|Thomas Picauly, CC0|150"],
+"23/En-au-drink like a fish.ogg","AU",9472700,"Tom smokes like a chimney and drinks like a fish.","Tom raucht wie ein Schlot und säuft wie ein Loch."],
+"raise-a-glass-to-sb":[["9/90/Restaurant_Swan_Lake_Beer,_Agano-shi,_Niigata-pref,_Japan_(Unsplash).jpg|Yutacar, CC0|151",
+"6/6e/Vertragsunterzeichnung_Sessionsvertrag_und_Rathausempfang_2015-2510.jpg|Raimond Spekking, CC BY-SA 4.0|100"],
+"","",2044981,"Tom raised his glass and said, \"To the happy couple!\"","Tom hob sein Glas und sagte: „Auf das glückliche Paar!“"],
+"drink-up":[["a/a9/Grand_Rapids_Brewing_Co.,_Grand_Rapids,_United_States_(Unsplash).jpg|Robert Mathews, CC0|212",
+"7/70/Beer_glass_Mac_Hardy.jpg|René Hourdry, CC BY-SA 4.0|133"],
+"","",11031298,"Drink up. We've got to go.","Trink dein Glas aus! Wir müssen gehen!"],
+"water-down":[["0/0b/Emptying_a_glass_bottle_(Unsplash).jpg|Benjamin Voros, CC0|150",
+"9/91/Glencairn_Glasses_and_Water_Jug.jpg|Lord van Tasm, CC BY-SA 3.0|118"],
+"24/En-au-water down.ogg","AU",68645,"I suspect they water down the beer in that pub.","Ich befürchte, in der Kneipe verwässern sie das Bier."],
+"knock-back":[["2/25/Summer-Tequila_shots.jpg|Andrzej, CC0|178"],
+"c6/En-au-knock back.ogg","AU"],
+"fill-up":[["8/80/Filling_a_glass_with_water_in_a_kitchen_sink_closeup.jpg|Shixart1985, CC BY 2.0|150",
+"b/b2/Fueling_diesel_car_20180227.jpg|Santeri Viinamäki, CC BY-SA 4.0|133"],
+"74/LL-Q1860 (eng)-Vealhurl-fill up.wav","UK",2109209,"I filled up the vase with water.","Ich habe die Blumenvase mit Wasser gefüllt."],
+"hangover":[["1/1e/Headache-1557872_960_720.jpg|Phee, CC0|100",
+"3/32/Empty_beer_bottles_on_grass.jpg|Santeri Viinamäki, CC BY-SA 4.0|133"],
+"f3/En-us-hangover.ogg","US",4700002,"I have a terrible hangover.","Ich habe einen schrecklichen Kater."],
+"thirsty":[["4/43/Woman_drinks_water_in_a_fitness_outfit_in_her_home_after_a_workout_session.jpg|Shixart1985, CC BY 2.0|150",
+"9/9f/Cracks_in_the_Earth_(Unsplash).jpg|Brad Helmink, CC0|150"],
+"b6/En-us-thirsty.ogg","US",5294551,"I feel thirsty.","Ich habe Durst."],
+"speech":[["7/7c/Microphone_stands_in_a_venue_ready_for_a_speech_or_performance_during_an_evening_event.jpg|Shixart1985, CC BY 2.0|150",
+"3/30/Auntu_at_Bangla_WikiConference_2026_-_Day_2_-_Speaker_at_the_podium_(DSC06508).jpg|Wikimedia Bangladesh, CC BY-SA 4.0|150"],
+"83/En-us-speech.ogg","US",294104,"He delivered a speech.","Er hat eine Rede gehalten."],
+"hypocrite":[["5/5e/Venetian_Mask_(2).jpg|Tyler de Noche, CC BY-SA 4.0|75"],
+"96/Hypocrite-us-pron.ogg","US",4495407,"What a hypocrite!","Was für ein Heuchler!"],
+"-be-a-picture-of-health":[["4/45/Jogging_Woman_in_Grass.jpg|Mike Baird, CC BY 2.0|125",
+"7/70/Mother_Nature,_Summer_(Unsplash).jpg|Autumn Goodman, CC0|150"],
+"",""],
+"-be-back-on-one-s-feet":[["2/28/Plaster_leg_cast_20050723.jpg|Dx220b, CC BY-SA 3.0|133",
+"1/16/Taylor_Jacobs_2015_(Unsplash).jpg|Taylor Jacobs, CC0|150"],
+"68/En-au-on one's feet.ogg","AU|on one’s feet",3409174,"Tom will be back on his feet soon.","Tom wird bald wieder auf den Beinen sein."],
+"a-bitter-pill-to-swallow":[["3/37/Pill_2.jpg|JESHOOTS.com, CC0|150",
+"9/97/Disgust_expression_cropped.jpg|iamagenious (Flickr), CC BY 2.0|70"],
+"d7/En-au-bitter pill to swallow.ogg","AU",1648227,"It's a bitter pill to swallow.","Das ist eine bittere Pille."],
+"get-a-taste-of-one-s-own-medicine":[["a/a9/Cough_Syrup_(5021872492).jpg|watashiwani, CC BY 2.0|178",
+"1/18/Burglar.jpg|Urheber unbekannt, gemeinfrei|150"],
+"09/En-au-taste of one's own medicine.ogg","AU",8073039,"Let's give Tom a taste of his own medicine.","Lass es uns Tom mit gleicher Münze heimzahlen."],
+"get-over-sth-":[["8/84/A_woman_supporting_herself_with_a_walking_frame.jpg|rawpixel.com, CC0|145"],
+"b6/En-au-get over.ogg","AU",1977724,"You'll get over it.","Du wirst darüber hinwegkommen."],
+"fight-off-sth-":[["0/0b/Confident_Boxer_(Unsplash).jpg|Matheus Ferrero, CC0|150",
+"2/2d/Thermometer_(Fever)_with_Mask_(50838355502).jpg|Alabama Extension, CC0|186"],
+"a5/LL-Q1860 (eng)-Flame, not lame-fight off.wav","US",10509794,"Tom tried to fight off the attackers.","Tom versuchte, die Angreifer abzuwehren."],
+"break-out-in":[["5/52/Urticaria_associated_with_'breakfast,_lunch,_and_dinner_sign'.jpg|Whispyhistory, CC0|133"],
+"86/En-au-break out.ogg","AU|break out",10711308,"Tom broke out in a cold sweat.","Tom brach in kalten Schweiß aus."],
+"come-down-with":[["2/2b/Influenza.jpg|Mojpe, CC0|67",
+"f/f2/Treatments_and_Supplies_for_the_Common_Cold_(37652567495).jpg|NIAID, CC BY 2.0|117"],
+"93/En-au-come down with.ogg","AU",45624,"The twins have come down with measles.","Die Zwillinge haben sich Masern eingefangen."],
+"overcome":[["e/ee/Leichtathletik_Gala_Linz_2018_men´s_110m_hurdles_Okafor-6401.jpg|Isiwal, CC BY-SA 4.0|150",
+"d/d5/Climber_Summit_Manaslu_8163m.jpg|Martin, CC BY 3.0|133"],
+"e6/En-us-overcome.ogg","US",7127097,"Tom has overcome many obstacles.","Tom hat viele Schwierigkeiten überwunden."],
+"rash":[["7/7f/TSW_eczema_sleeves.jpg|Heidi Akselin, CC BY-SA 4.0|80"],
+"44/En-us-rash.ogg","US",4250343,"How long have you had this rash?","Wie lange hast du schon diesen Ausschlag?"],
+"sickness":[["f/f2/Treatments_and_Supplies_for_the_Common_Cold_(37652567495).jpg|NIAID, CC BY 2.0|117",
+"f/f7/Hospital_bed_at_Pok_Oi_Hospital.jpg|Peachyeung316, CC BY-SA 4.0|133"],
+"03/En-us-sickness.ogg","US",282101,"Fever indicates sickness.","Fieber deutet auf Krankheit hin."],
+"miss":[["5/5a/Waiting_For_The_Train_(Unsplash).jpg|Amos Bar-Zeev, CC0|150"],
+"f8/LL-Q1860 (eng)-Vealhurl-miss.wav","UK",9253259,"Tom missed the speech.","Tom hat die Rede verpasst."],
+"unpleasant":[["9/9a/HEAMAGOGUS.jpeg|41330 (Pixabay), CC0|129",
+"b/bd/Pile_of_garbage_(8372997400).jpg|Fredrik Rubensson, CC BY-SA 2.0|260"],
+"e1/LL-Q1860 (eng)-Vealhurl-unpleasant.wav","UK",4023984,"It has an unpleasant taste.","Das hat einen unangenehmen Geschmack."],
+"risk":[["5/58/Indian_tightrope_girl_performing_folk_art_Baunsa_Rani_(Crop_2).jpg|IamMM u. a., CC BY-SA 4.0|163",
+"b/bd/Slot_machine.jpg|Jeff Kubina, CC BY-SA 2.0|150"],
+"2e/En-us-risk.ogg","US",12001946,"We underestimated the risk.","Wir unterschätzten das Risiko."]};
 const DAY=864e5,IV=[0,1,2,4,8,16];
 const TR={"be sceptical about":"skeptisch gegenüber sein","doubt":"bezweifeln","swallow sth whole":"etw. unkritisch glauben","believe every word":"jedes Wort glauben","a pittance":"ein Hungerlohn","be underpaid":"unterbezahlt sein","earn a fortune":"ein Vermögen verdienen","be overpaid":"überbezahlt sein","let the cat out of the bag":"die Katze aus dem Sack lassen","keep sth under your hat":"etw. für sich behalten","keep it a secret":"es geheim halten","what is done is done":"was geschehen ist, ist geschehen","let bygones be bygones":"Vergangenes ruhen lassen","dwell on the past":"der Vergangenheit nachhängen","cut back on":"etw. einschränken","reduce":"reduzieren","increase":"erhöhen, steigern","eat more of":"mehr davon essen","spoil":"verderben","turn bad":"schlecht werden","stay fresh":"frisch bleiben","keep":"sich halten (Essen)","nibble at":"knabbern an","toy with":"herumstochern in","tuck in":"zulangen, reinhauen","eagerness":"Eifer","passion":"Leidenschaft","apathy":"Teilnahmslosigkeit","indifference":"Gleichgültigkeit","distressed":"bestürzt, verzweifelt","unhappy":"unglücklich","calm":"ruhig","content":"zufrieden","a long time":"eine lange Zeit","forever":"für immer","a moment":"ein Moment","a second":"eine Sekunde","dependable":"verlässlich","trustworthy":"vertrauenswürdig","unreliable":"unzuverlässig","wreck":"zerstören, ruinieren","destroy":"zerstören","improve":"verbessern","save":"retten","carelessly":"nachlässig","tactlessly":"taktlos","discreetly":"diskret","cut out":"etw. ganz weglassen","pick on":"schikanieren","pick up":"aufheben, abholen","exaggerate":"übertreiben","pay":"bezahlen","payment":"Bezahlung","underpaid":"unterbezahlt","enthusiastic":"begeistert","enthusiastically":"begeistert (Adverb)","enthusiast":"Fan, Enthusiast","upset (v)":"aufregen, verärgern","upsetting":"aufwühlend","age":"Alter","rely on":"sich verlassen auf","reliability":"Zuverlässigkeit","reliably":"zuverlässig (Adverb)","ruin (n)":"Ruin, Untergang","ruined":"ruiniert","indiscreet":"indiskret","indiscretion":"Indiskretion, Taktlosigkeit","discreet":"diskret"};
 const TR2={"be in trouble": "in Schwierigkeiten sein", "be in the doghouse": "in Ungnade sein, Ärger haben", "be off the hook": "aus dem Schneider sein", "be in the clear": "aus dem Schneider sein, nichts zu befürchten haben", "trouble": "Ärger, Schwierigkeiten", "land in hot water": "in Schwierigkeiten geraten", "get into hot water": "in Teufels Küche kommen", "double standards": "Doppelmoral", "criticise": "kritisieren", "a case of the pot calling the kettle black": "ein Fall von „Wer im Glashaus sitzt …“", "drink heavily": "viel trinken", "booze": "saufen, zechen", "be teetotal": "abstinent sein, keinen Alkohol trinken", "stay sober": "nüchtern bleiben", "drink": "trinken", "drinker": "Trinker/in", "drunk": "betrunken", "drink like a fish at parties": "auf Partys wie ein Loch saufen", "toast sb": "auf jdn. anstoßen", "propose a toast to sb": "einen Toast auf jdn. ausbringen", "glass": "Glas", "raise a glass to the bride and groom": "das Glas auf Braut und Bräutigam erheben", "finish your drink": "austrinken", "down": "runterkippen", "drink up, please": "Bitte austrinken", "drink up before the pub closes": "austrinken, bevor der Pub schließt", "dilute": "verdünnen", "thin": "verdünnen, strecken", "concentrate": "konzentrieren, eindicken", "strong": "stark", "water": "Wasser", "watery": "wässrig", "water down a drink": "ein Getränk verdünnen", "water down a proposal": "einen Vorschlag abschwächen", "neck": "runterkippen", "sip": "nippen", "knock back a shot": "einen Shot hinunterkippen", "knock back a whiskey": "einen Whiskey hinunterkippen", "top up": "nachfüllen, auffüllen", "refill": "nachfüllen", "empty": "leeren, leer", "full": "voll", "fill up a glass": "ein Glas auffüllen", "fill up the tank": "volltanken", "the morning after": "der Morgen danach", "be sober": "nüchtern sein", "have a hangover": "einen Kater haben", "a terrible hangover": "ein schrecklicher Kater", "cure a hangover": "einen Kater kurieren", "parched": "völlig ausgedörrt, sehr durstig", "quenched": "gestillt", "thirst": "Durst", "feel thirsty": "Durst haben", "thirsty work": "durstig machende Arbeit", "address": "Ansprache", "talk": "Vortrag, Rede", "silence": "Stille, Schweigen", "speak": "sprechen", "speaker": "Redner/in, Sprecher/in", "give a speech": "eine Rede halten", "make a speech": "eine Rede halten", "a wedding speech": "eine Hochzeitsrede", "two-faced person": "falscher Mensch, Heuchler/in", "honest person": "ehrlicher Mensch", "hypocrisy": "Heuchelei", "hypocritical": "scheinheilig", "a complete hypocrite": "ein kompletter Heuchler", "call sb a hypocrite": "jdn. einen Heuchler nennen", "be in the pink": "kerngesund sein", "glow with health": "vor Gesundheit strahlen", "look ill": "krank aussehen", "look run down": "abgekämpft aussehen", "vitality": "Vitalität, Lebenskraft", "healthy": "gesund", "health": "Gesundheit", "look a picture of health": "kerngesund aussehen", "the picture of health": "die Gesundheit in Person", "recover": "sich erholen", "be up and about": "wieder auf den Beinen sein", "be laid up": "bettlägerig sein, außer Gefecht sein", "be bedridden": "bettlägerig sein", "be back on your feet": "wieder auf den Beinen sein", "get back on your feet": "wieder auf die Beine kommen", "back on your feet again": "wieder auf den Beinen", "a hard blow": "ein harter Schlag", "a tough pill to swallow": "eine schwer zu schluckende Pille", "a blessing": "ein Segen", "good news": "gute Nachrichten", "be a bitter pill to swallow": "eine bittere Pille sein", "find it a bitter pill to swallow": "es als bittere Pille empfinden", "be paid back in your own coin": "mit gleicher Münze heimgezahlt bekommen", "reap what you sow": "ernten, was man sät", "get off scot-free": "ungeschoren davonkommen", "medicine": "Medizin", "give sb a taste of their own medicine": "jdm. die eigene Medizin zu schmecken geben", "finally get a taste of your own medicine": "endlich die eigene Medizin zu schmecken bekommen", "recover from": "sich erholen von", "shake off": "abschütteln", "succumb to": "erliegen", "overcome": "überwinden", "get over": "überwinden, sich erholen", "get over a cold": "eine Erkältung überstehen", "get over an illness": "eine Krankheit überwinden", "get over a shock": "einen Schock verkraften", "resist": "widerstehen, abwehren", "ward off": "abwehren", "catch": "sich einfangen, erwischen", "fight": "kämpfen", "fighter": "Kämpfer/in", "fight off a cold": "eine Erkältung abwehren", "fight off an infection": "eine Infektion abwehren", "fight off a virus": "ein Virus abwehren", "develop a rash": "einen Ausschlag bekommen", "clear up": "abheilen, sich bessern", "outbreak": "Ausbruch", "break out in a rash": "einen Ausschlag bekommen", "break out in spots": "Pickel bekommen", "break out in a sweat": "ins Schwitzen geraten", "allergic reaction": "allergische Reaktion", "contract": "sich zuziehen", "come down with a cold": "sich eine Erkältung einfangen", "come down with the flu": "die Grippe bekommen", "come down with a virus": "sich ein Virus einfangen", "conquer": "besiegen", "give in to": "nachgeben", "overcame": "überwand", "overcome (pp)": "überwunden", "overcome a difficulty": "eine Schwierigkeit überwinden", "overcome an obstacle": "ein Hindernis überwinden", "overcome an illness": "eine Krankheit überwinden", "skin irritation": "Hautreizung", "spots": "Pickel, Flecken", "an itchy rash": "ein juckender Ausschlag", "a rash on your skin": "ein Hautausschlag", "illness": "Krankheit", "disease": "Krankheit", "sick": "krank", "sicken": "krank machen, anwidern", "suffer from sickness": "unter Krankheit leiden", "sickness absence": "krankheitsbedingte Abwesenheit", "morning sickness": "Schwangerschaftsübelkeit", "skip": "auslassen, schwänzen", "not make it to": "es nicht schaffen zu", "attend": "teilnehmen", "missing": "fehlend", "missed": "verpasst", "miss a lesson": "eine Stunde verpassen", "miss the bus": "den Bus verpassen", "miss an opportunity": "eine Gelegenheit verpassen", "disagreeable": "unangenehm", "nasty": "fies, unangenehm", "pleasant": "angenehm", "enjoyable": "erfreulich", "pleasantly": "angenehm (Adverb)", "unpleasantly": "unangenehm (Adverb)", "an unpleasant surprise": "eine unangenehme Überraschung", "an unpleasant smell": "ein unangenehmer Geruch", "unpleasant experience": "unangenehme Erfahrung", "danger": "Gefahr", "hazard": "Gefahr, Risiko", "safety": "Sicherheit", "certainty": "Gewissheit", "risky": "riskant", "risk (v)": "riskieren", "take a risk": "ein Risiko eingehen", "run the risk of": "Gefahr laufen", "at risk": "gefährdet", "a high risk": "ein hohes Risiko"};Object.keys(TR2).forEach(k=>{if(!TR[k])TR[k]=TR2[k]});
-let S={words:[],prog:{},own:{},unit:{}},tab="learn",sess=null,open=null,msg="",bmsg="";
+/* Eigene Wörter nachschlagen, ohne KI und ohne Schlüssel.
+   Bedeutungen, Aussprache:      freedictionaryapi.com (Daten aus Wiktionary), Ersatz api.dictionaryapi.dev
+   Deutsch, Synonyme, Familie:   en.wiktionary.org und simple.wiktionary.org
+   Beispielsätze:                tatoeba.org (viele mit Aufnahme von Muttersprachlern), simple.wiktionary.org, Wiktionary
+   Aufnahmen der Wörter:         Wikimedia Commons, verzeichnet im englischen Wiktionary
+   Fotos:                        commons.wikimedia.org, dazu die Titelbilder der Wikipedia
+   Fehlt das deutsche Wort:      api.mymemory.translated.net übersetzt die Definition, e.auto=true heißt: bitte prüfen */
+const WB=(()=>{
+const enc=encodeURIComponent,uniq=a=>[...new Set(a)],kl=s=>String(s).toLowerCase(),flach=a=>[].concat(...a);
+// 429 heißt: zu viele Anfragen in kurzer Zeit. Dann kurz warten und bis zu zweimal neu versuchen.
+const holen=(u,ms,n=0)=>{const c=new AbortController(),t=setTimeout(()=>c.abort(),ms||10000);return fetch(u,{signal:c.signal}).then(r=>r.status===404?null:r.ok?r.json():r.status===429&&n<2?new Promise(z=>setTimeout(z,1800*(n+1))).then(()=>holen(u,ms,n+1)):Promise.reject(new Error(r.status))).finally(()=>clearTimeout(t))};
+const PRAE='on|upon|in|to|with|at|about|for|from|of|into|against|over|by|off|out|up|down|away|through|around|along|after|back|towards?',ENDE=new RegExp(' ('+PRAE+')$');
+// Was getippt wurde, in der Reihenfolge, in der es nachgeschlagen wird. n: Stichwort bleibt wie getippt, weil nur ein Teil im Wörterbuch steht.
+function lesarten(q){const s=String(q).replace(/[“”„"]/g,'').replace(/[’‘`´]/g,"'").replace(/[.!?,;:]+\s*$/,'').replace(/\s+/g,' ').trim().replace(/\bsb's\b/gi,"someone's").replace(/\bsb\b/gi,'someone').replace(/\bsth\b/gi,'something').replace(/(\S) \(?(someone|something|somebody)\)?$/i,'$1');
+ const o=s.replace(/^(to|an?|the) (?=\S)/i,''),art=/^to /i.test(s)?'verb':/^an? /i.test(s)?'noun':'',c=[],dazu=(w,n)=>{if(!w)return;(/^\S*$/.test(w)?[kl(w),w]:[w,kl(w)]).forEach(x=>{if(!c.some(y=>y.w===x))c.push({w:x,n})})};
+ if(o!==s&&s.split(' ').length>2)dazu(s);dazu(o);if(o!==s)dazu(s);
+ let k=o.replace(/^be /i,'');if(k!==o)dazu(k,1);while(/ /.test(k)&&ENDE.test(k)){k=k.replace(ENDE,'');dazu(k,1)}
+ return{o,art,c}}
+const FULL=/^(the|and|for|with|from|are|was|been|being|one|that|which|who|its|something|someone|some|any|not|etc|used|usually|especially|very|this|these|into|about|have|has|having|other|such|more|than|person|thing|people|you|they|means|mean)$/;
+const wrt=s=>uniq(kl(s).replace(/\([^)]*\)|\[[^\]]*\]/g,' ').split(/[^a-z]+/).filter(x=>x.length>2&&!FULL.test(x)).map(x=>x.replace(/(ing|ed|es|s)$/,'').replace(/e$/,'')));
+const nah=(a,b)=>{const x=wrt(a),y=wrt(b);if(!x.length||!y.length)return 0;return x.filter(q=>y.includes(q)).length/Math.min(x.length,y.length)};
+const lautschrift=s=>s.replace(/[.͜͡‿]/g,'').replace(/ɹ/g,'r').replace(/\((r|ə)\)/g,(m,x)=>x==='r'?'':'ə').replace(/ɛ/g,'e').replace(/ɚ/g,'ə').replace(/ɝː?/g,'ɜː');
+async function wbuch(w){let j;try{j=await holen('https://freedictionaryapi.com/api/v1/entries/en/'+enc(w))}catch(e){
+  const a=await holen('https://api.dictionaryapi.dev/api/v2/entries/en/'+enc(w));
+  j=a&&{entries:flach(a.map(x=>(x.meanings||[]).map(m=>({partOfSpeech:m.partOfSpeech,pronunciations:(x.phonetics||[]).filter(p=>p.text).map(p=>({type:'ipa',text:p.text})),senses:m.definitions.map(d=>({definition:d.definition,examples:d.example?[d.example]:[],synonyms:d.synonyms,antonyms:d.antonyms}))}))))}}
+ const o={ipa:'',forms:[],s:[]};((j&&j.entries)||[]).forEach(e=>{if(e.language&&e.language.code!=='en')return;
+  const p=(e.pronunciations||[]).filter(x=>x.type==='ipa'&&/^\//.test(x.text)),b=p.find(x=>/UK|Received|British/i.test((x.tags||[]).join()))||p[0];if(b&&!o.ipa)o.ipa=lautschrift(b.text);
+  (e.forms||[]).forEach(f=>{if(f.word&&!(f.tags||[]).includes('canonical'))o.forms.push(f.word)});
+  let vor='';const add=(x,ob)=>{let d=String(x.definition||'').replace(/\s+/g,' ').trim();const r=(x.tags||[]).some(t=>/^(form|alt)[ -]of$/.test(t))||FORM.test(d),kurz=d;ob=ob||vor;
+   if(ob&&!r&&/\b(of|for|in|on|to|with|from) (that|this|such|these|those) \w+\W*$/.test(d))d=ob.replace(/[.;:]\s*$/,'')+': '+d.replace(/^\([^)]*\)\s*/,'').replace(/^[A-Z](?=[a-z ])/,kl);vor=kurz;
+   if(d)o.s.push({t:kl(e.partOfSpeech||''),d,vw:r?ziel(d):'',schr:r&&/spelling/i.test(d),kurz:/^(?:\([^)]*\) )?(ellipsis|clipping|short for|abbreviation|initialism)/i.test(d),ex:(x.examples||[]).filter(q=>typeof q==='string'&&q.length<130),syn:x.synonyms||[],ant:x.antonyms||[]});(x.subsenses||[]).forEach(u=>add(u,kurz))};(e.senses||[]).forEach(x=>add(x))});
+ return o.s.length?o:null}
+const FORM=/^(?:\([^)]*\) )?(?:simple past|past tense|past participle|present participle|plural|third-person|comparative|superlative|inflection|gerund|alternative|ellipsis|clipping|misspelling|nonstandard|obsolete (?:form|spelling)|eye dialect|[^;:.]{0,50}\b(?:standard|British|American|US|UK|Commonwealth|dated|archaic|rare|former|informal)\b[^;:.]{0,30}\b(?:spelling|form))\b[^;]*? (?:of|for) /i;
+const ziel=d=>((/^.*? (?:of|for) ([^.:;("“]+)/.exec(d.replace(/^(\([^)]*\)\s*)+/,''))||[])[1]||'').trim();
+// Seiten aus einem Wiktionary laden, {Titel: Quelltext}. Beim englischen nur der Abschnitt „English“.
+async function seiten(t,wo,direkt){const m={};t=uniq(t.filter(Boolean)).slice(0,30);if(!t.length)return m;
+ const j=await holen('https://'+(wo||'en')+'.wiktionary.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&redirects=1&format=json&formatversion=2&origin=*&titles='+enc(t.join('|'))),q=(j&&j.query)||{};
+ (q.pages||[]).forEach(p=>{if(p.revisions){const x=p.revisions[0].slots.main.content;m[p.title]=wo||/\/translations$/.test(p.title)?x:(x.split(/^==\s*English\s*==\s*$/m)[1]||'').split(/^==[^=]/m)[0]}});
+ if(!direkt)(q.redirects||[]).forEach(r=>{if(m[r.to]&&!m[r.from])m[r.from]=m[r.to]});return m}
+const link=s=>s.replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g,'$1').replace(/'''?/g,'').replace(/&nbsp;/g,' ').trim();
+const teile=s=>link(s).split('|').map(x=>x.replace(/<[^>]*>/g,'').trim()).filter(x=>x&&!/^\w+=/.test(x)&&!/:/.test(x));
+const ART=/^(Noun|Proper noun|Verb|Adjective|Adverb|Phrase|Prepositional phrase|Interjection|Preposition|Conjunction|Pronoun|Proverb|Idiom|Determiner|Numeral)$/;
+function lies(x){const o={tr:[],syn:[],ant:[],abl:[],ton:[],datei:[],siehe:'',ipa:''};let art='',ab='',g='',cur='';(x||'').split('\n').forEach(l=>{let m;
+  if(m=/^=+\s*([^=]+?)\s*=+\s*$/.exec(l)){ab=m[1];if(ART.test(ab)){art=kl(ab);cur=''}return}
+  if(m=/\{\{IPA\|en\|(\/[^/|}]+\/)/.exec(l)){const uk=/\b(RP|UK|SSB|Received|Britain|England)\b/.test(l);if(uk&&!o.uk||!o.ipa){o.ipa=lautschrift(m[1]);o.uk=uk}return}
+  if(m=/^\[\[(?:File|Image):([^|\]]+)\|(.*)\]\]\s*$/i.exec(l)){o.datei.push([m[1].trim(),link(m[2])]);return}
+  if(m=/\{\{audio\|en\|([^|}]+)([^}]*)\}\}/.exec(l)){o.ton.push({f:m[1].trim(),z:m[2]});return}
+  if(m=/^\{\{trans-top(?:-also|-see)?\|?(.*)\}\}\s*$/.exec(l)){g=teile(m[1])[0]||'';return}
+  if(m=/^\{\{trans-see\|(.*)\}\}/.exec(l)){const z=teile(m[1]).pop();if(z&&!o.siehe)o.siehe=z.replace(/\/translations.*|#.*/,'');return}
+  if(/^\*:?\s*German\s*:/.test(l)){const t=[...l.matchAll(/\{\{tt?\+?\|de\|([^{}]+)\}\}/g)].map(q=>{const z=link(q[1]);return((/(?:^|\|)alt=([^|]+)/.exec(z)||[])[1]||z.split('|')[0]).trim()}).filter(Boolean);if(t.length)o.tr.push({art,g,de:uniq(t)});return}
+  if(m=/^#+\s+(.*)/.exec(l)){cur=link(m[1].replace(/\{\{(?:lb|lbl|label|tlb)\|[^}]*\}\}/g,'').replace(/\{\{[^|}]*\|(?:en\|)?([^}|]*)[^}]*\}\}/g,'$1'));return}
+  [...l.matchAll(/\{\{(syn|synonyms|ant|antonyms)\|en\|([^{}]*)\}\}/g)].forEach(q=>o[q[1].slice(0,3)].push({art,cur,l:teile(q[2])}));
+  if(/^(Synonyms|Antonyms)$/.test(ab)&&/^\*/.test(l)){const t=[...l.matchAll(/\{\{l(?:ink)?\|en\|([^{}|]+)/g)].map(q=>link(q[1]));if(t.length)o[kl(ab.slice(0,3))].push({art,cur:(/\{\{(?:sense|s)\|(?:en\|)?([^}]*)/.exec(l)||['',''])[1],l:t})}
+  if(/^(Derived|Related) terms$/.test(ab)){[...l.matchAll(/\{\{(?:col|der|rel)\d?(?:-u)?\|en\|([^{}]*)/g)].forEach(q=>o.abl.push(...flach(teile(q[1]).map(z=>z.split(',')))));[...l.matchAll(/\{\{l(?:ink)?\|en\|([^{}|]+)/g)].forEach(q=>o.abl.push(link(q[1])));if(/^\|/.test(l))o.abl.push(...flach(teile(l.replace(/\}\}\s*$/,'')).map(z=>z.split(','))))}});
+ o.abl=uniq(o.abl.map(z=>z.trim()).filter(Boolean));return o}
+// Simple English Wiktionary: einfache Beispielsätze, Synonyme und Gegenteile für Lernende. Zitate (Lieder, Bücher) bleiben draußen.
+function einfach(x){const o={s:[],syn:[],ant:[],abl:[]};let ab='',c=null;(x||'').split('\n').forEach(l=>{let m;
+  if(m=/^=+\s*([^=]+?)\s*=+\s*$/.exec(l)){ab=m[1];c=null;return}
+  if(m=/^#[:*]+\s*(.*)/.exec(l)){const z=link(m[1].replace(/\{\{(?:ux|usex|examples?)\|(?:en\|)?([^{}|]*)[^{}]*\}\}/g,'$1').replace(/\{\{[^{}]*\}\}/g,'')).replace(/^''|''$/g,'').replace(/^The (?=(are|were)\b)/,'There ').trim();
+   if(c&&z.length>12&&z.length<130&&!/--|—|–|https?:|<|\{\{|^["“]/.test(z))c.ex.push(z);return}
+  if(m=/^#\s*([^#].*)/.exec(l)){c={d:link(m[1].replace(/\{\{[^{}]*\}\}/g,'')),ex:[]};o.s.push(c);return}
+  const k=/^Synonym/i.test(ab)?'syn':/^(Antonym|Opposite)/i.test(ab)?'ant':/^(Related|Derived|Other)/i.test(ab)?'abl':'';
+  if(k&&/^\*/.test(l))[...l.matchAll(/\[\[([^\]|]+)/g)].forEach(q=>o[k].push(q[1]))});return o}
+const deutsch=(x,art)=>{const l=lies(x).tr,b=l.find(q=>!art||q.art===art)||(art?null:l[0]);return b?b.de.slice(0,2).join(', '):''};
+// Mögliche Mitglieder der Wortfamilie. Übrig bleibt nur, was im Wiktionary eine deutsche Übersetzung hat.
+function familie(w,art,abl){if(/[ -]/.test(w))return[];const e=w.replace(/e$/,''),y=w.replace(/y$/,'i'),c=[];
+ if(art==='adjective')c.push(/ic$/.test(w)?w+'ally':/le$/.test(w)?w.replace(/le$/,'ly'):y+'ly',y+'ness',w.replace(/ant$/,'ance'),w.replace(/ent$/,'ence'),w.replace(/able$/,'ability'),w.replace(/ous$/,''),w.replace(/ful$/,''),'un'+w);
+ if(art==='verb')c.push(e+'er',e+'or',e+'ing',w+'ment',e+'ion',e+'ation',e+'able',w.replace(/ify$/,'ification'));
+ if(art==='noun')c.push(w.replace(/(e?r|or)$/,''),w.replace(/ness$/,''),w.replace(/iness$/,'y'),w.replace(/ance$/,'ant'),w.replace(/ence$/,'ent'),w.replace(/(at)?ion$/,''),w.replace(/ion$/,'e'),w+'y',w+'ful',w+'less');
+ const st=w.slice(0,Math.max(4,w.length-3));return uniq(abl.filter(x=>/^[a-z]+$/.test(x)&&x.startsWith(st)&&x.length<w.length+6).slice(0,5).concat(c)).filter(x=>x!==w&&x.length>2).slice(0,11)}
+const LAB={intransitive:'intransitiv',transitive:'transitiv',informal:'informell',colloquial:'umgangssprachlich',formal:'formell',slang:'Slang',literary:'literarisch',poetic:'poetisch',dated:'veraltend','old-fashioned':'veraltend',archaic:'veraltet',obsolete:'veraltet',humorous:'scherzhaft',derogatory:'abwertend',offensive:'beleidigend',vulgar:'vulgär',figurative:'bildlich',figuratively:'bildlich',UK:'britisch',British:'britisch',US:'amerikanisch',uncountable:'unzählbar',rare:'selten',euphemistic:'beschönigend'};
+const FACH=/engineering|computing|chemistry|physics|medicine|law|nautical|military|zoology|botany|automotive|mathematics|biology|grammar|linguistics|music|sports|cricket|baseball|finance|heraldry|geology|regular expressions?|India|Nigeria|Scotland|Australia|Ireland|mining|cooking|computer|programming|theater|philosophy|anatomy/i;
+const rang=l=>/obsolete|archaic/i.test(l)?3:/dated|historical|rare|dialect/i.test(l)?2:FACH.test(l)?1:0;
+const GROSS=/^(I|God|Jesus|Christ\w*|Jews?|Jewish|Muslims?|Islamic|Hindus?|Buddhis\w+|Catholics?|English|British|Scottish|Irish|Welsh|Americans?|German\w*|French|Spanish|Italian|Russian|Chinese|Japanese|Indian|African|Europe\w*|Asian|Latin|Greek|Roman|Death|Satan|Earth)\b/;
+// Definition so schreiben wie in den Units: ohne Kennzeichnung vorn, klein, nicht zu lang
+function klar(d){const m=/^((?:\([^)]*\)\s*)+)(?=\S)/.exec(d),lab=m?m[1].split(/[(),]/).map(x=>x.trim()).filter(Boolean):[],dabei=lab.filter(x=>/^(of|in|with|used|by|for|as|when|after|especially) /.test(x));let s=m?d.slice(m[0].length):d;const mit=/\[with ([a-z]+)\b/.exec(s);
+ s=s.replace(/\s*\[(?:with|from|\d)[^\]]*\]/g,'').replace(/[.;:]\s*$/,'').trim();if(s.length>120&&s.lastIndexOf(';',120)>25)s=s.slice(0,s.lastIndexOf(';',120)).trim();
+ if(/^[A-Z][a-z' ,]/.test(s)&&!GROSS.test(s))s=kl(s[0])+s.slice(1);return{d:(dabei.length?'('+dabei.join(', ')+') ':'')+s,lab,mit:mit?mit[1]:''}}
+const PLATZ=/\b(?:someone|somebody|something|one)(?:'s)?\b/;
+const saetze=(w,art)=>holen('https://api.tatoeba.org/unstable/sentences?lang=eng&sort=relevance&include=audios'+(art==='de'?'&trans:lang=deu&limit=40':art==='ton'?'&showtrans:lang=deu&has_audio=yes&limit=20':'&limit=20')+'&q='+enc(PLATZ.test(w)&&/ /.test(w)?w.replace(PLATZ,' ').replace(/\s+/g,' ').trim():'"'+w.replace(/^be /,'')+'"'),9000).then(j=>((j&&j.data)||[]).map(s=>({en:String(s.text||'').replace(/’/g,"'"),de:((s.translations||[]).flat().find(q=>q.lang==='deu')||{}).text||'',a:(s.audios||[]).length?s.id:0})).filter(s=>s.en&&s.en.length<120));
+const still=p=>p.catch(()=>[]);
+const formen=(w,f)=>uniq([w].concat(f,/[ '-]/.test(w)?[]:[w+'s'])).sort((a,b)=>b.length-a.length);
+// Welche Form des Wortes steht im Satz? Eigennamen wie „Carolina Reaper“ zählen nicht für „reaper“.
+const muster=x=>{x=x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');return/ /.test(x)?x.replace(/\b(?:someone|somebody|one)'s\b/g,"(?:my|your|his|her|its|our|their|[A-Za-z]+'s)").replace(/\b(?:someone|somebody|something)\b/g,"(?:[A-Za-z']+ ){0,2}[A-Za-z']+"):x};
+function stelle(s,f){for(const x of f){const m=new RegExp('(^|[^A-Za-z-])('+muster(x)+')(?![A-Za-z-])','i').exec(s);if(m){const i=m.index+m[1].length;if(m[2][0]===x[0]||!i||/["“'.!?:]\s*$/.test(s.slice(0,i)))return[i,m[2]]}}return null}
+const treffer=(s,f)=>(stelle(s,f)||[0,''])[1],luecke=(s,f)=>{const m=stelle(s,f);return m?[s.slice(0,m[0])+'___'+s.slice(m[0]+m[1].length),m[1]]:null};
+const staemme=x=>kl(x).replace(/\([^)]*\)/g,'').split(/[ ,/]+/).filter(y=>!/^(sich|jeman\w*|jmdn?\.?|jmdm\.?|etwas|etw\.|de[nrms]|die|das|eine?[nrms]?|in|zu|auf|an|von|mit|bei|)$/.test(y)).map(y=>y.replace(/(ieren|en|ern|eln|n|er|e)$/,''));
+const passt=(satz,de)=>de.some(x=>{const l=staemme(x);return l.length>0&&l.every(t=>t.length>2&&new RegExp('(^|[^a-zäöüß])(ge|an|ab|auf|aus|be|ein|ver|zu)?'+t.replace(/[^a-zäöüß]/g,'.'),'i').test(satz))});
+// Feste Verbindungen aus den Sätzen: Steht zweimal dasselbe kleine Wort dahinter, gehört es dazu (dwell in sth, commute to work, reluctant to do sth).
+function wendungen(w,t,F,l){const c={};l.forEach(s=>{const f=stelle(s.en,F),m=f&&new RegExp('^ ('+PRAE+')\\b(?: ([a-z]+)(?=[.!?,]|$))?','i').exec(s.en.slice(f[0]+f[1].length));if(m)(c[kl(m[1])]=c[kl(m[1])]||[]).push(kl(m[2]||''))});
+ return Object.keys(c).filter(p=>c[p].length>1).sort((a,b)=>c[b].length-c[a].length).slice(0,2).map(p=>{const l=c[p],n=l.find((x,i)=>x&&l.indexOf(x)!==i&&!/^(it|this|that|him|them|me|you|us|her|here|there)$/.test(x))||'';return p==='to'&&!n&&t!=='adjective'?'':w+' '+p+' '+(p==='to'&&t==='adjective'?'do sth':n||'sth')}).filter(Boolean)}
+// Steht das Wort im Satz als Nomen? Davor steht dann ein Artikel oder Ähnliches, manchmal mit Adjektiv (my daily commute).
+const DAVOR=/\b(an?|the|my|your|his|her|its|our|their|this|that|these|those|no|every|each)\s+$/i,DAVOR2=/\b(an?|the|my|your|his|her|its|our|their|this|that|these|those|no|every|each)\s+(?:[a-z]*(?:ly|al|ous|ful|y|ic|ive|less|ble|ed|ing|ish|long|short|old|new|good|bad|big|great|little|last|next|first|same|whole)\s+)?$/i,BIBEL=/\b(saith|unto|thee|thou|thy|ye|behold|LORD|hath|shalt)\b/i;
+const typ=(t,w,lab)=>{t=t.replace(/^(name|proper noun)$/,'noun').replace(/^(prep_phrase|prepositional phrase)$/,'phrase');if(!/ /.test(w))return t;
+ if(t==='verb'&&new RegExp('^[a-z]+( [a-z]+)? ('+PRAE+')$','i').test(w)&&!/ (the|an?|one's) /.test(w))return'phrasal verb';
+ return lab.includes('idiomatic')||/^(verb|idiom)$/.test(t)?'idiom':t==='preposition'?'phrase':t};
+/* Ergebnis: {w,s:[Bedeutung],von,teil,auch} oder {leer:true,w,sug:[Vorschläge]}. Eine Bedeutung hat die Felder eines Worts im Lexikon,
+   dazu sx (Sätze, bester zuerst; g ist die Güte), F (Wortformen) und die noch zu prüfenden Listen synx, antx, famx, colx. */
+async function suche(q,tiefe,art0){const L0=lesarten(q),art=(art0||L0.art).replace('-','');let b=null,w='',n=0;
+ for(const x of tiefe?[{w:q},{w:kl(q)}]:L0.c){b=await wbuch(x.w);if(b){w=x.w;n=x.n||0;break}}
+ // Redewendungen stehen oft unter ihrem Kern: „cost an arm and a leg“ unter „an arm and a leg“. Dann hilft die Suche in den Titeln.
+ let titel=[],unter='';if(!b&&!tiefe&&/ /.test(L0.o)){const kw=L0.o.split(' ').filter(y=>y.length>2&&!LEER.test(y)).slice(-3);
+  if(kw.length)try{const j=await holen('https://en.wiktionary.org/w/api.php?action=query&list=search&srlimit=8&srnamespace=0&format=json&origin=*&srsearch='+enc(kw.map(y=>'intitle:'+y).join(' ')));titel=((j.query||{}).search||[]).map(x=>x.title)}catch(e){}
+  const eins=x=>' '+kl(x).replace(/\b(my|your|his|her|its|our|their|one's)(?= )/g,"someone's")+' ',ganz=eins(L0.o),t=titel.filter(x=>/ /.test(x)&&ganz.includes(eins(x))).sort((x,y)=>y.length-x.length)[0];if(t){b=await wbuch(t);if(b){w=unter=t;n=/\b(not|no|never)\b|n't\b/.test(ganz.replace(eins(t),' '))?0:1}}}
+ if(!b){let sug=[];try{const j=await holen('https://en.wiktionary.org/w/api.php?action=opensearch&profile=fuzzy&limit=8&format=json&origin=*&search='+enc(kl(L0.o))),a=uniq(titel.slice(0,3).concat(j[1]||[])).filter(x=>kl(x)!==kl(L0.o)),s=await seiten(a);sug=a.filter(x=>s[x]).slice(0,4)}catch(e){}return{leer:true,w:L0.o,sug}}
+ const echt=b.s.filter(x=>!x.vw),verw=uniq(b.s.map(x=>x.vw).filter(v=>v&&v!==w));
+ // Nur eine Form (dwelt) oder eine andere Schreibweise (colour): beim eigentlichen Wort weiterlesen
+ if(!echt.length){const v=verw[0];if(!v||(tiefe||0)>1)return{leer:true,w,sug:[]};const r=await suche(v,(tiefe||0)+1,art||'-');if(r.leer)return r;
+  if(b.s.find(x=>x.vw===v).schr){r.s.forEach(e=>{if(e.w===r.w){e.w=w;e.ipa=b.ipa||e.ipa;e.F=uniq(formen(w,b.forms).concat(e.F))}});r.w=w}else if(kl(v)!==kl(w)&&!r.von)r.von=w;return r}
+ const v2=tiefe||n?'':(b.s.find(x=>x.kurz&&/ /.test(x.vw)&&kl(x.vw)!==kl(w))||{}).vw,neben=v2?suche(v2,1).catch(()=>({})):null;
+ const wort=n?L0.o:w,wo=n?kl(L0.o).indexOf(kl(w)):-1,rest=wo<0?'':L0.o.slice(wo+w.length);
+ const [p,pe,ts]=await Promise.all([seiten([w,w+'/translations']).catch(()=>({})),seiten([wort,w],'simple').catch(()=>({})),tiefe&&!art0?[]:still(saetze(wort,'de'))]),L=lies((p[w]||'')+'\n'+(p[w+'/translations']||'')),E=einfach((pe[wort]||'')+(wort!==w?'\n'+(pe[w]||''):''));
+ if(!L.tr.length&&L.siehe&&L.siehe!==w)try{const z=await seiten([L.siehe,L.siehe+'/translations']);L.tr=lies((z[L.siehe]||'')+'\n'+(z[L.siehe+'/translations']||'')).tr}catch(e){}
+ const F=formen(w,b.forms).map(x=>x+rest),abl=uniq(L.abl.concat(E.abl)),laenger=abl.filter(z=>/ /.test(z)&&treffer(z,[w,w[0].toUpperCase()+w.slice(1)])&&kl(z)!==kl(wort));
+ let S=echt.map((x,i)=>{const k=klar(x.d);return{x,i,k,r:rang(k.lab.join()),de:[]}});
+ // Übersetzungen der passenden Bedeutung zuordnen, übrige als eigene Bedeutung anbieten
+ const uebrig=[];L.tr.forEach(t=>{const c=S.filter(s=>!t.art||s.x.t===t.art||s.x.t==='name'||/phrase|idiom|proverb/.test(t.art)).map(s=>[nah(t.g,s.x.d),s]).sort((a,b)=>b[0]-a[0]||a[1].r-b[1].r)[0];
+  if(c&&(c[0]>=.34||L.tr.length===1&&S.filter(s=>s.r<2).length===1))c[1].de.push(...t.de);else if(t.g)uebrig.push(t)});
+ uebrig.forEach((t,i)=>{const e=L.tr.find(q=>q.art===t.art)===t&&S.find(q=>q.x.t===t.art&&q.i<50);if(e&&!e.de.length&&e.r<2){e.de=t.de;return}S.push({x:{t:t.art,d:t.g,ex:[],syn:[],ant:[]},i:50+i,k:klar(t.g),r:0,de:t.de})});
+ const haeufig=d=>ts.filter(z=>z.de&&passt(z.de,[d])).length;S.forEach(s=>{s.de=uniq(s.de).map((d,i)=>[d,i,haeufig(d)]).sort((a,b)=>b[2]-a[2]||a[1]-b[1]).slice(0,3).map(x=>x[0])});
+ // Reihenfolge: gesuchte Wortart, üblich vor veraltet, mit Übersetzung vor ohne. Bei „dwell on“ nur Bedeutungen, zu denen „on“ gehört.
+ S.forEach(s=>{s.zu=n&&(new RegExp('\\b'+rest.trim()+'\\b').test(s.x.d)||E.s.some(e=>treffer(e.d,F)&&nah(e.d,s.x.d)>=.5))});if(S.some(s=>s.zu))S=S.filter(s=>s.zu);
+ S.sort((a,b)=>(art?(a.x.t!==art)-(b.x.t!==art):0)||a.r-b.r||!a.de.length-!b.de.length||a.i-b.i);if(S.filter(s=>s.r<2).length>1)S=S.filter(s=>s.r<2);
+ const gut=S.filter(s=>s.de.length||s.x.ex.length);if(gut.length)S=S.filter(s=>s.r<1||gut.includes(s));S=S.filter(s=>gut.includes(s)).concat(S.filter(s=>!gut.includes(s))).slice(0,Math.max(neben?2:3,Math.min(5,gut.length)));
+ E.s.forEach(e=>{const c=S.map(s=>[nah(e.d,s.x.d),s]).sort((a,b)=>b[0]-a[0])[0];e.zu=c&&c[0]>=.34?c[1]:S.length===1?S[0]:null});
+ const arten=uniq(S.map(q=>q.x.t)).length;
+ const M=S.map((s,nr)=>{const lab=s.k.lab,t=typ(s.x.t,wort,lab),einzig=!n&&s.r<2&&S.filter(q=>q.r<2).length===1,allein=einzig||s.zu,sx=[],dazu=(en,de,g,a)=>{if(g>0&&treffer(en,F)&&!laenger.some(z=>kl(en).includes(kl(z)))&&!sx.some(q=>q.en===en))sx.push({en,de,g,a:a||0})},wert=q=>q.g+(q.a&&q.g>=1.7?3:0);
+  // Güte eines Satzes: 6 deutsche Übersetzung passt, 5 steht im Wörterbuch bei dieser Bedeutung, 2 nur eine Bedeutung möglich, um 1 unsicher, 0 gehört zu einer anderen.
+  // Sichere Sätze mit Aufnahme kommen zuerst.
+  const guete=z=>{if(z.de&&passt(z.de,s.de))return 6;if(z.de&&S.some(q=>q!==s&&passt(z.de,q.de)))return 0;let g=allein?2:1;const f=stelle(z.en,F),v=f?z.en.slice(0,f[0]):'';
+   if(arten>1&&(s.x.t==='verb'&&DAVOR.test(v)||s.x.t==='noun'&&!DAVOR2.test(v)))g=.4;return BIBEL.test(z.en)?g-.3:g};
+  s.x.ex.forEach(z=>dazu(z,'',/^[A-Z"'].*[.!?]["']?$/.test(z)?5:3));E.s.forEach(e=>e.ex.forEach(z=>dazu(z,'',e.zu===s?4:e.zu?0:1)));
+  const aus=k=>flach(L[k].filter(q=>q.art===s.x.t&&q.cur&&nah(q.cur,s.x.d)>.5).map(q=>q.l)).concat(s.x[k],...(einzig||!L[k].some(q=>q.cur)?L[k].filter(q=>q.art===s.x.t).map(q=>q.l):[]));
+  let syn=flach(s.k.d.replace(/\([^)]*\)/g,'').split(';').map(z=>z.split(',').map(y=>y.trim().replace(/^(or|and) /,'').replace(/^(to|an?) /,''))).filter(z=>z.every(y=>/^[a-z]+$/.test(y)))).filter(y=>y.length>2);
+  if(allein||!nr)syn=E.syn.concat(syn);const inDef=z=>new RegExp('\\b'+z.replace(/[^a-z ]/gi,'.')+'\\b','i').test(s.k.d);
+  syn=uniq(syn.concat(aus('syn').sort((a,b)=>inDef(b)-inDef(a)))).filter(z=>kl(z)!==kl(w)&&/^[a-z' -]+$/i.test(z));
+  const reg=uniq(lab.map(z=>LAB[z.replace(/^(now|often|chiefly|mainly|mostly|sometimes|usually|somewhat) /,'')]).filter(Boolean)).filter(z=>s.x.t==='verb'||!/transitiv/.test(z)),beide=reg.includes('britisch')&&reg.includes('amerikanisch');
+  // Feste Verbindungen: aus der Kennzeichnung, aus der Definition („linger (on)“, „dwell on something“) und aus den Sätzen
+  const vb=[s.k.mit,(new RegExp('^[^;]*\\(('+PRAE+')\\)').exec(s.x.d)||[])[1]].concat(E.s.filter(e=>e.zu===s).map(e=>{const f=stelle(e.d,F);return f&&(new RegExp('^ ('+PRAE+')(?:/\\w+)? (some|a|the)').exec(e.d.slice(f[0]+f[1].length))||[])[1]})).filter(Boolean).map(x=>wort+' '+x+' sth');
+  const e={w:wort.replace(/\b(?:someone|somebody)\b/g,'sb').replace(/\bsomething\b/g,'sth'),t,ipa:n?'':L.uk||!b.ipa?L.ipa:b.ipa,de:s.de.join(', '),d:s.k.d,ex:'',exd:'',exa:0,sx,F,tl:n?[]:L.ton,syn:[],ant:[],rel:[],fam:[],col:[],reg:reg.filter(z=>!beide||!/^(brit|amer)i/.test(z)).join(', '),
+   nr,einzig:!!allein,datei:n?[]:L.datei.slice(0,5),synx:syn.slice(0,7),antx:uniq((allein||!nr?E.ant:[]).concat(aus('ant'))).slice(0,4),famx:familie(w,s.x.t,abl),colx:laenger.filter(z=>z.length<34&&(s.x.t!=='verb'||ENDE.test(z))).slice(0,5),such:wort,offen:!!tiefe&&!art0};
+  e.saetze=l=>{l.forEach(z=>dazu(z.en,z.de,guete(z),z.a));sx.sort((a,b)=>wert(b)-wert(a)||!a.de-!b.de||Math.abs(a.en.length-48)-Math.abs(b.en.length-48));if(!e.fest){const z=sx.find(q=>q.g>=(nr?1.7:.7));e.ex=z?z.en:'';e.exd=z?z.de:'';e.exa=z?z.a:0}
+   if(!n)e.col=uniq(vb.concat(wendungen(wort,s.x.t,F,sx.filter(q=>q.g>1||allein||!nr)))).slice(0,2)};
+  e.saetze(ts);return e});
+ if(neben){const r=await neben;if(r.s)M.splice(1,0,r.s[0])} // Verweis wie „Ellipsis of Grim Reaper“
+ return{w:wort,s:M.slice(0,6),teil:n?w:unter,auch:verw.filter(v=>!/ /.test(v)&&kl(v)!==kl(w)).slice(0,2)}}
+// Zweiter Schritt für die gewählte Bedeutung: deutsche Wörter zu Synonymen, Gegenteilen, Wortfamilie und Wendungen, fehlendes Deutsch
+async function mehr(e){if(e.fertig)return e;const grob=e.t.replace('phrasal ','').replace('idiom','verb');
+ const deutschVon=async()=>{if(e.de)return;try{const j=await holen('https://api.mymemory.translated.net/get?langpair=en%7Cde&q='+enc(e.d.replace(/\s*\([^)]*\)/g,'').slice(0,300))),r=j.responseData.translatedText;if(!r||/MYMEMORY|INVALID|LIMIT/.test(r)||kl(r)===kl(e.d))return;
+   if(!e.de){e.de=r.replace(/[.;]\s*$/,'').replace(e.t==='noun'?/^(Eine?[rsnm]?|Der|Die|Das|Jemand)\b/:/^[A-ZÄÖÜ]/,kl);e.auto=true}}catch(x){}};
+ const listen=async()=>{const alle=[].concat(e.synx,e.antx,e.famx,e.colx);if(!alle.length)return;let p={};try{p=await seiten(alle,'',1)}catch(x){}
+  const mit=(l,art)=>l.map(x=>{const g=p[x]?deutsch(p[x],art):'';return[x,g]});const ordnen=l=>{const a=l.filter(x=>x[1]).concat(l.filter(x=>!x[1]&&/ /.test(x[0])));return a.length?a:l.slice(0,2)},fest=l=>l.map(x=>x[1]?x[0]+'|'+x[1]:x[0]);
+  e.syn=fest(ordnen(mit(e.synx,/ /.test(e.w)?'':grob))).slice(0,4);e.ant=fest(ordnen(mit(e.antx,grob))).slice(0,3);e.fam=fest(mit(e.famx).filter(x=>x[1])).slice(0,4);e.colz=fest(mit(e.colx).filter(x=>x[1]))};
+ const gut=ton=>e.sx.some(q=>q.g>=1.7&&(!ton||q.a)),nach=async()=>{if(e.offen){e.offen=false;e.saetze(await still(saetze(e.such,'de')))}if(!gut(1))e.saetze(await still(saetze(e.such,'ton')));if(!gut())e.saetze(await still(saetze(e.such)))};
+ const l=listen(),d=deutschVon();await nach();await Promise.all([l,d]);e.col=uniq(e.col.concat(e.colz||[])).slice(0,4);e.fertig=true;return e}
+// ---- Aufnahmen von Muttersprachlern ----
+const akzent=(f,z)=>{const t=f+' '+z;return/Vealhurl|\b(RP|UK|GB|SSB|Britain|England|London|British)\b|^en-(uk|gb)/i.test(t)?'UK':/\b(US|GA|GenAm|America\w*|California|Atlantic)\b|^en-us/i.test(t)?'US':/\bAU\b|Australia|^en-au/i.test(t)?'AU':/\b(CA|Canada)\b|^en-ca/i.test(t)?'CA':/\b(IE|Ireland|NZ|Zealand)\b/i.test(z)?'':/India|\bIN\b|Nigeria|Pakistan/.test(z)?'IN':''};
+async function mp3(l,t){const w=l.map(q=>{const a=akzent(q.f,q.z),p=(/pos=([^|}]*)/.exec(q.z)||[])[1];return{f:q.f,a,r:(a?['UK','US','AU','CA','IN'].indexOf(a):4)+(p&&t&&!p.includes(t)?5:0)}}).filter(q=>q.a!=='IN').sort((a,b)=>a.r-b.r)[0];if(!w)return null;
+ const j=await holen('https://commons.wikimedia.org/w/api.php?action=query&prop=videoinfo&viprop=derivatives&redirects=1&format=json&formatversion=2&origin=*&titles='+enc('File:'+w.f)),v=(((j.query||{}).pages||[])[0]||{}).videoinfo,d=v&&(v[0].derivatives||[]).find(x=>/\.mp3$/.test(x.src));return d?{a:d.src,ac:w.a}:null}
+// Schreibweisen, unter denen eine Wendung im Wörterbuch stehen kann: „(be) in hot water“, „get a taste of (one's) own medicine“
+function varianten(w){const a=String(w).replace(/[()]/g,'').replace(/’/g,"'").replace(/\bsb's\b/g,"someone's").replace(/\bsb\b/g,'someone').replace(/\bsth\b/g,'something').replace(/\s+/g,' ').trim(),b=a.replace(/ (someone|something)$/,''),c=b.replace(/^(be|to|an?|the) (?=\S)/i,''),d=c.replace(/^(get|take|have|make|give) (?:(?:an?|the) )?(?=\S+ )/i,''),e=c.replace(/ (someone|something)\b/g,'');return uniq([a,b,c,e,d].filter(Boolean))}
+const kern=w=>{const v=varianten(w);return v[0].replace(/ (someone|something)$/,'').replace(/^(be|to|an?|the) (?=\S)/i,'')};
+// Gibt es die ganze Wendung nicht als Aufnahme, wird ihr Kern genommen und im Akzentfeld genannt: "US|fed up"
+async function tonWort(w,t){const v=varianten(w),k=kern(w).replace(/ (someone|something)\b/g,''),ohne=k.replace(new RegExp(' ('+PRAE+')$'),''),erst=t==='phrasal verb'||/^\S+ \S+$/.test(k)&&new RegExp(' ('+PRAE+'|up|down|out|off|away|back|over)$').test(k)?k.split(' ')[0]:'',alle=uniq(v.concat([ohne,erst].filter(Boolean))),p=await seiten(alle,'',1);
+ for(const x of alle){const l=p[x]?lies(p[x]).ton:[];if(l.length){const m=await mp3(l,t);if(m){if(x.replace(/ (someone|something)\b/g,'')!==k&&x!==v[0]&&/ /.test(k))m.ac=(m.ac||'')+'|'+x;return m}}}return null}
+// Satz mit Aufnahme zu einem Wort aus einer Unit. Einzelne Wörter nur, wenn die deutsche Übersetzung dieselbe Bedeutung zeigt.
+async function satzTon(x){const k=kern(x.w),mehr=/ /.test(k),de=String(x.de||'').split(/[,;]/).filter(y=>y.trim());
+ const wahl=l=>l.filter(z=>z.a&&z.en.length>11&&z.en.length<100).map(z=>({z,p:(z.de&&passt(z.de,de)?4:0)+(mehr?2:0)-Math.abs(z.en.length-42)/40-(BIBEL.test(z.en)?2:0)})).filter(q=>q.p>(mehr?0:2)).sort((a,b)=>b.p-a.p)[0];
+ const l=await saetze(k,'de');let g=wahl(l);if(!g&&mehr)g=wahl(await saetze(k,'ton'));return g?[g.z.a,g.z.en,g.z.de]:null}
+// ---- Fotos ----
+// Nur echte Fotos, alle von Wikimedia Commons. Ein Foto wird als Text gespeichert:
+// "a/ab/Datei.jpg|Urheber, Lizenz|150" (die Zahl ist Breite zu Höhe in Prozent, k steht für schmaler als 960 Punkte).
+const LEER=/^(an?|the|to|of|in|on|at|by|for|with|from|and|or|off|out|up|down|over|away|back|into|through|about|be|is|are|gets?|got|take|make|have|has|go|come|do|put|give|keep|let|set|turn|bring|look|like|as|its?|no|not|use|own|one|ones|one's|sb|sth|someone|something|someone's|your|my|his|her|their|pick|cut|call|calling|wrong|right|good|bad|same|long|short|big|great|last|first|next|best|better|every|under|once|all|some|any|this|that|what|when|how|who|there|than|so|too|more|very|just|only|ever|never|other|under|between|behind|across|along|if|but|you|he|she|it|we|they)$/i;
+const LEERDE=/^(auf|an|in|ins|im|am|um|zu|zum|zur|von|vom|mit|für|über|unter|nach|vor|bei|beim|aus|durch|gegen|ohne|wegen|sein|ist|haben|hat|werden|wird|machen|lassen|tun|geben|gehen|kommen|bleiben|sich|es|etwas|jemand\w*|der|die|das|den|dem|des|ein\w*|kein\w*|nicht|und|oder|sehr|ab|los|weg|hin|her|voll|gut)$/i;
+const LEERDEF=/^(who|whom|that|which|whose|what|when|where|while|than|then|so|such|some|any|all|each|every|very|too|especially|particularly|usually|often|typically|generally|sometimes|always|only|also|even|just|continue|cause|become|begin|start|try|act|action|state|quality|fact|process|used|using|being|having|doing|person|people|thing|things|way|manner|kind|type|sort|part|piece|set|certain|particular|other|others|another|more|most|less|least|much|many|few|etc|because|if|but|this|these|those|they|them|it|he|she|him|his|her|you|we|us|may|might|can|could|will|would|should|must|do|does|did|was|were|been|between|among|within|during|before|after|until|against|under|toward|towards|onto|there|here|long|new|relating|related|resemble|having|make|makes|made|making|get|getting|becoming)$/i;
+const deutschWorte=(de,wendung)=>{const r=[];String(de||'').replace(/\([^)]*\)/g,' ').replace(/(^|\s)(etw|jdn|jdm|jds|jmdn|jmdm|sich|jemand\w*|etwas)\b\.?/g,' ').split(/[,;/]/).map(s=>s.replace(/\s+/g,' ').trim()).filter(Boolean).slice(0,4).forEach((s,i)=>{const g=1-i*.12;r.push([s,g]);
+  if(/ /.test(s)){const l=s.split(' ').filter(y=>!LEERDE.test(y)&&y.length>2);if(!wendung||l.length===1&&!/^[A-ZÄÖÜ]/.test(l[0]))l.forEach(y=>r.push([y,/^[A-ZÄÖÜ]/.test(y)?g*.45:g*.75]))}else if(/[a-zäöü]{3}(e|er|el)nd$/.test(s))r.push([s.slice(0,-1),g*.8])});return r};
+const kernDef=d=>{const r=[];String(d||'').replace(/\([^)]*\)/g,' ').split(/[;.]/).slice(0,3).forEach((t,i)=>{if(/\b(not|no|without|lack\w*|un(?!der|iv|ion|it|if|iq|til|less)[a-z]{4,}|never|refus\w+|rather than)\b/i.test(t)||/\b(someone|somebody|something) (on|off|up|down|out|in|over|away|along|around)\b/i.test(t))return;t.toLowerCase().replace(/'s\b/g,'').split(/[^a-z-]+/).filter(y=>y.length>2&&!LEER.test(y)&&!LEERDEF.test(y)).slice(0,4).forEach((y,j)=>r.push([y,1-i*.2-j*.15]))});return r};
+const nurText=h=>String(h||'').replace(/<[^>]*>/g,'').replace(/&amp;/g,'&').replace(/&[a-z#0-9]+;/gi,' ').replace(/\s+/g,' ').trim();
+const CO='https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&origin=*',II='&prop=imageinfo&iiprop=url|size|mime|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|Categories|DateTimeOriginal&iiurlwidth=500';
+const FREI=' filetype:bitmap incategory:"Images from Unsplash|Files from Pexels|Images from Pixabay"',PREIS=' filetype:bitmap haswbstatement:P6731=Q63348069|P6731=Q63348049|P6731=Q63348040';
+// Gemälde, Zeichnungen, Karten, Logos, alte Buchseiten, KI-Bilder und Unpassendes fallen heraus
+const KEIN=/\b(paintings?|drawings?|engravings?|lithographs?|illustrations? (?:of|by|from)|woodcuts?|etchings?|watercolou?rs?|manuscripts?|maps?|diagrams?|logos?|coats? of arms|postage stamps?|posters|cartoons?|comics?|caricatures?|clip ?art|book covers?|screenshots?|AI[- ]generated|artificial intelligence|computer-generated|3D (models?|renders?)|PD[- ]Art|PD[- ]old|art by|sculptures?|statues?|nud(?:e|es|ity)|naked|topless|erotic\w*|sexual\w*|genital\w*|corpses?|dead (?:people|bodies)|autops\w+|executions?)\b/i;
+function foto(p){const i=p.imageinfo&&p.imageinfo[0],z=i&&/\/commons\/thumb\/(\w\/\w\w\/([^/?]+))\/\d+px-\2(?:\?|$)/.exec(i.thumburl||'');if(!z||!/jpe?g|webp/.test(i.mime)||i.width<600)return null;
+ const m=i.extmetadata||{},v=k=>nurText((m[k]||{}).value),j=(/\b(1[5-9]\d\d|20\d\d)\b/.exec(v('DateTimeOriginal'))||[])[1],r=Math.round(i.width/i.height*100);
+ if(KEIN.test(v('Categories').replace(/\|/g,' | ')+' '+p.title)||j&&j<1960||r<45||r>280)return null;
+ return decodeURIComponent(z[1])+'|'+[v('Artist').replace(/\|/g,' ').slice(0,40)||'Wikimedia Commons',v('LicenseShortName').replace('Public domain','gemeinfrei')].filter(Boolean).join(', ')+'|'+r+(i.width<960?'k':'')}
+const lade=z=>holen(CO+z+II,9000).then(j=>(((j||{}).query||{}).pages||[]).sort((a,b)=>(a.index||0)-(b.index||0)).map(p=>[p.title.replace(/^File:/,''),foto(p)]));
+const finde=(q,n)=>lade('&generator=search&gsrnamespace=6&gsrlimit='+(n||8)+'&gsrsearch='+enc(q)).then(l=>l.map(x=>x[1]).filter(Boolean));
+const dateien=async n=>{const m={};n=uniq(n.filter(Boolean).map(x=>x.replace(/_/g,' '))).slice(0,45);if(n.length)(await lade('&titles='+enc(n.map(x=>'File:'+x).join('|')))).forEach(([t,f])=>m[t]=f);return x=>x&&m[x.replace(/_/g,' ')]||''};
+const gross=s=>s.charAt(0).toUpperCase()+s.slice(1);
+// Titelbilder aus Wikipedia: zu einem Stichwort steht dort meist genau das passende Foto
+async function leit(l,t){const m={},v={};t=t.map(gross);if(t.length){const j=await holen('https://'+l+'.wikipedia.org/w/api.php?action=query&redirects=1&prop=pageimages|pageprops&piprop=name&pilimit=50&ppprop=wikibase_item|disambiguation&format=json&formatversion=2&origin=*&titles='+enc(uniq(t).slice(0,48).join('|')),8000),q=(j||{}).query||{};
+  [].concat(q.normalized||[],q.redirects||[]).forEach(r=>v[r.from]=r.to);(q.pages||[]).forEach(p=>m[p.title]=p)}
+ return t.map(x=>{for(let i=0;i<4&&v[x];i++)x=v[x];const p=m[x]||{missing:1},e=p.pageprops||{};return p.missing||'disambiguation'in e?{}:{b:p.pageimage||'',q:e.wikibase_item||''}})}
+// Von Hand ausgesuchte Fotos für abstrakte Wörter: Foto, dann deutsche Wörter, mit = davor englische
+const SINN=(()=>{const m={};`e/e1/Münster,_Domplatz,_Sparschwein_--_2022_--_0863.jpg|Dietmar Rabich, CC BY-SA 4.0|150	sparsam,sparen,ersparnis,knauserig,haushalten,=thrifty,=frugal,=thrift,=piggy bank,geiz,geizig,geizhals,=stingy,=miserly,=miser,=greedy person
+1/13/Clyde_The_Bulldog.jpg|Asmadeus, gemeinfrei|100	mürrisch,missmutig,verdrießlich,griesgrämig,schlechtgelaunt,schlecht gelaunt,missgelaunt,launisch,übellaunig,unmut,=grumpy,=grouchy,=cranky
+9/9b/Angry_man_with_clenched_fist,_photo.jpg|ACWells, CC0|67	zornig,gereizt,erbost,empört,grimmig,groll,nachtragend,grollen,verärgerung,=grudge,=resentment,=resent,=indignant,=irritable,=furious,einschüchtern,drohen,drohung,einschüchternd,=intimidate,=intimidating,=menacing
+1/19/Frustrated_woman_working_on_laptop_in_a_bright_kitchen.jpg|Shixart1985, CC BY 2.0|150	aufgebracht,=exasperated,frustriert,verstimmt,aufgewühlt,bestürzt,=frustrated,=upset
+f/f7/Onzeker.jpg|ambroo, CC0|137	zögernd,zögern,zögerlich,skeptisch,zaudern,=hesitant,=hesitate,=hesitation,=sceptical,=skeptical
+1/15/Le_cheval_refuse_de_sauter_l'obstacle_(Colmar).jpg|Gzen92, CC BY-SA 4.0|150	widerwillig,widerstrebend,ungern,abgeneigt,=reluctant,=reluctance,=unwilling,sträuben,=reluctantly,=get cold feet,=cold feet,=balk
+7/7e/Two_roads_forking_off_in_Luzerne_County,_Pennsylvania.JPG|Jakec, CC BY-SA 4.0|150	unentschlossen,unschlüssig,entschluss,dilemma,zwickmühle,=dilemma,=undecided,entscheidung,=sit on the fence,=decision,=at a crossroads
+b/bf/Hungry_Rabbit_(Unsplash).jpg|Joe Myrick, CC0|150	zaghaft,feigling,=coward,=cowardly,ängstlich,schüchtern,scheu,furchtsam,verängstigt,=timid,=shy,=timidity
+3/30/Annie_Spratt_2016-12-14_(Unsplash).jpg|Annie Spratt, CC0|74	großzügig,freigebig,großmütig,spendabel,großzügigkeit,=generous,=generosity
+5/52/Handshake-2056021.jpg|TeroVesalainen, CC0|111	höflich,zuvorkommend,höflichkeit,=polite,=courteous,aufrichtig,wahrheitsgemäß,glaubwürdig,ehrlichkeit,=honest,=sincere,=genuine,=candid,=truthful,=frank
+2/24/Praying_woman_in_a_park_(Unsplash).jpg|Ben White, CC0|150	flehen,anflehen,bitten,=beg,=plead,=implore,anbeten,=revere,=worship,beten,=pray
+7/74/Horses_just_want_to_have_fun!_(Unsplash).jpg|Mona Eendra, CC0|150	unhöflich,unverschämt,patzig,=rude,=impolite,frech,vorlaut,=cheeky,=insolent
+d/df/Peacock_unsplash.jpg|Dean Nahum, CC0|150	arrogant,hochmütig,überheblich,eingebildet,angeberisch,prahlen,prahlerisch,angeber,selbstgefällig,herablassend,hochnäsig,großspurig,arroganz,hochmut,überheblichkeit,prahlerei,=boast,=brag,=haughty,=conceited,=smug,=pompous,=arrogance
+8/82/Lightning_Pritzerbe_01_(MK).jpg|Mathias Krumbholz, CC BY-SA 3.0|178	plötzlich,unerwartet,unvorhergesehen,abrupt,unvermittelt,schlagartig,jäh,=suddenly,=sudden,=unexpected,unwetter,gewitter,sturm,=storm,=thunderstorm,=tempest,donner,blitz,donnern,=thunder,=lightning,=out of the blue
+6/6b/Snail_yellow_striped_shell_(Unsplash).jpg|Johan Desaeyere, CC0|150	allmählich,schrittweise,nach und nach,schwerfällig,=gradually,=gradual,=sluggish
+5/58/Heavy_fog_above_a_forest_(Unsplash).jpg|Thomas Griesbeck, CC0|150	vage,unbestimmt,trüb,undeutlich,unklar,nebelig,neblig,nebulös,schemenhaft,unscharf,=vague,=blurry,=unclear,=obscure,=indistinct
+c/ce/Hat_on_ass.jpg|Puszta horse farm, CC0|81	ungewöhnlich,eigenartig,sonderbar,wunderlich,befremdlich,kurios,=unusual,=odd,=weird,=peculiar,=bizarre
+a/a9/Interrogante.jpg|TeroVesalainen, CC0|165	rätselhaft,=mysterious,ahnungslos,unwissend,ahnung,missverständnis,unwissenheit,=clueless,=ignorant,=misunderstanding,=ignorance,=oblivious,geheimnisvoll,rätsel,=riddle,=conundrum,=enigma
+4/4d/Bucharest_Wilderness_(Unsplash).jpg|Adelin Preda, CC0|150	alltäglich,üblich,gewöhnlich,alltag,=ordinary,=usual,=commonplace,=daily,pendeln,pendler,=commute,=commuter
+1/1e/Endless_Road_(23866658088).jpg|Sonse, CC BY 2.0|206	ständig,dauerhaft,ewig,dauernd,andauernd,unaufhörlich,fortwährend,beständig,unablässig,endlos,anhaltend,ununterbrochen,fortdauernd,=forever,=constant,=constantly,=permanent,=eternal,=perpetual,=incessant,=endless,=lasting,ausdehnen,verlängern,dehnen,erweitern,=prolong,=extend,=lengthen
+d/dc/Soap_bubble_reflection_(Unsplash).jpg|Sebastian Pichler, CC0|150	vorübergehend,flüchtig,vergänglich,kurzlebig,befristet,vorläufig,zeitweilig,=temporary,=ephemeral,=fleeting,=brief,=transient
+7/70/Avalanche_danger_sign_(Unsplash).jpg|Nicolas Cool, CC0|165	vorsichtig,behutsam,vorsicht,wachsam,umsichtig,achtsam,bedächtig,=cautious,=wary,=careful,=vigilant,=caution,=prudent
+9/9d/A_Very_Messy_Room.jpg|nate bolt, CC BY-SA 2.0|230	nachlässig,schlampig,unordentlich,unordnung,chaos,durcheinander,chaotisch,=messy,=mess,=sloppy,=disorder,=careless,=chaotic
+5/58/Indian_tightrope_girl_performing_folk_art_Baunsa_Rani_(Crop_2).jpg|IamMM u. a., CC BY-SA 4.0|163	gefährlich,riskant,risiko,gewagt,waghalsig,heikel,prekär,bedrohlich,bedrohung,tückisch,halsbrecherisch,leichtsinnig,tollkühn,leichtsinn,unbesonnen,fahrlässig,draufgängerisch,=foolhardy,=dangerous,=risky,=hazardous,=perilous,=risk,=reckless,=hazard,=precarious,=peril
+5/53/Cheering_concertgoers_(Unsplash).jpg|Ezra Jeffrey, CC0|150	aufgeregt,begeistert,leidenschaftlich,enthusiastisch,überschwänglich,euphorisch,begeistern,voller vorfreude,aufregend,mitreißend,erwartungsvoll,=keen,=eager,=enthusiastic,=passionate,=exhilarating,=exciting,=ecstatic
+c/c9/Joyful_sunset._(Unsplash).jpg|Austin Schmid, CC0|178	=elated,=thrilled,glücklich,froh,freudig,überglücklich,freude,glückselig,=delighted,=joyful,=overjoyed,=over the moon,=on cloud nine,=happy as a clam
+8/8a/POP_House_Meditaiton_Center_Thailand,_Khlong_Luang_,_Thailand_(Unsplash).jpg|kosal ley, CC0|150	gelassen,ruhe,gelassenheit,gefasst,beherrscht,besonnen,beschwichtigen,besänftigen,=composed,=serene,=calmness,=composure,=placid
+b/b7/Have_you_tried_quit_smoking.jpg|Sarah Johnson, CC BY-SA 2.5|150	süchtig,sucht,=addicted,=addictive
+2/2f/Wound-106374_1280.jpg|saulhm, CC0|133	verletzt,verletzung,wunde,verwundet,=injured,=injury,=wounded
+1/1e/Headache-1557872_960_720.jpg|Phee, CC0|100	schmerzhaft,qualvoll,leiden,qual,quälen,peinigen,=painful,=agony,=suffer,=excruciating,=suffering,kopfschmerzen,=headache
+9/9a/HEAMAGOGUS.jpeg|41330 (Pixabay), CC0|129	lästig,nervig,belästigen,ärgerlich,störend,plagen,schikanieren,aufdringlich,=annoying,=irritating,=pester,=irritate,=bothersome,=nuisance
+2/2e/Man_covering_his_face_(Unsplash).jpg|Ayo Ogunseinde, CC0|150	peinlich,beschämend,erröten,unangenehm,=embarrassing,=embarrassment
+3/35/Close-up_of_Lady_Justice_statue_holding_scales,_symbolizing_justice_and_fairness.jpg|DP Singh Bhullar, CC BY-SA 4.0|150	gerecht,fair,rechtmäßig,unparteiisch,unvoreingenommen,=impartial,=unbiased
+c/cc/Pebble_tower_(Unsplash).jpg|Jeremy Thomas, CC0|150	ausgewogen,abwägen,gleichgewicht,ausgeglichen,=balance,=equilibrium
+f/fe/Cat_sleeping_in_the_Ngọc_Sơn_Temple_in_Hanoi,_20240204_1309_5747.jpg|Jakub Hałun, CC BY 4.0|150	gleichgültig,teilnahmslos,gleichgültigkeit,desinteressiert,apathisch,=indifferent,=apathetic,=uninterested
+5/5d/Amazed_(Unsplash).jpg|Maarten van den Heuvel, CC0|150	spannend,faszinierend,fesselnd,interessant,faszination,packend,=interesting,=fascinating,=intriguing,=captivating,=engrossing
+c/c9/Eastern_screech_owl_rehabilitated_after_eye_injury_(44333).jpg|Rhododendrites, CC BY-SA 4.0|133	verblüfft,erstaunt,erstaunlich,verblüffend,erstaunen,verdutzt,beeindruckend,atemberaubend,überwältigend,staunen,sprachlos,verwundert,erstaunlicherweise,bemerkenswert,=amazed,=astonished,=astonishing,=amazing,=astounding,=breathtaking,=stunning,=impressive,=startled,=remarkable
+4/4c/Gold_Medal,_സ്വർണ്ണപതക്കം.JPG|കാക്കര, CC BY-SA 3.0|133	wunderbar,hervorragend,ausgezeichnet,großartig,gelingen,vorzüglich,herrlich,tadellos,fabelhaft,=wonderful,=excellent,=outstanding,=superb,=splendid,=magnificent,=impeccable,gewinnen,siegen,sieg,triumph,erfolg,erfolgreich,=triumph,=victory,=success,=prevail
+7/70/Dark_forest_canopy_(Unsplash).jpg|Phoebe Strafford, CC0|150	schrecklich,furchtbar,entsetzt,schockiert,entsetzlich,grauenhaft,grauen,schrecken,grausig,gruselig,unheimlich,entsetzen,panisch,grässlich,schauderhaft,=horrible,=horrified,=dreadful,=appalled,=frightening,=eerie,=spooky,=creepy,=horror,=horrifying,=ghastly,=terrifying,befürchten,=dread,albtraum,alptraum
+b/b2/Suit_and_tie_(Unsplash).jpg|William Stitt, CC0|150	elegant,schick,modisch,vornehm,stilvoll,=elegant,=stylish,=fashionable,=chic,=posh
+3/3a/Vintage_black_typewriter_(Unsplash).jpg|Daniel McCullough, CC0|178	altmodisch,veraltet,überholt,uralt,altertümlich,antiquiert,=old-fashioned,=outdated,=obsolete,=antiquated
+5/54/Angles_in_Architecture_(Unsplash).jpg|Scott Webb, CC0|150	modern,zeitgenössisch,neuartig,brandneu,neumodisch,=contemporary,=modern,=innovative
+7/70/Happy_donkeys.jpg|editonevideo, CC0|150	dumm,albern,töricht,dummkopf,narr,einfältig,dämlich,trottel,lächerlich,närrisch,blöd,idiot,leichtgläubig,=gullible,=credulous,=stupid,=silly,=fool,=ridiculous,=idiotic,=daft,=idiot
+4/4e/Road_to_Mỹ_Sơn_(Unsplash).jpg|Arthur Lambillotte, CC0|133	nützlich,praktisch,brauchbar,handlich,=useful,=practical,=handy
+a/a1/Broken_Plate.jpg|ProjectManhattan, CC BY-SA 3.0|178	nutzlos,wertlos,brüchig,beschädigen,beschädigt,zerschlagen,=useless,=worthless,=fragile,=brittle,=damaged
+4/42/Vintage_diamond_engagement_ring.jpg|CatherineLewis1976, CC BY-SA 4.0|100	wertvoll,kostbar,unbezahlbar,kostbarkeit,=valuable,=precious,=priceless,ein vermögen kosten,teuer,kostspielig,wohlhabend,reich,luxuriös,=costly,=expensive,=wealthy,=affluent,=lavish,=luxurious,=cost an arm and a leg,=arm and a leg,=cost a fortune
+5/58/Münster,_Wochenmarkt_--_2017_--_2338.jpg|Dietmar Rabich, CC BY-SA 4.0|150	erschwinglich,preiswert,preisgünstig,=affordable,=inexpensive
+0/0d/Working_on_a_laptop_outdoors_(Unsplash).jpg|Alejandro Escamilla, CC0|150	beschäftigt,fleißig,eifrig,emsig,strebsam,tüchtig,arbeitsam,fleiß,gewissenhaft,=busy,=hard-working,=diligent,=industrious,=hardworking,=burn the midnight oil
+c/cf/KL_subway_commuters_-_Flickr_-_Franck_Michel.jpg|Franck Michel, CC BY 2.0|133	überfüllt,gedränge,wimmeln,andrang,gewühl,=crowded,=overcrowded,=packed
+3/36/Mamie_Gummer_Broadway_Red_Carpet_by_PhilipRomano.jpg|PhilipRomanoPhoto, CC BY-SA 4.0|150	beliebt,berüchtigt,angesehen,ruhm,namhaft,prominent,renommiert,=popular,=renowned,=notorious,=fame,=prominent,=celebrated
+e/e1/Secret_(Unsplash).jpg|Kristina Flour, CC0|156	heimlich,geheimnis,verheimlichen,leise,verstohlen,verschwiegen,diskret,=secretly,=secret,=secretive,=furtive,=stealthy,=surreptitious,=discreet,=clandestine,schweigsam,wortkarg,=taciturn,=reticent
+e/e2/Elephant_in_Africa_(37478786891).jpg|laurentm (Pixabay), CC0|150	mächtig,einflussreich,kräftig,robust,stabil,stämmig,=powerful,=sturdy,=robust,=mighty,riesig,gewaltig,enorm,ungeheuer,gigantisch,immens,riesenhaft,beträchtlich,umfangreich,=huge,=enormous,=vast,=immense,=massive,=gigantic,=tremendous,stark
+2/25/Dülmen,_Kirchspiel,_ehem._Sondermunitionslager_Visbeck,_Bereich_der_US_Army_--_2020_--_8896.jpg|Dietmar Rabich, CC BY-SA 4.0|150	widerstandsfähig,belastbar,=resilient,zäh,=resilience,=hardy
+e/e4/Parent_helping_child_learning_to_ride_a_bike.jpg|Alextredz, CC BY-SA 4.0|150	unterstützung,unterstützen,hilfreich,beistehen,hilfsbereit,=helpless,=helpful,=supportive,unerfahren,anfänger,neuling,lernbegierig,=novice,=beginner,=inexperienced,hilflos,helfen,ermutigen,=encourage,=assist
+8/8a/Guide_dog_and_Sydney_Trains_EMU_Waratah_priority_seating_North_Shore_Northern_and_Western_Line_Sydney_P1350338.jpg|John Robert McPherson, CC BY-SA 4.0|75	zuverlässig,vertrauenswürdig,treu,loyal,verlässlich,anvertrauen,=reliable,=trustworthy,=dependable,=loyal,=faithful
+b/b2/Military_dog_barking_(cropped).JPG|Josh Plueger, U.S. Air Force, gemeinfrei|119	feindselig,feind,aggressiv,streitlustig,feindlich,verfeindet,gegner,=hostile,=enemy,=foe,=aggressive,=belligerent,=hostility
+9/99/Sad-Mental-Illness.jpg|Fotorech, CC0|161	melancholisch,verzweifelt,hoffnungslos,bedrückt,verzweiflung,schwermütig,trübsinnig,betrübt,entmutigen,entmutigt,wehmütig,düster,bekümmert,trübselig,deprimierend,jämmerlich,kläglich,=heartbroken,=gloom,=gloomy,=desperate,=despair,=hopeless,=miserable,=bleak,=dejected,=discouraged,=melancholy,=dismal,=despondent
+f/f7/Umbrella_California_St_rain_(Unsplash).jpg|Todd Diemer, CC0|169	trostlos,pessimistisch,=pessimistic,=dreary,regnerisch,in strömen regnen,=drizzle,=rain cats and dogs,=raining cats and dogs,=downpour
+2/2a/Sunrise_in_the_Country_(Unsplash_PQYovEfGC_I).jpg|Jasper Boer, CC0|150	hoffnungsvoll,optimistisch,zuversichtlich,zuversicht,=optimistic,=hopeful
+d/d3/Bill_Hamway_2017-05-26_(Unsplash).jpg|Bill Hamway, CC0|150	streng,stur,dickköpfig,eigensinnig,störrisch,trotzig,halsstarrig,starrsinnig,starrköpfig,dickkopf,unnachgiebig,=stubborn,=obstinate,=strict,=stern,=defiant,=headstrong,=pig-headed,=uncompromising
+b/bd/Bank_Of_River_A_Fisherman_Is_Waiting_For_Fish_(186744883).jpeg|Nahid Hossain, CC BY-SA 3.0|160	geduldig,nachsichtig,langmütig,=lenient
+e/e9/Waiting_for_my_train_(Unsplash).jpg|Clem Onojeghuo, CC0|164	ungeduldig,abwarten,=impatient
+4/43/Ready,_set,_go_(Unsplash).jpg|William Stitt, CC0|150	entschlossen,entschlossenheit,=determined,=resolute,zielstrebig,bereit,=determination
+3/3a/Man_going_through_bush_maze_(Unsplash).jpg|Tycho Atsma, CC0|150	verwirrung,ratlos,verworren,verwirrend,verwirren,konfus,=confusing,=perplexed,=bewildered,=baffled,=puzzled,=confusion,um den heißen brei herumreden,=beat about the bush,=beat around the bush
+8/8d/Chess_pieces_child_(Unsplash).jpg|Michał Parzuchowski, CC0|151	absichtlich,vorsätzlich,absicht,beabsichtigen,geplant,vorhaben,=intentional,=deliberate,=deliberately,=intention,=intentionally
+1/1a/Japanese_car_accident.jpg|Shuets Udono, CC BY-SA 2.0|178	unglück,zusammenstoß,=collision
+0/04/PK_Truck_on_N-5_near_Thatta_asv2020-02_img2.jpg|A.Savin, FAL|160	überflüssig,überfluss,übermäßig,maßlos,überschüssig,übertreiben,übertrieben,=excessive,=superfluous,=excess,=redundant
+f/fd/Municipal_Market_of_São_Paulo_city.jpg|Wilfredo Rodríguez, CC BY-SA 4.0|192	reichlich,fülle,üppig,zahlreich,ausgiebig,massenhaft,=plenty,=abundant,=numerous,=ample,=abundance,=plentiful
+3/3f/Empty-Shelves-P1630832.jpg|citytransportinfo, CC0|133	knapp,spärlich,mangel,dürftig,karg,knappheit,=scarce,=scarcity,=sparse,=shortage,=meagre,=meager,=lack
+8/89/Pure-mathematics-formulæ-blackboard.jpg|Wallpoper, gemeinfrei|133	anspruchsvoll,mühsam,knifflig,verzwickt,beschwerlich,=demanding,=tricky,=arduous,=challenging,=tedious,=strenuous
+d/dd/Jenelle_Ball_2015-01-22_(Unsplash).jpg|Jenelle Ball, CC0|150	mühelos,kinderleicht,unkompliziert,spielend,=effortless
+b/b7/Burnout_At_Work_-_Occupational_Burnout.jpg|Microbiz Mag, CC BY 2.0|150	anstrengend,erschöpfend,ermüdend,ermüden,=exhausting,=weary,=exhaustion
+9/91/Fourmi_et_pucerons_2.jpg|jacky73490, CC0|178	geringfügig,unbedeutend,=insignificant,=minor
+9/97/Disgust_expression_cropped.jpg|iamagenious (Flickr), CC BY 2.0|70	verabscheuen,hass,abscheu,verabscheuenswürdig,=loathe,=detest,=despise,=abhor,=hatred
+d/db/Sanja_Matsur_Applause._(42007553705).jpg|Bernard Spragg, gemeinfrei|164	verehren,vergöttern,bewunderung,verehrung,bewundernswert,=admirable,=adoration,loben,lob,applaudieren,rühmen,beifall,=praise,=acclaim,=commend
+0/08/Angry_woman.jpg|Lara604, CC BY 2.0|133	tadeln,schimpfen,rügen,zurechtweisen,maßregeln,ausschimpfen,tadel,nörgeln,meckern,=reprimand,=rebuke,=berate,=nag,=chide,=criticism
+b/be/Observer_(Unsplash).jpg|Mari Lezhava, CC0|164	misstrauisch,argwöhnisch,misstrauen,verdacht,verdächtig,verdächtigen,argwohn,=suspicious,=suspicion,=distrust,=mistrust
+5/50/Magnifying_glass2.jpg|Heptagon, gemeinfrei|150	ermitteln,ermittlung,nachforschen,gründlich,sorgfältig,genau prüfen,unter die lupe nehmen,akribisch,peinlich genau,pingelig,=painstaking,=scrutinize,=scrutinise,=thorough,=meticulous,=inspect
+9/9a/Luca_Pferdmenges_Juggling_with_white_balls.jpg|Ursula1111222, CC BY-SA 4.0|67	geschickt,begabt,talentiert,begabung,geschick,gewandt,versiert,fähig,=skilful,=skillful,=talented,=proficient,=adept,=gifted,=versatile
+c/c4/Scared_woman_sitting_by_window_covering_her_face_with_hands_in_a_room_during_a_rainy_day.jpg|Shixart1985, CC BY 2.0|67	bereuen,bedauern,reue,bedauerlich,reumütig,=regret,=remorse,=repent
+5/5d/Flower_Bouquet-2.jpg|David Condrey, CC0|138	entschuldigen,verzeihen,verzeihung,=apologize,=apologise,geruch,=scent,=odour,=odor,duft,wohlgeruch,=fragrance
+b/be/Hand_of_my_wife_Meike_-_STOP_international_discrimination_against_transgender_people.jpg|Lupus in Saxonia, CC BY-SA 4.0|66	leugnen,abstreiten,verneinen,widerlegen,weigern,bestreiten,dementieren,weigerung,sich weigern,=refute,=refusal
+3/3b/Стрельба_из_лука_на_фестивале_бурятской_культуры_«Алтаргана-2012».jpg|Аркадий Зарубин, CC BY-SA 3.0|150	konzentrieren,aufmerksam,aufmerksamkeit,=concentrate,=attentive
+b/b3/Trier,_07-12-2023_(actm.)_37.jpg|Agnes Monkelbaan, CC BY-SA 4.0|63	gestehen,zugeben,geständnis,eingestehen,=admit,=confession
+f/f6/Seikaku_ER-56_20190217.jpg|Solomon203, CC BY-SA 4.0|75	behaupten,erwähnen,äußern,behauptung,=claim,=mention,=assert
+5/52/Hora_de_estudio.jpg|Hans Braxmeier, CC0|150	betonen,hervorheben,unterstreichen,=emphasize,=emphasise,=highlight
+0/0c/Washington,_United_States_(Unsplash_T9A8yrMqHY).jpg|roya ann miller, CC0|150	beschweren,jammern,klagen,klage,beklagen,=grumble,=whine,=lament,rebellieren,aufstand,aufruhr,protest,krawall,=rebel,=riot,=rebellion,=uprising,=uproar
+1/18/Burglar.jpg|Urheber unbekannt, gemeinfrei|150	rauben,überfallen,überfall,plündern,=plunder,=loot
+f/f4/Handcuffs_GDR_-_State_Securit_-_Image_2.jpg|Lupus in Saxonia, CC BY-SA 4.0|175	täter,verbrecher,gauner,betrüger,ganove,=fraudster,=crook,=con artist,=culprit,schuldig,schuld,verhaften,festnahme,=guilty,=guilt,=arrest
+d/d5/Photo_of_a_venetian_mask_in_a_studio_photo_session.jpg|Oncewerecolours, CC BY-SA 4.0|150	hochstapler,=impostor,vortäuschen,vorwand,tarnen,=pretend,=disguise,=pretence,=feign,verkleiden
+e/e6/Blending_In_(Unsplash).jpg|Erwan Hesry, CC0|150	verbergen,versteckt,verborgen,verschwinden,=conceal,=hidden,=vanish
+2/28/Middle-aged_business_woman_takes_out_a_twenty_dollar_bill_from_her_wallet_while_seated_at_home.jpg|Shixart1985, CC BY 2.0|150	ausgeben,ausgaben,=expenditure,bestechen,bestechung,=bribe,=bribery,bezahlen,=pay
+d/d3/Pexels-pixabay-256541.jpg|jarmoluk, CC0|150	leihen,borgen,ausleihen,verleihen
+5/5b/Red_fox_gazing_in_the_direction_of_the_setting_sun.jpg|Ray Hennessy, CC0|150	klug,schlau,scharfsinnig,gescheit,gewitzt,raffiniert,intelligent,ausgefuchst,pfiffig,=canny,=intelligent,=clever,=shrewd,=smart,=astute,=witty
+d/dd/Light_bulb_and_keys_on_table.jpg|Aphiwat chuangchoem, CC0|150	findig,einfallsreich,=ingenious,=resourceful,begreifen,erfassen,verständlich,einleuchtend,offensichtlich,deutlich,klar,eindeutig,augenscheinlich,=obvious,=evident,=comprehend,=comprehensible,=clear,=apparent,=grasp,verstehen,idee,geistesblitz,kern der sache,=gist
+3/31/Walk_in_a_thawing_forest_(Unsplash).jpg|Hannah Donze, CC0|150	weitermachen,fortfahren,fortführen,weitergehen,=proceed,=persist,umherstreifen,umherwandern,umherziehen,=roam,=wander,=ramble,=saunter
+1/1f/Wipe_Out_from_fall.jpg|felixtsao, CC BY 2.0|150	versagen,misserfolg,durchfallen,=flunk,hinfallen,sturz,=tumble,=plummet
+5/59/Spilled_Coffee_Beans_1_2021-08-27.jpeg|FASTILY, CC BY-SA 4.0|75	ungeschickt,unbeholfen,tollpatschig,missgeschick,tapsig,tölpelhaft,=clumsy,=mishap,=ungainly,=stumble
+1/16/Curious_cat_starring_at_a_lizard.jpg|Basile Morin, CC BY-SA 4.0|178	schleichen,=sneak,=creep
+a/ae/Amputee_with_crutches_walking_in_Bulacan_03.jpg|FBenjr123, CC BY-SA 4.0|106	humpeln,hinken,=limp
+b/b6/Beautiful_Rippling_Water_With_Gentle_Sun_S_Reflection_(175626645).jpeg|Daiannie Vera, CC BY 3.0|150	funkeln,glitzern,schimmern,=glitter,=glisten,=shimmer,=gleam
+c/c3/Germinados.jpg|Markus Spiske, CC0|150	gedeihen,heranwachsen,florieren,=thrive,=flourish,=prosper,wachsen,neu anfangen,=turn over a new leaf,=sprout
+b/bd/Carousel,_6th_of_October_City,_Egypt.JPG|Faris El-Gwely, CC BY-SA 4.0|147	taumeln,torkeln,=stagger,=giddy
+1/18/Caterpillar_349EL_at_a_demolition_site_in_Sunnyvale.jpg|Grendelkhan, CC BY-SA 4.0|178	ruinieren,vernichten,verwüsten,zunichtemachen,=ruin,=demolish,=devastate,=wreck
+f/ff/Cherry_Blossom_(Unsplash).jpg|Simon Launay, CC0|150	blühen,aufblühen,=blossom,=bloom
+e/ef/114_once_an_iceberg_now_a_Growler_and_a_scupture_V-P.jpg|Virtual-Pano, CC BY-SA 4.0|150	schrumpfen,vermindern,abnehmen,reduzieren,nachlassen,verkürzen,schwinden,=dwindle,=diminish,=shrink,=decline,=curtail,=tip of the iceberg
+9/9a/Flooded_building_and_tree_trunk_in_the_muddy_water_of_the_Mekong_in_Si_Phan_Don,_Laos,_September_2019.jpg|Basile Morin, CC BY-SA 4.0|160	überfluten,überschwemmen,=inundate
+9/9f/Get_comfy_(Unsplash).jpg|Alexandru Zdrobău, CC0|140	dösen,nickerchen,eindösen,=doze,schlafen,einschlafen,schläfrig,=slumber,=asleep,=drowsy,=hit the hay,=hit the sack
+7/70/Sticky_Notes_2.jpg|ProjectManhattan, CC BY-SA 3.0|178	aufschieben,prokrastinieren,=procrastinate,=procrastination
+2/28/Calendar_image.jpg|Basti93, CC0|150	hinausschieben,hinauszögern,vertagen,verzögern,=postpone,=adjourn,=deadline,=defer
+d/dd/Sliced_chocolate_cake.jpg|Abhinav Goswami, CC0|119	verlangen,begehren,begierde,gelüsten,=craving,=crave
+7/70/Looking_Out_A_Window_(Unsplash).jpg|Alexandre Chambon, CC0|150	sehnen,ersehnen,sehnsucht,herbeisehnen,sich sehnen,heimweh,=yearn,=longing,=yearning,=homesick,=nostalgia
+8/84/Zürich_through_a_crystal_ball.jpg|Balise42, CC BY-SA 4.0|131	vermuten,ahnen,mutmaßen,vermutung,vorhersagen,voraussagen,=assume,=presume,=predict,=speculate,=conjecture,=assumption
+5/50/Fog-shrouded_mountain_peak_(Unsplash).jpg|Slawek K, CC0|161	höhepunkt,=climax,=pinnacle,=culmination
+b/bd/Extreme_Climbing_(Unsplash).jpg|Cindy Chen, CC0|150	herausforderung,ehrgeizig,bewältigen,überwinden,streben,hartnäckig,beharrlich,ausdauernd,ehrgeiz,beharrlichkeit,unermüdlich,durchhalten,=relentless,=tireless,=ambitious,=perseverance,=challenge,=persevere,=persistent,=tenacious,=strive,=endeavour
+e/ee/Leichtathletik_Gala_Linz_2018_men´s_110m_hurdles_Okafor-6401.jpg|Isiwal, CC BY-SA 4.0|150	hindernis,=obstacle,=hindrance,=impediment
+1/19/Darcha_Padum_Road_Below_Shinku_La_Lahaul_Oct22_A7C_03533.jpg|Timothy A. Gonsalves, CC BY-SA 4.0|150	umweg,=detour
+0/07/Looking_down_into_the_canyon_(Unsplash).jpg|Forrest Moreland, CC0|67	tiefpunkt
+7/71/Wooden_gate_with_open_double_door_leading_to_the_garden_of_Isshinin_Buddhist_temple_in_the_compounds_of_Chion-in_Kyoto_Japan.jpg|Basile Morin, CC BY-SA 4.0|133	türschwelle
+b/b3/Empty_bowl_@_Shoyu_Ramen_Royal_@_Dosanko_Larmen_@_Paris_(29930324514).jpg|Guilhem Vellut, CC BY 2.0|150	hungersnot,=famine,elend,mittellos,verarmt,bedürftig,=impoverished,=destitute,=misery,=needy
+7/7d/Sciurus_vulgaris_(DFdB).jpg|Dein Freund der Baum, CC BY-SA 3.0|150	gier,gefräßig,verschlingen,=greed,=devour,=gluttonous,=gobble,=voracious
+e/e8/Hugging_in_the_winter_(Unsplash).jpg|freestocks.org, CC0|150	mitleid,trost,beileid,tröstlich,=pity,=console,=sympathy,=solace,=condolence,liebevoll,innig,zärtlich,=affection,=affectionate,=tender
+d/d1/Worried_woman_talking_on_the_phone_by_the_window.jpg|Shixart1985, CC BY 2.0|67	sorge,besorgniserregend,=distress,=anxiety,=apprehensive
+7/79/Edinburgh._St._Cuthbert's_Churchyard._Grave_of_Tait_Family._Detail.jpg|Daniel Naczk, CC BY-SA 4.0|133	kummer,=grief,=sorrow,sterben,tod,tot,dahinscheiden,=die,=death,=dead,=dying,=dies,=perish,=deceased,trauer,gram,leid,=mourning
+6/63/A_woman_looking_out_the_window_(Unsplash).jpg|Kate Williams, CC0|150	grübeln,nachsinnen,meinung,ansicht,erwägen,sinnieren,nachdenklich,=ponder,=contemplate,=pensive,=opinion,=muse,=deliberate over,=consider,überlegung,=think over,verweilen,nachdenken,=linger,=brood
+9/94/Femkort_-_Final_trick_-_IMG_7656.jpg|Bermicourt, CC BY-SA 4.0|155	betrug,schwindeln,hereinlegen,austricksen,mogeln,=deceive,=deception,=trick,=scam
+0/03/2022-04-01_Iran,_Tehran_DSC_1197_DxO.jpg|Laurens R. Krol, CC BY 4.0|150	strafe,haft,einsperren,=punishment,=imprison
+f/fa/Family_eating_meal.jpg|National Cancer Institute, gemeinfrei|150	gast,gastgeber,gastfreundlich,besucher,gastfreundschaft,=hospitable,=guest,=host,=hospitality
+b/b4/Tired_dog_-_Flickr_-_Stiller_Beobachter.jpg|Stiller Beobachter, CC BY 2.0|111	faulpelz,träge,faulenzer,=idle,=indolent,=lethargic,=slacker
+d/d6/Lonely_Bench.jpg|WelshDave, CC BY-SA 4.0|150	einsiedler,isoliert,zurückgezogen,außenseiter,=solitary,=recluse,=hermit,=isolated,=outsider
+d/dc/EuropeanHerringGulls_B_tugOfWar_DSC03230_PtrQs.jpg|PtrQs, CC BY-SA 4.0|178	streit,auseinandersetzung,zanken,zank,streitsüchtig,wortwechsel,sich streiten,=quarrel,=squabble,=dispute,=bicker
+f/f7/Watchful_black_cat_(Unsplash).jpg|Abdu Rahman, CC0|187	aberglaube,abergläubisch,=superstition,=superstitious,pechvogel,=misfortune
+c/ce/Labourer_with_a_heavy_load,_Darjeeling,_West_Bengal,_India,_May_2009.jpg|Shankar S., CC BY-SA 4.0|86	last,belastung,bürde,belasten,=burden,=burdensome,schleppen,=last straw,=lug
+d/d9/Whispering_girls.jpg|Kayla Kay, CC BY 2.0|150	gerücht,klatsch,tratsch,tuscheln,tratschen,munkeln,=gossip,=rumour,=rumor,=hearsay
+b/bd/Pile_of_garbage_(8372997400).jpg|Fredrik Rubensson, CC BY-SA 2.0|260	gestank,=stench,=reek
+1/1f/Jackhammer.jpg|Josh Parris, gemeinfrei|150	krach,lärmend,getöse,=din,=clamour
+4/49/Two_friends_share_a_joyful_moment_inside_a_warm_wooden_cabin.jpg|Shixart1985, CC BY 2.0|150	veralbern,necken,spotten,foppen,hänseln,veräppeln,verarschen,verulken,=tease,=mock,=ridicule,=make fun,=joke with
+0/0a/Aircraft_Rescue_Firefighting_training.jpg|Manuel F. Guerrero, U.S. Marine Corps, gemeinfrei|150	furchtlos,held,unerschrocken,kühn,heldenhaft,heldin,wagemutig,=courageous,=hero,=fearless,=bold,=daring,=valiant
+7/75/A_curious_kitten_(Pixabay).jpg|Dimitri Houtteman, CC0|150	wissbegierig,=inquisitive,=nosy
+2/2b/Stockholm_man_with_headphones_(Unsplash).jpg|Yingchou Han, CC0|150	gütig,wohlwollend,liebenswürdig,nett,gutmütig,entgegenkommend,rücksichtsvoll,=benevolent,=considerate,=amiable,=kind-hearted,=thoughtful
+6/62/Boredom_man.jpg|Urheber nicht genannt, CC0|150	öde,eintönig,langeweile,seufzen,=dull,=monotonous,=boredom,=sigh
+3/32/Empty_beer_bottles_on_grass.jpg|Santeri Viinamäki, CC BY-SA 4.0|133	beschwipst,angeheitert,=tipsy,=hangover
+a/a6/Spotted_deer_(Axis_axis)_female_running.jpg|Charles J. Sharp, CC BY-SA 4.0|150	flucht,=evade,=elude
+2/2b/Thank_you!_(Unsplash).jpg|Aaron Burden, CC0|133	dankbar,dankbarkeit,=grateful,=gratitude,=thankful
+3/39/Emotion_(Unsplash).jpg|Lily & Moon, Tom Pumford, CC0|162	schluchzen,wimmern,heulen,=sob,=weep,=whimper
+b/b3/Laughing_woman_with_teeth.jpg|Basile Morin, CC BY-SA 4.0|150	grinsen,schmunzeln,heiter,vergnügt,fröhlich,=grin,=cheerful,=jolly
+3/31/Eurasian_eagle-owl_(44088).jpg|Rhododendrites, CC BY-SA 4.0|142	starren,anstarren,glotzen,=stare,=gaze,=gape,weise,weisheit,=wise,=wisdom
+3/3a/Hands_reach_toward_a_dollar_bill_beside_a_calculator_on_a_wooden_table.jpg|Shixart1985, CC BY 2.0|150	schulden,=debt,=owe
+c/c0/Rush_hour_in_Grand_Central_(Unsplash).jpg|Nicolai Berntsen, CC0|150	eilen,beeilen,eile,hektik,hasten,hetzen,sich beeilen,überstürzt,hastig,hektisch,gehetzt,=rushed,=hurry,=hasty,=haste,=hectic,=rush
+f/f6/Cheetah_chase.jpg|Hein waschefort, CC BY-SA 3.0|193	rasch,flink,zügig,=swift,=rapid,=brisk
+8/86/Dancing_Devils_of_Yare_Mask_from_Venezuela.jpg|Wilfredo Rodríguez, CC0|128	boshaft,bösartig,gemein,niederträchtig,schurke,=wicked,=malicious,=villain,=evil,=nasty,=vicious,=speak of the devil,=talk of the devil
+1/13/Mouldy_bread.jpg|Matt Wharton, CC BY-SA 2.0|133	abscheulich,widerlich,abstoßend,=repulsive,=disgusting,=abominable,=revolting,=repugnant,verderben,verdorben,schimmelig,faulig,ekelhaft,=mouldy,=rotten,=stale
+6/69/Hermandad_-_friendship.jpg|Rufino, CC BY-SA 2.0|138	kompromiss,einigung,übereinstimmung,einwilligen,vereinbarung,einvernehmlich,=compromise,=consensus,=consent,bündnis,waffenstillstand,=truce,=alliance,vertrauen,=agreement,=trust,=see eye to eye,=on the same page
+4/48/Rawpixel.com_2017-06-02_(Unsplash).jpg|rawpixel.com, CC0|149	überzeugen,überreden,=convince,=persuade,verhandlung,verhandeln,abmachung,=negotiate,=deal,vereinbaren
+1/1f/Double-thank-you-of-the-market.jpg|Sri Harsha Gera, CC0|150	feilschen,=haggle,austauschen,auswechseln,=swap,tauschen,handel,=trade,=barter
+7/7d/Photographer_Friends_(Unsplash).jpg|Katie Treadway, CC0|178	verbündeter,gesellig,kontaktfreudig,kamerad,=friendly,=sociable,=outgoing,=ally,=companion
+9/9b/Woman_feeling_stressed_while_working_at_a_kitchen_table.jpg|Shixart1985, CC BY 2.0|150	überfordert,stress,gestresst,=overwhelmed,=stressful
+6/64/Victor_Malmström_FIS_Slalom_Hinterstoder_2010.jpg|Christian Jansky, CC BY-SA 3.0|133	abwenden,verhüten,=avoid,=dodge,=avert
+0/04/Indonesia_Traffic-signs_Regulatory-signs-and-prohibition-sign-01.jpg|CEphoto, Uwe Aranas, CC BY-SA 3.0|195	verhindern,verbot,untersagen,hindern,unterbinden,=prevent,=ban,=prohibit,=hinder,=thwart
+d/d1/Food_waste_in_a_blue_waste_container.jpg|Nick Saltmarsh, CC BY 2.0|133	verschwenden,vergeuden,verschwendung,verschwenderisch,wegwerfen,=waste,=squander,=wasteful,=discard,=extravagant
+d/d2/Wiewiórka_w_Parku_Bednarskiego_w_Krakowie,_20241117_0903_2741.jpg|Jakub Hałun, CC BY 4.0|137	horten,anhäufen,ansammeln,=accumulate,=hoard,=amass,=gather
+9/94/Dandelion-wind-blown-seeds-333093.jpg|Michael Schwarzenberger, CC0|150	verteilen,verbreiten,=spread,=disseminate
+5/59/2005_year_-_Abandoned_village_in_the_Tver_region._Village_houses_in_Russia.jpg|Dmitry Makeev, CC BY-SA 4.0|150	im stich lassen,vernachlässigen,=abandon,=forsake,=neglect
+e/ed/Pexels-pixabay-262438.jpg|tookapic, CC0|150	ziel,zweck,präzise,=aim,=purpose,=accurate,=precise,=goal,ins schwarze treffen,den nagel auf den kopf treffen,genau,=hit the nail on the head
+a/ab/Calm_lake_(Unsplash).jpg|Jesse Bowser, CC0|154	erleichterung,erleichtert,=relief
+c/c3/Photograph_of_a_compass_being_held_upright.jpg|Heidi Sandstrom, CC0|150	verlaufen,orientierungslos,=disorientated,=astray
+b/bc/Lakeside_University_College,_Students_in_Exams_Hall.jpg|Asaalah1, CC BY 4.0|100	prüfen,=examine
+5/58/Beauty_&_The_Clown_(Unsplash).jpg|Diana Feil, CC0|150	scherz,scherzen,=jest,=hilarious
+5/5e/Venetian_Mask_(2).jpg|Tyler de Noche, CC BY-SA 4.0|75	heuchler,heuchelei,heuchlerisch,heucheln,scheinheilig,=hypocrite,=hypocrisy,=hypocritical,=two-faced
+c/c0/Cozy_Cottage_Home_(Unsplash).jpg|Ritchie Valens, CC0|138	wohnen,residieren,hausen,bewohnen,sich aufhalten,leben in,=reside,=inhabit,=cottage,=dwelling
+9/98/20160520-RD-LSC-0803_(26795735334).jpg|U.S. Department of Agriculture, gemeinfrei|150	schnitter,mäher,mähder,sense,mähen,=reap,=mow,=scythe
+a/a6/185A4991_(33590327268).jpg|John Lubbock, CC BY-SA 2.0|67	gevatter tod,sensenmann,schnitter tod,=grim reaper
+2/2b/Hitchhiker's_thumb.jpg|Alexis Lours, CC BY 4.0|75	zustimmen,einverstanden,gutheißen,befürworten,=approve,=approval,=endorse,=break a leg
+3/36/Badam_milk_spilled.jpg|DEEPAN RAJA .M, CC BY-SA 4.0|133	verschütten,verschüttet,=spill,=spilled,=spilt
+f/f9/Euro_coins_in_hand.jpg|Santeri Viinamäki, CC BY-SA 4.0|133	lohn,gehalt,arbeitsentgelt,kleingeld,verdienst,=wage,=salary,=earnings,=make ends meet
+2/2b/Influenza.jpg|Mojpe, CC0|67	erkältet,erkältung,kränkeln,krank,angeschlagen,=under the weather,=ailing,=ill,=feel under the weather,=sick`.split('\n').forEach(z=>{const [f,w]=z.split('\t');if(w)w.split(',').forEach(x=>m[x]=f)});return m})();
+const sinnDe=q=>SINN[kl(q)]||'',sinnEn=q=>{q=kl(q);for(const x of[q,q.replace(/(ly|ness|s)$/,''),q.replace(/(ing|ed)$/,''),q.replace(/(ing|ed)$/,'e'),q.replace(/ily$/,'y')])if(SINN['='+x])return SINN['='+x];return''};
+// Vorschlag: jedes Foto sammelt Punkte aus Übersetzung, englischem Wort, Synonymen und Erklärung.
+// Bei Redewendungen kommen bis zu zwei Fotos für das Wörtliche und eins für die Bedeutung.
+const titel=y=>/^(leg|head|nose|tooth|eye|foot|hand|back|skin|hair)$/.test(y)?'Human '+y:y,zeigt=q=>'haswbstatement:P180='+q,GROSSFOTO=' filemime:image/jpeg filew:>1000',
+ heisst=(f,w)=>w.some(y=>y&&kl(f.split('|')[0].slice(5)).replace(/_/g,' ').includes(kl(y).slice(0,Math.max(4,y.length-2))));
+async function bilderZu(x,alle){const w=varianten(x.w).pop(),v=kern(x.w),vw=v.split(' '),mehr=/ /.test(w),verb=x.t==='verb',adj=/^ad/.test(x.t),nr=x.nr?.35:1,inh=y=>!LEER.test(y)&&y.length>2,
+  eig=[].concat(x.bild||[]).map(String).filter(Boolean).slice(0,3),teil=mehr&&x.t!=='phrasal verb'?w.replace(/'s?(?= |$)/g,'').split(' ').filter(inh).slice(0,4):[],paar=teil.length?vw.slice(1).map((y,i)=>[vw[i],y]).filter(z=>z.every(inh)).map(z=>z.join(' ')):[],
+  de=deutschWorte(x.de,mehr).slice(0,8),syn=uniq((x.syn||[]).concat(x.synx||[]).map(q=>String(q).split('|')[0])).slice(0,3),ing=verb&&!mehr?(x.F||[]).filter(f=>/ing$/.test(f)).slice(0,1):[];
+ const P={},add=(f,g)=>{if(f)P[f]=(P[f]||0)+g},reihe=()=>Object.keys(P).sort((a,b)=>P[b]-P[a]),beste=()=>P[reihe()[0]]||0;
+ de.forEach(q=>add(sinnDe(q[0]),q[1]*2));add(sinnEn(v),2.4*nr);syn.forEach((q,i)=>add(sinnEn(q),1-i*.1));kernDef(x.d).slice(0,5).forEach(q=>add(sinnEn(q[0]),q[1]*.8));
+ const an=[].concat(eig.map(t=>({t,z:'eig'})),{t:titel(v),z:'wort',g:(mehr?1.6:verb?.8:adj?.7:1.55)*nr},ing.map(t=>({t,z:'wort',g:1.4*nr})),paar.map(t=>({t,z:'paar'})),teil.map(t=>({t:titel(t),z:'teil',o:t})),syn.map((t,i)=>({t,z:'syn',g:.55-i*.1}))),dt=de.map(q=>({t:q[0],g:q[1]*(adj?1:1.5),de:1}));
+ const [en,dl]=await Promise.all([leit('en',an.map(a=>a.t)),still(leit('de',dt.map(a=>a.t)))]);an.forEach((a,i)=>Object.assign(a,en[i]));dt.forEach((a,i)=>Object.assign(a,dl[i]||{}));
+ const D=await dateien(an.concat(dt).map(a=>a.b).concat((x.datei||[]).map(z=>z[0]),eig.map(q=>/\.(jpe?g|webp)$/i.test(q)?q.replace(/^File:/i,''):''))),nur=z=>an.filter(a=>a.z===z),haupt=dt.concat(nur('wort'));an.concat(dt).forEach(a=>a.f=D(a.b));
+ // Führen deutsches und englisches Stichwort zum selben Thema, ist die Bedeutung sicher
+ haupt.forEach(a=>{if(a.q&&haupt.some(y=>y.q===a.q&&y.de!==a.de))a.g+=1});haupt.concat(nur('syn')).forEach(a=>add(a.f,a.g));(x.datei||[]).forEach((z,i)=>add(D(z[0]),nah(z[1],x.d)>=.34?1.3:x.einzig||!x.nr&&!i?1:.4*nr));
+ // Titelbild fehlt, ist zu klein oder kein Foto: Fotos, die laut Beschriftung und Titel genau das zeigen
+ // Bei Eigenschaften hilft der Titel („Rusty chains“), aber nur, wenn verschiedene Dinge folgen, nicht bei „Bald eagle“
+ const ohne=haupt.filter(a=>a.q&&!a.f&&a.g>=.8).sort((a,b)=>b.g-a.g)[0];
+ if(ohne&&!mehr&&ohne.g>beste()){const ja=f=>heisst(f,[v,de[0]&&de[0][0]]);let l=await still(finde(zeigt(ohne.q)+PREIS,5));if(!l.some(ja))l=l.concat(await still(finde(zeigt(ohne.q)+GROSSFOTO,6)));l.forEach((f,i)=>add(f,ja(f)?ohne.g*.95-i*.1:.5-i*.02))}
+ if(alle)(await Promise.all(uniq(haupt.map(a=>a.q).filter(Boolean)).slice(0,2).map(q=>still(finde(zeigt(q)+PREIS,8))))).forEach((l,j)=>l.forEach((f,i)=>add(f,.85-j*.15-i*.06)));
+ if(alle||adj&&beste()<.6){const l=await still(finde((alle?v:'intitle:"'+v+'"')+FREI,8)),n=l.map(f=>kl(f.split('/')[2]).split(/[_.|]/)).map(z=>z[0]===kl(v)&&z[1]||''),bunt=uniq(n.filter(Boolean)).length>1;l.forEach((f,i)=>add(f,(alle||bunt&&n[i]?.7:.5)-i*.02))}
+ for(const a of nur('teil'))a.f=a.f||sinnEn(a.o);
+ for(const a of nur('eig'))a.f=/\.(jpe?g|webp)$/i.test(a.t)?D(a.t.replace(/^File:/i,'')):a.f||sinnEn(a.t)||(await still(finde(a.t+FREI,3)))[0]||(await still(finde(a.t+GROSSFOTO,4)))[0]||'';
+ const fs=z=>nur(z).map(a=>a.f).filter(Boolean),folge=reihe(),lit=!mehr||/^(noun|name|adjective|adverb)$/.test(x.t)?(beste()<.6?fs('teil').slice(-1):[]):fs('wort').length?fs('wort'):fs('paar').length?fs('paar').slice(0,1):fs('teil').slice(-2),sinn=folge.find(f=>!lit.includes(f)&&P[f]>=.6),wahl=uniq((fs('eig').length?fs('eig'):lit.concat(sinn)).filter(Boolean)).slice(0,3);
+ return{wahl,kand:uniq(wahl.concat(folge,fs('teil'))).slice(0,alle?24:12)}}
+// Suche in der Fotoauswahl, deutsch oder englisch
+async function bildSuche(q){const [a,b]=await Promise.all([still(leit('de',[q])),still(leit('en',[q]))]),z=a.concat(b),D=await dateien(z.map(y=>y.b)).catch(()=>()=>''),l=await Promise.all(uniq(z.map(y=>y.q).filter(Boolean)).slice(0,2).map(y=>zeigt(y)+PREIS).concat([q+FREI,q+PREIS,q+GROSSFOTO]).map(y=>still(finde(y,8))));
+ return uniq([sinnDe(q),sinnEn(q)].concat(z.map(y=>D(y.b)),...l).filter(Boolean)).slice(0,24)}
+// Alles für eine Karte. nurKarte: ohne Satz, weil er schon da ist. Ohne Netz kommt null.
+async function medien(x,nurKarte){const m={t:Date.now(),b:[]};let ok=0;const p=(f,z)=>f.then(r=>{ok++;z(r)}).catch(()=>{});
+ await Promise.all([p(bilderZu(x),r=>{m.b=r.wahl;m.kand=r.kand}),p(x.tl&&x.tl.length?mp3(x.tl,x.t):tonWort(x.such||x.w,x.t),r=>{if(r)Object.assign(m,r)}),nurKarte?0:p(satzTon(x),r=>{if(r)m.h=r})]);return ok?m:null}
+return{suche,mehr,luecke,lesarten,medien,bilderZu,bildSuche,varianten}})();
+let S={words:[],prog:{},own:{},unit:{},med:{}},tab="learn",sess=null,open=null,msg="",bmsg="";
 const $=s=>document.querySelector(s);let cmo=null,cdk=null;
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const slug=w=>w.toLowerCase().replace(/[^a-z0-9äöüß]+/g,"-");
@@ -131,7 +670,7 @@ const DEV=(()=>{let d="";try{d=localStorage.getItem("ml-geraet")||""}catch(e){}
  if(!/^g[a-z0-9]+$/.test(d)){d="g"+Math.random().toString(36).slice(2,8)+"x";try{localStorage.setItem("ml-geraet",d)}catch(e){}}return d})();
 const tot=v=>Object.keys(v).reduce((a,g)=>a+(+v[g]||0),0);
 // Bringt einen Stand (auch ältere Backups) in die jetzige Form. Tage ohne Gerätezähler laufen unter "alt".
-function fix(o){if(!Array.isArray(o.words))o.words=[];o.prog=o.prog||{};o.own=o.own||{};o.ownT=o.ownT||{};o.st=o.st||{};o.st.days=o.st.days||{};o.st.dv=o.st.dv||{};
+function fix(o){if(!Array.isArray(o.words))o.words=[];o.prog=o.prog||{};o.own=o.own||{};o.ownT=o.ownT||{};o.med=o.med||{};o.st=o.st||{};o.st.days=o.st.days||{};o.st.dv=o.st.dv||{};
  for(const d in o.st.days){const v=o.st.dv[d]=o.st.dv[d]||{},m=(+o.st.days[d]||0)-tot(v);if(m>0)v.alt=(v.alt||0)+m}
  return o}
 function load(){try{const r=localStorage.getItem("ml-v1"),o=r?JSON.parse(r):null;if(o&&typeof o==="object"){S=o;if(!localStorage.getItem("ml-v1-vor-abgleich"))localStorage.setItem("ml-v1-vor-abgleich",r)}}catch(e){}
@@ -172,7 +711,7 @@ const ea=s=>esc(s).replace(/'/g,'&#39;');
 function pool(k){const r=[];S.words.forEach(x=>{const a=k==='cl'?(x.cl||CZ[x.id]):(x.sc||SC[x.id]);if(!a)return;if(k==='cl')a.forEach(i=>r.push({id:x.id,w:x.w,q:i[0],a:i[1]}));else r.push({id:x.id,w:x.w,q:a[0],a:a[1]})});return r}
 function startEx(k){const p=shuf(pool(k==='cl'?'cl':'sc'));let it=[];
  if(k==='cl'){const seen={};p.forEach(x=>{if(it.length<8&&!seen[x.id]){seen[x.id]=1;it.push(x)}})}else it=p.slice(0,6);
- ex={k:k,items:it,ans:[],sel:0,res:null};ex.bank=shuf(it.map(x=>x.w));ex.opts=shuf(it.map(x=>x.a))}
+ ex={k:k,items:it,ans:[],sel:0,res:null,show:false};ex.bank=shuf(it.map(x=>x.w));ex.opts=shuf(it.map(x=>x.a))}
 function lev(a,b){let p=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){const q=[i];for(let j=1;j<=b.length;j++)q[j]=Math.min(p[j]+1,q[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=q}return p[b.length]}
 function best(it,v){const n=norm(v),o=it.a.split('|');if(!n)return{s:o[0],near:false};
  const [d,s]=o.map(x=>[lev(n,norm(x)),x]).sort((a,b)=>a[0]-b[0])[0];return{s,near:d<=(norm(s).length<8?1:2)}}
@@ -180,6 +719,9 @@ function best(it,v){const n=norm(v),o=it.a.split('|');if(!n)return{s:o[0],near:f
 function hint(v,s){const a=norm(v).split(' '),w=s.split(' ');return w.map((x,i)=>a.length===w.length&&norm(x)!==a[i]?`<u>${esc(x)}</u>`:esc(x)).join(' ')}
 function chk(){ex.res=ex.items.map((it,i)=>{const v=ex.ans[i]||'';if(!norm(v))return false;if(ex.k==='cl')return it.a.split('|').some(a=>norm(a)===norm(v));return v==='ABCDEF'[ex.opts.indexOf(it.a)]});
  bump(ex.items.length);save()}
+// Wortliste zum Lückentext: jede Runde startet ohne sie, bei Bedarf einblenden
+function bank(){const w=ex.show?ex.bank.map(x=>`<span class='chip'>${esc(x)}</span>`).join(''):'';if(ex.res)return w?`<div class='chips bank'>${w}</div>`:'';
+ return `<div class='chips bank'>${w}<button class='sec bt' data-act='bank' aria-expanded='${!!ex.show}'>${ex.show?'Wörter ausblenden':'Zu schwer? Wörter anzeigen'}</button></div>`}
 function vEx(){
  if(!ex){const nc=pool('cl').length,nm=pool('sc').length;
   return `<h1>Üben</h1><div class='card'><b>Cloze: Lückentext</b><p class='mut'>Ergänze jeden Satz mit dem passenden Begriff aus deinem Lexikon. Kleine Anpassungen (Zeitform, Plural) können nötig sein. ${nc} Sätze verfügbar.</p><button class='full' data-act='exs' data-id='cl'>Cloze starten</button></div><div class='card'><b>Matching: Szenarien zuordnen</b><p class='mut'>Ordne Alltagssituationen den passenden Wendungen zu, wie in deinem Buch. ${nm} Szenarien verfügbar.</p><button class='full' data-act='exs' data-id='mt' ${nm<6?'disabled':''}>Matching starten</button></div><p class='mut'>Jeder bearbeitete Satz zählt auch für dein Tagesziel.</p>`}
@@ -188,7 +730,7 @@ function vEx(){
   end=r?`<div class='fin'><b>${r.filter(Boolean).length} von ${N} richtig${nah?', '+nah+' fast richtig':''}</b><button data-act='exs' data-id='${ex.k}'>Neue Runde</button></div>`:`<button class='full' data-act='exc'>Prüfen</button>`;
  let h=`<div class='xw'><div class='xh'><button class='sec' data-act='exx'>Zurück</button><h1>${ex.k==='cl'?'Cloze':'Matching'}</h1></div>`;
  if(ex.k==='cl'){
-  h+=`<p class='mut'>Finish the sentence with the correct term from your lexicon. You might need small alterations (verb form, plurals, agreement).</p><div class='chips bank'>${ex.bank.map(w=>`<span class='chip'>${esc(w)}</span>`).join('')}</div><div class='cz'>`;
+  h+=`<p class='mut'>Finish the sentence with the correct term from your lexicon. You might need small alterations (verb form, plurals, agreement).</p>${bank()}<div class='cz'>`;
   ex.items.forEach((it,i)=>{const v=ex.ans[i]||'';
    const m=r&&!r[i]?best(it,v):null,c=m?(m.near?'near':'wrong'):'good',gap=r?`<b class='${c}'>${esc(v||'___')}</b>`:`<input type='text' class='gap' data-cl='${i}' value='${ea(v)}' autocapitalize='off' autocorrect='off' spellcheck='false'>`;
    h+=`<div class='card'>${i+1}. ${esc(it.q).replace('___',()=>gap)}${m?`<div class='res ${c}'>${m.near?'Fast richtig: '+hint(v,m.s):'Richtig: '+esc(m.s)}</div>`:''}</div>`});
@@ -222,67 +764,177 @@ function monthCard(){
 function dash(){const s=streak(),t=cnt(Date.now()),pc=Math.min(100,Math.round(t/GOAL*100)),g=[0,0,0,0],nm=["Neu","In Arbeit","Gefestigt","Verankert"],wd=["So","Mo","Di","Mi","Do","Fr","Sa"];
  S.words.forEach(x=>{const b=(S.prog[x.id]||{box:0}).box||0;g[b===0?0:b<3?1:b<5?2:3]++});
  let wk="";for(let i=6;i>=0;i--){const tt=Date.now()-i*DAY,c=cnt(tt);wk+=`<div class="wd"><div class="wb"><i class="${c>=GOAL?"hit":""}" style="height:${c?Math.max(10,Math.min(100,Math.round(c/GOAL*100))):0}%"></i></div>${wd[new Date(tt).getDay()]}</div>`}
- return `<div class="stats"><div class="stat"><b>${S.words.length}</b>Wörter</div><div class="stat"><b>${due().length}</b>fällig</div><div class="stat"><b>${s}</b>${s===1?"Tag":"Tage"} in Folge</div></div>
+ const ws=`<div class="card"><b>Dein Wortschatz</b><div class="stack">${g.map((c,i)=>`<i class="s${i}" style="flex:${c}"></i>`).join("")}</div><div class="leg">${g.map((c,i)=>`<span><i class="s${i}" style="display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:5px"></i><b>${c}</b> ${nm[i]}</span>`).join("")}</div></div>`;
+ return `<div class="stats"><div class="stat"><b>${S.words.length}</b>Wörter</div><div class="stat"><b>${rest()}</b>heute dran</div><div class="stat"><b>${s}</b>${s===1?"Tag":"Tage"} in Folge</div></div>
  <div class="card"><div class="pgt"><b>Tagesziel</b><span class="mut">${t} von ${GOAL} Abrufen</span></div><div class="bar big"><i style="width:${pc}%"></i></div><div class="mut">${t>=GOAL?"Tagesziel erreicht. Deine Serie läuft weiter.":"Noch "+(GOAL-t)+" bis zum Tagesziel."}</div><div class="lab">Letzte 7 Tage</div><div class="wk">${wk}</div></div>
- <div class="card"><b>Dein Wortschatz</b><div class="stack">${g.map((c,i)=>`<i class="s${i}" style="flex:${c}"></i>`).join("")}</div><div class="leg">${g.map((c,i)=>`<span><i class="s${i}" style="display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:5px"></i><b>${c}</b> ${nm[i]}</span>`).join("")}</div></div></div><div class="dr">${monthCard()}`}
+${fin?"":ws}</div><div class="dr">${monthCard()}${fin?ws:""}`}
 const findW=t=>S.words.find(x=>x.w.toLowerCase()===String(t).toLowerCase());
+/* Tagesportion: höchstens 20 Wörter, danach auf Wunsch je 10 weitere. S.tag merkt sich, wie viel heute schon geschafft ist.
+   Zuerst kommt, was am stärksten überfällig ist, dazu immer ein paar neue Wörter. */
+const RUNDE=20,MEHR=10;
+function heute(){const t=dk(Date.now());if(!S.tag||S.tag.t!==t)S.tag={t,ziel:RUNDE,ok:0};return S.tag}
+const rest=()=>{const h=heute();return Math.min(due().length,Math.max(0,h.ziel-h.ok))};
+function portion(n){const j=Date.now(),a=due(),drang=k=>(j-S.prog[k].due)/((IV[S.prog[k].box||0]||1)*DAY),alt=a.filter(k=>S.prog[k]).sort((x,y)=>drang(y)-drang(x)),eig=k=>byId(k).unit==="eigene",neu=a.filter(k=>!S.prog[k]);neu.sort((x,y)=>eig(y)-eig(x));
+ const m=Math.min(neu.length,Math.max(n-alt.length,Math.round(n*.3)));return shuf(alt.slice(0,n-m).concat(neu.slice(0,m)))}
+let fin=null,letzt=null; // fin: gerade beendete Runde, letzt: zuletzt aussortiertes Wort zum Zurückholen
+function runde(n){const q=portion(n);if(!q.length)return;fin=letzt=null;sess={q,rev:false,total:q.length,done:0,first:0,miss:{}};msg=""}
 const due=()=>S.words.filter(x=>!S.prog[x.id]||S.prog[x.id].due<=Date.now()).map(x=>x.id);
 function chips(l,a){if(!a||!a.length)return"";
  return `<div class="lab">${l}</div><div class="chips">`+a.map(raw=>{const p=String(raw).split("|"),t=p[0],m=findW(t),g=p[1]||TR[t.toLowerCase()]||(m?m.de:""),tr=g?`<span class="tr">${esc(g)}</span>`:"";
  return m?`<span class="chip link" data-act="go" data-id="${m.id}">${esc(t)}${tr}</span>`:`<span class="chip">${esc(t)}${tr}</span>`}).join("")+`</div>`}
 function net(x){return chips("Synonyme",x.syn)+chips("Gegenteile",x.ant)+chips("Verwandt / Abgrenzung",x.rel)+chips("Wortfamilie",x.fam)+chips("Kollokationen",x.col)+
  (x.reg?`<div class="lab">Register / Hinweis</div><div>${esc(x.reg)}</div>`:"")}
+// Aufnahmen und Bilder einer Karte: eigene Auswahl vor der mitgelieferten
+const mp3=k=>{const q=encodeURIComponent(k.slice(3).replace(/ /g,"_"));return `https://upload.wikimedia.org/wikipedia/commons/transcoded/${k[0]}/${k.slice(0,2)}/${q}/${q}.mp3`};
+function med(x){const m=MED[x.id],o=m?{b:m[0],a:m[1]?mp3(m[1]):"",ac:m[2],h:m[3]?m.slice(3):null}:{};const s=S.med[x.id];if(s)for(const k in s)if(s[k]!=null)o[k]=s[k];return o}
+const satzUrl=i=>`https://audio.tatoeba.org/sentences/eng/${i}.mp3`;
+// Foto: "a/ab/Datei.jpg|Urheber, Lizenz|150". n ist die Breite, in der Wikimedia es liefern soll
+const fotoT=b=>{const [p,q,v]=String(b).split("|");return{o:p.slice(0,5),n:encodeURIComponent(p.slice(5)),q:q||"Wikimedia Commons",r:Math.min(1.7,Math.max(.62,parseInt(v)/100||1.5)),k:/k$/.test(v||"")}};
+const fotoUrl=(b,n)=>{const f=fotoT(b);return `https://upload.wikimedia.org/wikipedia/commons/thumb/${f.o}${f.n}/${n>500&&f.k?500:n}px-${f.n}`};
+// Fotos der nächsten Karte schon laden, dann ist sie sofort vollständig
+const vorab=x=>{if(x)(med(x).b||[]).slice(0,3).forEach(b=>{new Image().src=fotoUrl(b,960)})};
+const AKZ={UK:"britisch",US:"amerikanisch",AU:"australisch",CA:"kanadisch"};
+// Steht im Akzentfeld „US|fed up“, dann ist nur dieser Teil der Wendung aufgenommen
+const tonB=(u,t,ak)=>{const [ac,nur]=String(ak||"").split("|");return `<button class="ton" data-act="ton" data-id="${esc(u)}" aria-label="${t}${AKZ[ac]?", "+AKZ[ac]:""}${nur?", nur „"+esc(nur)+"“":""}" title="${AKZ[ac]||t}"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>${ac||""}${nur?`<span class="nur">„${esc(nur)}“</span>`:""}</button>`};
+let laut=null;
+function spiel(b){const an=document.querySelector(".ton.an");if(an)an.classList.remove("an");if(laut){laut.pause();if(laut.b===b){laut=null;return}}
+ const a=laut=new Audio(b.dataset.id);a.b=b;b.classList.add("an");const aus=()=>{b.classList.remove("an");if(laut===a)laut=null};a.onended=aus;a.onerror=()=>{aus();b.title="Aufnahme gerade nicht erreichbar";b.style.opacity=.5};const p=a.play();if(p)p.catch(aus)}
+// Cambridge und YouGlish öffnen: dort gibt es das Wort mit weiteren Aufnahmen
+const linkW=w=>WB.varianten(w).pop().toLowerCase();
+const cam=w=>"https://dictionary.cambridge.org/dictionary/english-german/"+encodeURIComponent(linkW(w).replace(/['’]/g,"-").replace(/[^a-z0-9-]+/g,"-").replace(/^-+|-+$/g,"")),you=w=>"https://youglish.com/pronounce/"+encodeURIComponent(linkW(w)).replace(/%20/g,"+")+"/english/uk";
+const lk=(u,t,k)=>`<a class="${k||"lk"}" href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`;
+function bilder(l){l=(l||[]).slice(0,3);return l.length?`<div class="bi" style="--r:${fotoT(l[0]).r};--s:${l.reduce((a,b)=>a+fotoT(b).r,0).toFixed(2)}">`+l.map(b=>{const f=fotoT(b);return `<figure style="--r:${f.r}"><img src="${esc(fotoUrl(b,960))}" alt="" onerror="this.parentNode.remove()"><figcaption>${lk("https://commons.wikimedia.org/wiki/File:"+f.n,"Foto: "+esc(f.q),"")}</figcaption></figure>`}).join("")+`</div>`:""}
+const kz=(x,m,k)=>`<div class="kz"><div class="wz"><div class="word">${esc(x.w)}</div>${m.a?tonB(m.a,"Wort anhören",m.ac):""}</div>${k||""}</div>`;
+const kannB=`<button class="sec kb" data-act="kann">✓ Kann ich schon</button>`;
+function kopf(x,m){return `<div class="mut">${[x.ipa?esc(x.ipa):"",x.t?`<span class="badge">${esc(x.t)}</span>`:"",m.a?"":lk(you(x.w),"Anhören bei YouGlish")].filter(Boolean).join(" · ")}</div>
+ <div class="def">${esc(x.d)}</div><div class="mut">Deutsch: ${esc(x.de||"–")}${x.auto?' <span class="near">(automatisch übersetzt, bitte prüfen)</span>':""}</div>${x.ex?`<div class="ex">${x.exa?tonB(satzUrl(x.exa),"Satz anhören"):""}<span>${esc(x.ex)}${x.exd?`<span class="tr">${esc(x.exd)}</span>`:""}</span></div>`:""}${m.h&&!x.exa?`<div class="ex hs">${tonB(satzUrl(m.h[0]),"Satz anhören")}<span>${esc(m.h[1])}${m.h[2]?`<span class="tr">${esc(m.h[2])}</span>`:""}</span></div>`:""}`}
 function own(x){return `<div class="lab">Dein eigener Satz mit persönlichem Bezug</div><textarea data-own="${x.id}" placeholder="Schreibe einen Satz, der etwas mit deinem Leben zu tun hat.">${esc(S.own[x.id]||"")}</textarea>`}
-function full(x){return `<div class="fu"><div class="fa"><div class="word">${esc(x.w)}</div><div class="mut">${esc(x.ipa)} · <span class="badge">${esc(x.t)}</span></div>
- <div class="def">${esc(x.d)}</div><div class="mut">Deutsch: ${esc(x.de)}</div><div class="ex">${esc(x.ex)}</div></div><div class="fb">${net(x)}</div><div class="fc">${own(x)}</div></div>`}
+function full(x,k){const m=med(x),l=(m.b||[]).slice(0,3);return `<div class="fu">${kz(x,m,k)}<div class="fa">${kopf(x,m)}</div><div class="fb">${net(x)}</div><div class="fc n${l.length}">${bilder(l)}<div class="es">${own(x)}</div></div></div>`}
 function dots(id){const b=(S.prog[id]||{box:0}).box;let h='<span class="dots">';for(let i=1;i<=5;i++)h+=`<i class="${i<=b?"f":""}"></i>`;return h+"</span>"}
 function render(){
- $("#nav").innerHTML=[["learn","Lernen"],["lex","Lexikon"],["ex","Üben"],["add","Neue Unit"]].map(([k,l])=>`<button class="${tab===k&&!open?"on":""}" data-act="tab" data-id="${k}">${l}</button>`).join("");
+ $("#nav").innerHTML=[["learn","Lernen"],["lex","Lexikon"],["ex","Üben"],["add","Neue Wörter"]].map(([k,l])=>`<button class="${tab===k&&!open?"on":""}" data-act="tab" data-id="${k}">${l}</button>`).join("");
  let h="";
- if(open){const x=byId(open);h=`<button class="sec" data-act="back">Zurück</button><div class="card">${full(x)}</div>`}
+ if(open)h=vWort(byId(open));
  else if(tab==="learn")h=vLearn();
  else if(tab==="lex")h=`<h1>Lexikon</h1><input type="text" id="q" placeholder="Wort suchen (Englisch oder Deutsch)"><div id="list"></div>`;
  else if(tab==="ex")h=vEx();
  else h=vAdd();
  $("#app").innerHTML=h;if(tab==="lex"&&!open)list("")}
+const zurueck=()=>letzt&&byId(letzt.k)?`<div class="info mut" role="status"><span>„${esc(byId(letzt.k).w)}“ ist aussortiert.</span><button class="sec" data-act="zur">Rückgängig</button></div>`:"";
 function vLearn(){
  const n=S.words.length,d=due().length,k=S.words.filter(x=>(S.prog[x.id]||{box:0}).box>=3).length;
  if(sess&&sess.q.length){const x=byId(sess.q[0]);
-  if(!sess.rev)return `${prog()}<div class="card"><span class="badge">${esc(x.t)}</span><div class="def">${esc(x.d)}</div><div class="mut">Welches Wort oder welche Wendung ist gemeint? Rufe sie erst aus dem Gedächtnis ab.</div></div><div class="act"><button class="full" data-act="rev">Antwort zeigen</button></div>`;
-  return `${prog()}<div class="card">${full(x)}</div><div class="row act"><button class="bad" data-act="no">Nochmal</button><button class="ok" data-act="yes">Gewusst</button></div>`}
- if(sess){const s=streak();msg="Runde geschafft: "+sess.total+" Karten, "+sess.first+" davon beim ersten Versuch ("+Math.round(sess.first/sess.total*100)+" %). Serie: "+s+(s===1?" Tag":" Tage")+".";sess=null}
- return `<h1>Vocabulary</h1>${syLine()}${msg?`<div class="card">${esc(msg)}</div>`:""}
- <div class="dg"><div class="dl"><div style="margin:12px 0"><button class="full" data-act="start" ${d?"":"disabled style=opacity:.5"}>${d?"Lernen starten ("+d+" fällig)":"Heute nichts fällig"}</button></div>
+  if(!sess.rev){vorab(x);vorab(byId(sess.q[1]))}if(!sess.rev)return `${prog()}${zurueck()}<div class="card"><div class="kz"><span class="badge">${esc(x.t||"Wort")}</span>${kannB}</div><div class="def">${esc(x.d||x.de)}</div><div class="mut">Welches Wort oder welche Wendung ist gemeint? Rufe sie erst aus dem Gedächtnis ab.</div></div><div class="act"><button class="full" data-act="rev">Antwort zeigen</button></div>`;
+  return `${prog()}<div class="card">${full(x,kannB)}</div><div class="row act"><button class="bad" data-act="no">Nochmal</button><button class="ok" data-act="yes">Gewusst</button></div>`}
+ if(sess){fin={n:sess.total,f:sess.first,t:heute().t};sess=null}
+ const h=heute(),l=rest(),w=Math.min(MEHR,d),s=streak();if(fin&&fin.t!==h.t)fin=letzt=null;
+ const nochB=k=>`<button class="${k}" data-act="mehr">Noch ${w} lernen</button>`,mb="margin:12px 0";
+ return `<h1>Vocabulary</h1>${syLine()}${zurueck()}${msg?`<div class="card">${esc(msg)}</div>`:""}
+ <div class="dg"><div class="dl">${fin&&!l?`<div class="card" style="${mb}"><b class="gr">Geschafft! ${fin.n} ${fin.n===1?"Wort":"Wörter"} gelernt.</b><p class="mut" style="margin:4px 0 0">${fin.f} davon beim ersten Versuch. Serie: ${s} ${s===1?"Tag":"Tage"}.</p>${w?`<p style="margin:12px 0 0">Lust auf ${w} weitere?</p><div class="row">${nochB("")}<button class="sec" data-act="reicht">Für heute reicht es</button></div>`:`<p style="margin:12px 0 0">Für heute ist alles gelernt.</p>`}</div>`:
+ `<div style="${mb}">${l?`<button class="full" data-act="start">${h.ok?"Weiterlernen (noch "+l+")":"Lernen starten ("+l+(l===1?" Wort":" Wörter")+")"}</button>`:w?`<p style="margin:0 0 10px"><b>Deine Portion für heute ist geschafft.</b></p>${nochB("sec full")}`:`<button class="full" disabled style=opacity:.5>Für heute ist alles gelernt</button>`}</div>`}
  ${dash()}</div></div>`}
 function list(q){q=q.toLowerCase();const a=S.words.filter(x=>!q||x.w.toLowerCase().includes(q)||x.de.toLowerCase().includes(q));
- $("#list").innerHTML=a.length?a.map(x=>`<div class="item" data-act="go" data-id="${x.id}"><div><b>${esc(x.w)}</b><div class="mut">${esc(x.de)} · Unit ${esc(x.unit||"?")}</div></div>${dots(x.id)}</div>`).join(""):'<p class="mut">Nichts gefunden.</p>'}
-function vAdd(){return `<h1>Neue Unit</h1><div class="card"><p>Schick mir den Screenshot der nächsten Unit im Chat. Ich gebe dir einen Block im JSON-Format zurück. Den fügst du hier ein.</p>
- <textarea id="imp" placeholder='[{"w":"...","t":"idiom","ipa":"/.../","de":"...","d":"...","ex":"...","syn":[],"ant":[],"rel":[],"fam":[],"col":[],"reg":""}]'></textarea>
- <div class="row"><button data-act="imp">Wörter hinzufügen</button></div><p class="mut" id="impmsg">${esc(msg)}</p></div>
+ $("#list").innerHTML=a.length?a.map(x=>`<div class="item" data-act="go" data-id="${x.id}"><div><b>${esc(x.w)}</b><div class="mut">${esc(x.de)} · ${x.unit==="eigene"?"Eigenes Wort":"Unit "+esc(x.unit||"?")}</div></div>${dots(x.id)}</div>`).join(""):'<p class="mut">Nichts gefunden.</p>'}
+/* Detailansicht im Lexikon, eigene Wörter lassen sich hier ändern und löschen */
+let ed=null,bp=null,weg=false; // ed: {x:Kopie mit Änderungen}, bp: Bildauswahl
+function vWort(x){const e=x.unit==="eigene";return `<div class="dt"><button class="sec" data-act="back">Zurück</button>${ed?`<div class="card">${formular(ed.x)}<div class="row"><button data-act="wsp">Speichern</button><button class="sec" data-act="wab">Abbrechen</button></div></div>`:
+ bp?auswahl(x):`<div class="card">${full(x,(S.prog[x.id]||{}).k?`<span class="kw"><span class="good">✓ Kann ich schon</span><button class="sec kb" data-act="wieder">Wieder lernen</button></span>`:kannB)}</div><div class="rw">${lk(cam(x.w),"Cambridge Dictionary","btn sec")}${lk(you(x.w),"YouGlish","btn sec")}<button class="sec" data-act="bw">${(med(x).b||[]).length?"Foto ändern":"Foto aussuchen"}</button>${e?`<button class="sec" data-act="wed">Bearbeiten</button>${weg?`<button class="bad" data-act="wlj">Wirklich löschen</button><button class="sec" data-act="wln">Behalten</button>`:`<button class="bad" data-act="wlo">Löschen</button>`}`:""}</div>`}</div>`}
+const ARTEN=["","noun","verb","adjective","adverb","phrasal verb","idiom","phrase"];
+function formular(x){const f=(k,n,t)=>`<label>${n}${t?`<textarea data-f="${k}" lang="${k==="exd"?"de":"en"}">${esc(x[k]||"")}</textarea>`:`<input type="text" data-f="${k}" value="${esc(x[k]||"")}">`}</label>`;
+ return `<div class="fm">${f("w","Englisch")}${f("de","Deutsch")}${f("d","Definition auf Englisch",1)}${f("ex","Beispielsatz",1)}<label>Wortart <select data-f="t">${ARTEN.concat(ARTEN.includes(x.t||"")?[]:[x.t]).map(t=>`<option value="${esc(t)}" ${t===(x.t||"")?"selected":""}>${esc(t||"keine Angabe")}</option>`).join("")}</select></label></div>`}
+// Bildauswahl für ein Wort im Lexikon oder für das gerade nachgeschlagene
+function auswahl(x){const l=bp.wahl;return `<div class="card"><b>Foto für „${esc(x.w)}“</b><p class="mut" style="margin:4px 0 0">Tippe auf ein Foto, um es zu nehmen oder wieder abzuwählen. Bis zu drei Fotos sind möglich.</p>
+ <div class="th">${bp.kand.map((b,i)=>`<button data-act="bt" data-id="${i}" class="${l.includes(b)?"on":""}" aria-pressed="${l.includes(b)}" aria-label="Foto ${i+1}"><img src="${esc(fotoUrl(b,250))}" alt="" loading="lazy" onerror="this.parentNode.remove()"></button>`).join("")}</div>
+ <p class="mut" role="status" style="margin:0">${bp.go?"Suche Fotos …":bp.kand.length?"":"Nichts gefunden. Suche mit einem anderen Wort."}</p>
+ <div class="sr"><input type="text" id="bq" placeholder="Anderes Wort, deutsch oder englisch" value="${esc(bp.q||"")}" enterkeyhint="search"><button class="sec" data-act="bs">Suchen</button></div><div class="row"><button data-act="bf">Fertig</button></div></div>`}
+async function bpStart(x,wahl,set){bp={wahl:wahl.slice(),kand:wahl.slice(),q:"",go:true,set};const mein=bp,neu=l=>{if(bp!==mein)return;mein.kand=mein.kand.concat(l.filter(b=>!mein.kand.includes(b)));bpZeig()};bpZeig();
+ await WB.bilderZu(x,true).then(r=>neu(r.kand)).catch(()=>{});mein.go=false;if(bp===mein)bpZeig()}
+function bpZeig(){const q=$("#bq");if(q&&bp)bp.q=q.value;if(open)render();else nzeig()}
+async function bpSuche(){const q=($("#bq")||{}).value||"";if(!q.trim()||!bp)return;const mein=bp;mein.q=q;mein.go=true;mein.kand=mein.wahl.slice();bpZeig();const l=await WB.bildSuche(q.trim()).catch(()=>[]);if(bp!==mein)return;mein.go=false;mein.kand=mein.wahl.concat(l.filter(b=>!mein.wahl.includes(b)));bpZeig()}
+
+/* Eigenes Wort: tippen, nachschlagen, Bedeutung wählen, übernehmen */
+const LEERW=()=>({q:"",z:"",r:null,i:0,e:null,ed:false});let nw=LEERW(),nn=0;
+const inLex=w=>{const k=t=>WB.varianten(t).pop().toLowerCase();return S.words.filter(x=>k(x.w)===k(w))};
+const herk=x=>x.unit==="eigene"?"als eigenes Wort":"Unit "+esc(x.unit||"?");
+function vNeu(){const z=nw.z,r=nw.r,wd=(t,a)=>`<button class="sec" data-act="${a||"nvs"}" data-id="${esc(t)}" style="padding:7px 13px">${esc(t)}</button>`;let h="";
+ if(z==="go")h=`Schlage „${esc(nw.q)}“ nach …`;
+ else if(z==="netz")h=`Das Wörterbuch ist gerade nicht erreichbar. Prüfe dein Internet und tippe noch einmal auf Nachschlagen.</p><div class="rw">${`<button class="sec" data-act="nse">Selbst ausfüllen</button>`}</div><p>`;
+ else if(z==="leer")h=`„${esc(nw.q)}“ steht nicht im Wörterbuch.${r.sug.length?" Meintest du:":" Prüfe die Schreibweise."}</p><div class="rw">${r.sug.map(t=>wd(t)).join("")}<button class="sec" data-act="nse">Selbst ausfüllen</button></div><p>`;
+ else if(z==="doppelt")h=`„${esc(nw.alt.w)}“ ist schon in deinem Lexikon (${herk(nw.alt)}).</p><div class="rw"><button class="sec" data-act="go" data-id="${nw.alt.id}">Ansehen</button><button class="sec" data-act="nwd">Andere Bedeutung suchen</button></div><p>`;
+ else if(z==="ok")h=`<span class="good">„${esc(nw.alt.w)}“ ist in deinem Lexikon. Es kommt in einer der nächsten Lernrunden dran.</span></p><div class="rw"><button class="sec" data-act="go" data-id="${nw.alt.id}">Ansehen</button></div><p>`;
+ else if(z==="da"&&r){if(r.von)h=`„${esc(r.von)}“ ist eine Form von „${esc(r.w)}“. `;if(r.teil)h+=`Das hier steht im Wörterbuch unter „${esc(r.teil)}“. `;if(r.auch&&r.auch.length)h+=`„${esc(r.w)}“ ist auch eine Form von „${esc(r.auch[0])}“.</p><div class="rw">${r.auch.map(t=>wd(t)).join("")}</div><p>`}
+ return `<div class="card"><b>Eigenes Wort</b><p class="mut" style="margin:4px 0 0">Tippe ein englisches Wort oder eine Wendung ein. Übersetzung, Definition, Beispielsatz, Foto und Aussprache sucht die App für dich.</p>
+ <div class="sr"><input type="text" id="ew" lang="en" value="${esc(nw.q)}" placeholder="z. B. reaper" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-label="Englisches Wort"><button data-act="nsu" ${z==="go"?"disabled style=opacity:.5":""}>Nachschlagen</button></div>${h?`<div class="nm" role="status"><p style="margin:12px 0 0">${h}</p></div>`:""}</div>
+ ${z==="da"&&r&&r.s.length>1?`<div class="bd"><b>Welche Bedeutung meinst du?</b>${r.s.map((e,i)=>`<button class="b ${i===nw.i?"on":""}" data-act="nbd" data-id="${i}" aria-pressed="${i===nw.i}"><b>${e.w!==r.w?esc(e.w)+": ":""}${esc(e.de&&!e.auto?e.de:e.d)}</b><span>${esc(e.t)}${e.de&&!e.auto?" · "+esc(e.d):" · ohne Übersetzung im Wörterbuch"}</span></button>`).join("")}</div>`:""}
+ ${z==="da"?`<p class="src">Quellen: Wiktionary (CC BY-SA 4.0), Tatoeba (CC BY 2.0 FR), MyMemory, Wikipedia, Wikimedia Commons. Dein Wort wird zum Nachschlagen an diese Dienste geschickt.</p>`:""}`}
+function vRechts(){const e=nw.z==="da"?nw.e:null;if(!e)return `<div class="card"><b>Neue Unit</b><p class="mut" style="margin:4px 0 10px">Schick mir den Screenshot der nächsten Unit im Chat. Ich gebe dir einen Block im JSON-Format zurück. Den fügst du hier ein. Fotos und Aufnahmen sucht die App danach selbst.</p>
+ <textarea id="imp" placeholder='[{"w":"...","t":"idiom","ipa":"/.../","de":"...","d":"...","ex":"...","syn":[],"ant":[],"rel":[],"fam":[],"col":[],"reg":"","bild":["salt shaker","doubt"]}]'></textarea>
+ <div class="row"><button data-act="imp">Wörter hinzufügen</button></div><p class="mut" id="impmsg" style="margin:8px 0 0">${esc(msg)}</p></div>
  <div class="card"><b>Sicherung</b>${syLine()}<p class="mut" id="bktxt">${bkTxt()}</p>
  <div class="row"><button data-act="fexp">Backup als Datei speichern</button><label class="btn sec">Backup aus Datei laden<input type="file" id="bfile" accept=".json,application/json,text/plain"></label></div>
- <p class="mut" id="bmsg">${esc(bmsg)}</p>
+ <p class="mut" id="bmsg" style="margin:8px 0 0">${esc(bmsg)}</p>
  <details><summary class="mut">Alternative: als Text kopieren oder einfügen</summary>
  <div class="row"><button class="sec" data-act="exp">Backup kopieren</button><button class="sec" data-act="rst">Backup einfügen</button></div>
- <p class="mut">Zum Einfügen den Text oben in das große Feld setzen.</p></details></div><p class="mut">Fassung 3 vom 23.12.2026</p>`}
+ <p class="mut">Zum Einfügen den Text oben in das große Feld setzen.</p></details></div>
+ <details style="margin:0"><summary class="mut">Quellen der Fotos und Aufnahmen</summary><p class="src" style="margin-top:6px">Fotos: Wikimedia Commons. Urheber und Lizenz stehen auf jedem Foto, ein Tipp darauf öffnet die Seite dazu. Wortaufnahmen: Wikimedia Commons, CC BY-SA. Satzaufnahmen: Tatoeba, meist gesprochen von CK (Charles Kelly), CC BY-NC-ND 3.0.</p></details><p class="mut" style="margin:0">Fassung 5 vom 24.12.2026</p>`;
+ if(bp)return auswahl(e);
+ if(nw.ed)return `<div class="card">${formular(e)}</div><div class="row act"><button data-act="nok">Ins Lexikon übernehmen</button><button class="sec" data-act="nab">Abbrechen</button></div>`;
+ const m=e.med||{};return `<div class="card">${kz(e,m)}${kopf(e,m)}${e.sx&&e.sx.length>1?`<button class="sec" data-act="nsz" style="padding:6px 13px;font-size:.88rem">Anderer Satz</button>`:""}${e.fertig?"":`<p class="mut" role="status" style="margin:8px 0 0">Fotos, Aufnahmen und Synonyme werden geladen …</p>`}${!e.ex&&e.fertig?`<p class="mut" style="margin:8px 0 0">Kein passender Beispielsatz gefunden. Unter „Bearbeiten“ kannst du einen eintragen.</p>`:""}<div class="pv">${bilder(m.b)}<div class="rw"><button class="sec" data-act="nbw">${(m.b||[]).length?"Foto ändern":"Foto aussuchen"}</button>${lk(cam(e.w),"Cambridge Dictionary","btn sec")}</div></div>${net(e)}</div>
+ <div class="row act dr3"><button data-act="nok">Ins Lexikon übernehmen</button><button class="sec" data-act="ned">Bearbeiten</button><button class="sec" data-act="nab">Abbrechen</button></div>`}
+function vAdd(){return `<h1>Neue Wörter</h1><div class="nw"><div id="nl">${vNeu()}</div><div id="nr">${vRechts()}</div></div>`}
+function nzeig(){if(tab!=="add"||open||!$("#nl"))return;$("#nl").innerHTML=vNeu();$("#nr").innerHTML=vRechts()}
+async function nsuch(q,trotzdem){q=String(q||"").trim();if(!q){const e=$("#ew");if(e)e.focus();return}const mein=++nn;bp=null;nw=LEERW();nw.q=q;const da=trotzdem?[]:inLex(q);if(da.length){nw.z="doppelt";nw.alt=da[0];nzeig();return}
+ nw.z="go";nzeig();let r;try{r=await WB.suche(q)}catch(e){if(mein===nn){nw.z="netz";nzeig()}return}if(mein!==nn)return;nw.r=r;if(r.leer||!r.s.length){r.leer=true;r.sug=r.sug||[];nw.z="leer";nzeig();return}
+ nw.z="da";nwahl(0)}
+function nwahl(i){nw.i=i;const e=nw.e=nw.r.s[i];bp=null;nw.ed=false;if(!e.p){e.syn=e.syn||[];e.p=Promise.all([WB.mehr(e).catch(()=>{e.fertig=true}),WB.medien(e,true).then(m=>{e.med=Object.assign(m||{},e.med)}).catch(()=>{})]).then(()=>{if(nw.e===e&&!nw.ed&&!bp)nzeig()})}nzeig()}
+const FELD=["w","t","ipa","de","d","ex","exd","exa","syn","ant","rel","fam","col","reg","auto"];
+// Lückentext aus den gefundenen Sätzen bauen, möglichst nicht aus dem Satz auf der Karte
+function luecken(x,sx){const F=x.fo||[],l=(sx||[]).filter(q=>q.g>=1.7&&q.en!==x.ex&&q.en.length>17).slice(0,3).map(q=>q.en),r=l.concat(l.length?[]:[x.ex]).filter(Boolean).map(t=>WB.luecke(t,F)).filter(Boolean);return r.length?r:undefined}
+function nok(){const e=nw.e;if(!e||!String(e.w).trim()||!(e.d||e.de)){return}let id=slug(e.w),n=2;while(byId(id))id=slug(e.w)+"-"+n++;const x={id,unit:"eigene"};FELD.forEach(k=>{if(e[k]!=null&&e[k]!=="")x[k]=copy(e[k])});["syn","ant","rel","fam","col"].forEach(k=>{x[k]=x[k]||[]});["w","t","ipa","de","d","ex","reg"].forEach(k=>{x[k]=x[k]||""});
+ x.fo=(e.F||[x.w]).slice(0,10);x.cl=luecken(x,e.sx);S.words.push(x);const m=e.med||{};S.med[id]={b:m.b||[],a:m.a||"",ac:m.ac||"",h:null,t:Date.now(),fest:!!m.fest};save();
+ if(!e.fertig&&e.p)e.p.then(()=>{const y=byId(id);if(!y)return;["syn","ant","fam","col"].forEach(k=>{if(!y[k].length)y[k]=copy(e[k]||[])});if(!y.de&&e.de){y.de=e.de;y.auto=e.auto}if(!y.ex&&e.ex){y.ex=e.ex;y.exd=e.exd;y.exa=e.exa}y.cl=y.cl||luecken(y,e.sx);const g=e.med||{},s=S.med[id];if(!s.b.length)s.b=g.b||[];if(!s.a){s.a=g.a||"";s.ac=g.ac||""}save()});
+ nn++;nw=LEERW();nw.z="ok";nw.alt=x;bp=null;nzeig();scrollTo(0,0)}
+// Fehlende Bilder und Aufnahmen für Wörter aus Units nachladen, langsam im Hintergrund
+let mq=false;const offen=x=>{if(MED[x.id])return false;const m=S.med[x.id];return !m||(!m.fest&&!(m.b||[]).length&&!m.a&&Date.now()-(m.t||0)>7*DAY)};
+async function nachladen(){if(mq||navigator.onLine===false)return;mq=true;try{for(;;){const x=S.words.find(offen);if(!x)break;const m=await WB.medien(x,!!x.exa);if(!m)break;delete m.kand;S.med[x.id]=Object.assign(m,(S.med[x.id]||{}).fest?S.med[x.id]:{},{t:Date.now()});keep();mzeig(x.id);await new Promise(r=>setTimeout(r,3200))}}catch(e){}mq=false}
+function mzeig(id){const f=document.activeElement;if(ed||bp||(f&&/^(INPUT|TEXTAREA|SELECT)$/.test(f.tagName)))return;if(open===id||(!open&&tab==="learn"&&sess&&sess.rev&&sess.q[0]===id))render()}
 function setBMsg(t){bmsg=t;const e=$("#bmsg");if(e)e.textContent=t}
 function setMsg(t){msg=t;const e=$("#impmsg");if(e)e.textContent=t}
 document.addEventListener("click",e=>{const t=e.target.closest("[data-act]");if(!t)return;const a=t.dataset.act,id=t.dataset.id;
- if(a==="tab"){tab=id;open=null;msg="";render()}
+ if(a==="ton"){spiel(t);return}
+ if(a==="tab"){tab=id;open=ed=bp=null;weg=false;msg="";if(nw.z==="ok"||nw.z==="doppelt")nw=LEERW();render()}
  else if(a==="mprev"||a==="mnext"){cmo=new Date(cmo.getFullYear(),cmo.getMonth()+(a==="mnext"?1:-1),1);render()}
  else if(a==="mday"){cdk=(cdk===id)?null:id;render()}
- else if(a==="go"){open=id;render();scrollTo(0,0)}
- else if(a==="back"){open=null;render()}
- else if(a==="exs"){startEx(id);render()}else if(a==="ms"){ex.sel=+id;render()}else if(a==="mo"){pick(id);render();seeQ()}else if(a==="exc"){chk();render();scrollTo(0,0)}else if(a==="exx"){ex=null;render()}
- else if(a==="start"){const q0=due().sort(()=>Math.random()-.5);sess={q:q0,rev:false,total:q0.length,done:0,first:0,miss:{}};msg="";render()}
+ else if(a==="go"){open=id;ed=bp=null;weg=false;render();scrollTo(0,0)}
+ else if(a==="back"){open=ed=bp=null;weg=false;render()}
+ else if(a==="nsu"){const e=$("#ew");e.blur();nsuch(e.value)}else if(a==="nvs"){nsuch(id)}else if(a==="nwd"){nsuch(nw.q,true)}else if(a==="nbd"){nwahl(+id)}else if(a==="nok")nok()
+ else if(a==="nab"){nn++;nw=LEERW();bp=null;nzeig();scrollTo(0,0)}
+ else if(a==="ned"){nw.ed=true;nw.e.fest=true;nzeig()}
+ else if(a==="nse"){const w=nw.q;nn++;nw=LEERW();nw.q=w;nw.z="da";nw.r={w,s:[],sug:[]};nw.e={w,t:"",ipa:"",de:"",d:"",ex:"",syn:[],ant:[],rel:[],fam:[],col:[],reg:"",sx:[],F:[w],fertig:true,med:{}};nw.ed=true;nzeig()}
+ else if(a==="nsz"){const e=nw.e;e.sn=((e.sn||Math.max(0,e.sx.findIndex(q=>q.en===e.ex)))+1)%e.sx.length;const q=e.sx[e.sn];e.ex=q.en;e.exd=q.de;e.exa=q.a;e.fest=true;nzeig()}
+ else if(a==="nbw"){const e=nw.e;e.med=e.med||{};bpStart(e,e.med.b||[],l=>{e.med.b=l;e.med.fest=true})}
+ else if(a==="bw"){const x=byId(open);bpStart(x,med(x).b||[],l=>{S.med[x.id]=Object.assign(S.med[x.id]||{},{b:l,fest:true,t:Date.now()});save()})}
+ else if(a==="bt"){const b=bp.kand[+id],i=bp.wahl.indexOf(b);if(i>=0)bp.wahl.splice(i,1);else{bp.wahl.push(b);if(bp.wahl.length>3)bp.wahl.shift()}bp.set(bp.wahl.slice());bpZeig()}
+ else if(a==="bs"){$("#bq").blur();bpSuche()}else if(a==="bf"){bp=null;if(open)render();else nzeig()}
+ else if(a==="wed"){ed={x:copy(byId(open))};render()}else if(a==="wab"){ed=null;render()}
+ else if(a==="wsp"){const x=byId(open),n=ed.x;if(!String(n.w).trim())return;if(n.ex!==x.ex){n.exd="";n.exa=0;const l=WB.luecke(n.ex,(n.fo||[]).concat(n.w));if(l)n.cl=[l].concat((n.cl||[]).filter(q=>q[0]!==l[0])).slice(0,3)}if(n.de!==x.de)delete n.auto;Object.assign(x,n);if(!n.auto)delete x.auto;ed=null;save();render()}
+ else if(a==="wlo"){weg=true;render()}else if(a==="wln"){weg=false;render()}
+ else if(a==="wlj"){const k=open;S.words=S.words.filter(x=>x.id!==k);delete S.prog[k];delete S.own[k];delete S.ownT[k];delete S.med[k];if(sess&&sess.q.includes(k)){sess.q=sess.q.filter(q=>q!==k);sess.total--;if(!sess.q.length)sess=null}open=null;weg=false;save();render()}
+ else if(a==="exs"){startEx(id);render()}else if(a==="bank"){ex.show=!ex.show;$(".bank").outerHTML=bank()}else if(a==="ms"){ex.sel=+id;render()}else if(a==="mo"){pick(id);render();seeQ()}else if(a==="exc"){chk();render();scrollTo(0,0)}else if(a==="exx"){ex=null;render()}
+ else if(a==="start"){runde(rest());render();scrollTo(0,0)}
+ else if(a==="mehr"){const h=heute();h.ziel=h.ok+MEHR;runde(MEHR);save();render();scrollTo(0,0)}else if(a==="reicht"){fin=letzt=null;render()}
+ else if(a==="kann"){const k=open||sess.q[0],v=S.prog[k];letzt=open?null:{k,alt:v?copy(v):null};S.prog[k]={box:5,due:Date.now()+3650*DAY,t:Date.now(),k:1,vor:v?v.box||0:0};if(!open){sess.q.shift();sess.done++;heute().ok++;sess.rev=false}save();render();scrollTo(0,0)}
+ else if(a==="zur"){const k=letzt.k;if(letzt.alt)S.prog[k]=Object.assign(letzt.alt,{t:Date.now()});else delete S.prog[k];const h=heute();h.ok=Math.max(0,h.ok-1);if(sess){sess.q.unshift(k);sess.done--;sess.rev=false}letzt=null;save();render()}
+ else if(a==="wieder"){const p=S.prog[open];S.prog[open]={box:p.vor||0,due:Date.now(),t:Date.now()};save();render()}
  else if(a==="rev"){sess.rev=true;render();scrollTo(0,0)}
  else if(a==="yes"||a==="no"){const k=sess.q.shift(),p=S.prog[k]||{box:0};bump(1);
-  if(a==="yes"){p.box=Math.min(5,(p.box||0)+1);p.due=Date.now()+IV[p.box]*DAY;sess.done++;if(!sess.miss[k])sess.first++}else{p.box=0;p.due=Date.now();sess.miss[k]=1;sess.q.push(k)}
-  S.prog[k]=p;save();sess.rev=false;render();scrollTo(0,0)}
+  // Nicht gewusst: nur eine Stufe zurück, egal wie oft in dieser Runde. Danach zählt das Wissen in derselben Runde nicht als Aufstieg.
+  if(a==="yes"){p.box=sess.miss[k]?Math.max(1,p.box||0):Math.min(5,(p.box||0)+1);p.due=Date.now()+IV[p.box]*DAY;sess.done++;heute().ok++;if(!sess.miss[k])sess.first++}else{if(!sess.miss[k])p.box=Math.max(0,(p.box||0)-1);p.due=Date.now();sess.miss[k]=1;sess.q.push(k)}
+  p.t=Date.now();letzt=null;S.prog[k]=p;save();sess.rev=false;render();scrollTo(0,0)}
  else if(a==="imp"){try{const arr=JSON.parse($("#imp").value.replace(/```json|```/g,""));let n=0;const u=Math.max(1,...S.words.map(x=>+x.unit||1))+1; // ein Block = eine Unit
   (Array.isArray(arr)?arr:[arr]).forEach(o=>{if(!o||!o.w||!o.d)return;const id=slug(o.w);if(byId(id))return;
-   S.words.push({id,w:o.w,t:o.t||"",ipa:o.ipa||"",de:o.de||"",d:o.d,ex:o.ex||"",syn:o.syn||[],ant:o.ant||[],rel:o.rel||[],fam:o.fam||[],col:o.col||[],reg:o.reg||"",cl:o.cl,sc:o.sc,unit:o.unit||u});n++});
-  save();setMsg(n+" neue Wörter hinzugefügt. Sie sind jetzt im Lernen fällig.");$("#imp").value=""}catch(err){setMsg("Das Format passt nicht. Kopiere den kompletten Block, den ich dir gegeben habe.")}}
+   S.words.push({id,w:o.w,t:o.t||"",ipa:o.ipa||"",de:o.de||"",d:o.d,ex:o.ex||"",syn:o.syn||[],ant:o.ant||[],rel:o.rel||[],fam:o.fam||[],col:o.col||[],reg:o.reg||"",cl:o.cl,sc:o.sc,bild:o.bild,unit:o.unit||u});n++});
+  save();setMsg(n+" neue Wörter hinzugefügt. Sie kommen jetzt nach und nach im Lernen dran."+(n?" Fotos und Aufnahmen kommen in den nächsten Minuten dazu, solange die App offen ist.":""));$("#imp").value="";nachladen()}catch(err){setMsg("Das Format passt nicht. Kopiere den kompletten Block, den ich dir gegeben habe.")}}
  else if(a==="fexp"){const d=new Date(),p=n=>String(n).padStart(2,"0"),fn="Vocabulary-Backup-"+d.getFullYear()+"-"+p(d.getMonth()+1)+"-"+p(d.getDate())+".json",txt=JSON.stringify(S);
   (async()=>{try{
    if(window.claude&&claude.use){const dl=await claude.use("downloads");if(!dl){setBMsg("Speichern ist hier nicht möglich. Nutze unten die Textvariante.");return}
@@ -297,8 +949,11 @@ document.addEventListener("click",e=>{const t=e.target.closest("[data-act]");if(
 document.addEventListener("change",e=>{const t=e.target;if(t.id!=="bfile"||!t.files||!t.files[0])return;const f=t.files[0],r=new FileReader();
  r.onload=()=>{try{const o=JSON.parse(String(r.result));if(!o||!Array.isArray(o.words))throw 0;mix(fix(o));save();render();setBMsg("Backup übernommen. Dein Lexikon hat jetzt "+S.words.length+" Wörter.")}catch(err){setBMsg("Diese Datei ist kein gültiges Backup.")}t.value=""};
  r.onerror=()=>setBMsg("Datei konnte nicht gelesen werden.");r.readAsText(f)});
+document.addEventListener("keydown",e=>{if(e.key!=="Enter"||e.isComposing)return;const t=e.target;if(t.id==="ew"){e.preventDefault();t.blur();nsuch(t.value)}else if(t.id==="bq"){e.preventDefault();t.blur();bpSuche()}});
 document.addEventListener("input",e=>{const t=e.target;
- if(t.dataset.cl!=null){ex.ans[t.dataset.cl]=t.value}
+ if(t.dataset.f){const x=ed?ed.x:nw.e;if(x){x[t.dataset.f]=t.value;if(!ed){if(t.dataset.f==="de")x.auto=false;if(t.dataset.f==="ex"){x.exd="";x.exa=0}}}}
+ else if(t.id==="ew"){if(nw.z!=="da")nw.q=t.value}
+ else if(t.dataset.cl!=null){ex.ans[t.dataset.cl]=t.value}
  else if(t.dataset.own){S.own[t.dataset.own]=t.value;S.ownT[t.dataset.own]=Date.now();save(1200)}
  else if(t.id==="q")list(t.value)});
 /* Abgleich zwischen Geräten.
@@ -309,7 +964,8 @@ document.addEventListener("input",e=>{const t=e.target;
      w0,w1…  {list:[wörter]}
    Zusammengeführt wird Eintrag für Eintrag, der neuere gewinnt. Gelöscht wird dabei nie etwas. */
 const copy=x=>JSON.parse(JSON.stringify(x)),flat=x=>JSON.stringify(x,Object.keys(x).sort()),size=x=>new TextEncoder().encode(JSON.stringify(x)).length;
-const pt=p=>(+p.due||0)-(IV[p.box||0]||0)*DAY; // Zeitpunkt des letzten Abrufs
+const pk=b=>{const o={box:b.box||0,due:b.due};if(b.t)o.t=b.t;if(b.k){o.k=1;o.vor=b.vor||0}return o};
+const pt=p=>p.t||(+p.due||0)-(IV[p.box||0]||0)*DAY; // Zeitpunkt des letzten Abrufs
 const newer=(a,b)=>!b||b.due==null||pt(a)>pt(b)||(pt(a)===pt(b)&&(a.box||0)>(b.box||0));
 const join=(a,b)=>{const o=Object.assign({},a);for(const k in b)o[k]=b[k]&&typeof b[k]==="object"&&!Array.isArray(b[k])?join(o[k]||{},b[k]):b[k];return o};
 const wKeys=r=>Object.keys(r).filter(k=>/^w\d+$/.test(k)).sort((a,b)=>a.slice(1)-b.slice(1)),some=o=>Object.keys(o).length>0;
@@ -318,10 +974,11 @@ function mix(o,db){let ch=false;const at={};S.words.forEach((x,i)=>{at[x.id]=i})
  o.words.forEach(x=>{if(!x||!x.w||!/^[a-z0-9äöüß-]+$/.test(x.id))return;const i=at[x.id];
   if(i==null){at[x.id]=S.words.length;S.words.push(copy(x));ch=true}
   else if(db&&flat(x)!==flat(S.words[i])){S.words[i]=copy(x);ch=true}});
- for(const k in o.prog){const b=o.prog[k];if(b&&b.due!=null&&newer(b,S.prog[k])){S.prog[k]={box:b.box||0,due:b.due};ch=true}}
+ for(const k in o.prog){const b=o.prog[k];if(b&&b.due!=null&&newer(b,S.prog[k])){S.prog[k]=pk(b);ch=true}}
  for(const k in o.own){const a=S.own[k]||"",b=o.own[k]||"",ta=S.ownT[k]||0,tb=o.ownT[k]||0;if(a===b)continue;
   if(tb>ta||(!a&&!ta)){S.own[k]=b;S.ownT[k]=tb;ch=true}
   else if(db&&tb===ta&&b){S.own[k]=a.includes(b)?a:b.includes(a)?b:a+"\n"+b;S.ownT[k]=Date.now();ch=true}} // zwei alte Sätze ohne Zeit: beide behalten
+ for(const k in o.med)if(o.med[k]&&(!S.med[k]||(o.med[k].t||0)>(S.med[k].t||0))){S.med[k]=copy(o.med[k]);ch=true}
  for(const d in o.st.dv){const v=S.st.dv[d]=S.st.dv[d]||{},w=o.st.dv[d];for(const g in w)if((+w[g]||0)>(v[g]||0)){v[g]=+w[g];ch=true}S.st.days[d]=tot(v)}
  return ch}
 let col=null,far={},known=false,busy=false,again=false,tmr=0,errs=0,last="",same=0,sy="go";
@@ -332,7 +989,7 @@ const bkTxt=()=>sy==="loc"?"Um auf einem anderen Gerät weiterzulernen, speicher
 function setSy(k){if(k===sy)return;sy=k;const e=$("#sync"),b=$("#bktxt");if(e)e.innerHTML=syIn();if(b)b.textContent=bkTxt()}
 // Was dieses Gerät hat und die Datenbank noch nicht.
 function diff(){const J=[],p={},d={},o={},f=far.stand||{},rp=f.prog||{},rd=f.days||{},ro=(far.saetze||{}).m||{};
- for(const k in S.prog){const a=S.prog[k];if(a&&a.due!=null&&newer(a,rp[k]))p[k]={box:a.box||0,due:a.due}}
+ for(const k in S.prog){const a=S.prog[k];if(a&&a.due!=null&&newer(a,rp[k]))p[k]=pk(a)}
  for(const k in S.st.dv)for(const g in S.st.dv[k]){const n=S.st.dv[k][g];if(n>((rd[k]||{})[g]||0))(d[k]=d[k]||{})[g]=n}
  for(const k in S.own){const t=S.ownT[k]||0,r=ro[k];if(r?t>(r.t||0):(S.own[k]||t))o[k]={x:S.own[k]||"",t:t}}
  const ks=wKeys(far),h=new Set();ks.forEach(k=>(far[k].list||[]).forEach(x=>h.add(x.id)));const neu=S.words.filter(x=>!h.has(x.id));
@@ -375,9 +1032,10 @@ function listen(){const wait=setTimeout(()=>{if(!known)setSy("off")},10000);
 async function connect(){let c=null;
  try{if(window.claude&&claude.use){const [db,user]=await Promise.all([claude.use("db"),claude.use("user")]),id=db&&user?await user.id():null;if(id)c=db.collection("data/users/"+id)}}catch(e){}
  if(!c){setSy("loc");return}col=c;listen()}
-addEventListener("online",()=>{errs=0;soon(500)});addEventListener("pagehide",()=>flush());
+addEventListener("online",()=>{errs=0;soon(500);nachladen()});addEventListener("pagehide",()=>flush());
 document.addEventListener("visibilitychange",()=>{errs=0;flush()});
-load();render();connect();
+if(navigator.standalone||matchMedia("(display-mode:standalone)").matches)document.documentElement.classList.add("app");
+load();render();connect();setTimeout(nachladen,2500);
 if(!window.claude&&navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{});
 // Wird die Seite aktualisiert, während sie offen ist, geht es an derselben Stelle weiter.
 const hot=window.claude&&claude.hot,val=s=>{const e=$(s);return e?e.value:""};
