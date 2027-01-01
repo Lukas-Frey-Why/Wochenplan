@@ -5,7 +5,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.PNG">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mein Wochenplan</title>
-<meta name="claude:search" content="Persönlicher Wochenplaner mit täglichen Zielen zum Abhaken, Wochen-To-dos mit Später-Liste, Monatskalender mit Lauf- und Lernmarkierungen samt Distanz, Zeit und Pace, Fristen, Gewichtsverlauf in kg oder lbs, Ausgaben und Dankbarkeitseinträgen. Man hakt Aufgaben ab, trägt Arbeitszeiten ein, nutzt einen Fokus-Timer und sieht Serie und Wochenziele in einem leuchtenden Zielring. Dunkles, kartenbasiertes Layout im Jarvis-Stil mit grün leuchtenden Rändern, ähnlich einem Habit-Tracker oder Bullet Journal. Im Monatskalender tippt man einen Tag an, um dessen Aufgaben zu sehen und neue einzutragen.">
+<meta name="claude:search" content="Persönlicher Wochenplaner mit täglichen Zielen zum Abhaken, Wochen-To-dos mit Später-Liste, Monatskalender mit Lauf- und Lernmarkierungen samt Distanz, Zeit und Pace, Fristen, Gewichtsverlauf in kg oder lbs, Ausgaben und Dankbarkeitseinträgen. Man hakt Aufgaben ab, trägt Arbeitszeiten ein, nutzt einen Fokus-Timer und sieht Serie und Wochenziele in einem leuchtenden Zielring. Dunkles, kartenbasiertes Layout im Jarvis-Stil mit grün leuchtenden Rändern, ähnlich einem Habit-Tracker oder Bullet Journal. Ein Tipp auf den Zielring zeigt die Neujahrsvorsätze, auf einen Kalendertag dessen Aufgaben.">
 <style>
 :root{--bg:#faf7f5;--card:#fff;--tx:#2a2325;--mu:#8a7f82;--ac:#1f5c46;--bad:#d64545;--bd:#eadfe2;--ok:#2e9e6b;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a1517;--card:#262022;--tx:#f3ecee;--mu:#a09598;--bd:#3a3235;--ac:#3d8f6b;--bad:#ff7a7a;--ok:#4cc790;color-scheme:dark}}
@@ -337,6 +337,18 @@ h2,.wkh span{text-transform:uppercase;letter-spacing:.14em;font-size:13px!import
 @media (prefers-reduced-motion:reduce){.hud .rot{animation:none}}
 @media (max-width:859px){.tr{flex:1 1 100%;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between}.tr .wcv{flex:1 1 100%;text-align:right;margin-top:-2px}}
 @media (min-width:860px){.cols{margin-top:16px;grid-template-areas:"l t" "l r";grid-template-rows:auto 1fr;row-gap:18px}.cols>.top{grid-area:t;display:block;margin:0}.cols>.top .tw{margin:0}.cols>.colL{grid-area:l}.cols>.colR{grid-area:r}}
+.nyo{position:absolute;border:0;border-radius:50%;background:none;padding:0;cursor:pointer;transition:background .15s;-webkit-tap-highlight-color:transparent}
+@media (hover:hover){.nyo:hover{background:rgba(62,229,138,.06)}}
+.nyo:active{background:rgba(62,229,138,.16)}
+.nyo:focus-visible{outline:2px solid var(--ok);outline-offset:2px}
+#nyx{padding:8px 12px;margin:-8px -10px -8px 0;font-size:24px}
+.nyr{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--bd);cursor:pointer}
+.nyr:last-child{border-bottom:0;padding-bottom:2px}
+.nyr input{width:24px;height:24px;accent-color:var(--ok);flex:none;margin:0}
+.nyr span{flex:1;min-width:0;word-break:break-word}
+.nyr small{display:block;font-size:13px;font-weight:400;margin-top:2px}
+.nyr small:empty{display:none}
+.nyr.done span{color:var(--ok);font-weight:600}
 </style>
 </head>
 <body>
@@ -344,7 +356,7 @@ h2,.wkh span{text-transform:uppercase;letter-spacing:.14em;font-size:13px!import
 <div class="why">❤️ <b>Mein Why:</b> Anfang 30 möchte ich Kinder bekommen. Ich möchte ein Haus und Garten mit Hund und Katze.</div>
 <div class="cols"><div class="top"><div class="tw"><div class="fk" id="fk" role="group" aria-label="Focus Keeper"><div class="fkh"><span id="fkl">Focus Keeper</span><button type="button" class="fkg" id="fkr" aria-label="Timer zurücksetzen" hidden>↺</button><button type="button" class="fkg" id="fkg" aria-label="Zeiten einstellen" aria-expanded="false">⚙︎</button></div><div class="fktk empty" id="fktk"><span id="fktn">⠿ Aufgabe hierher ziehen</span><span id="fktm"></span><button type="button" id="fktx" aria-label="Aufgabe vom Timer lösen" hidden>×</button></div><div class="fkm"><div><div class="fkt" id="fkt">30:00</div><span class="fkd" id="fkd"></span></div><div class="fkc"><button type="button" id="fkb">Start</button><button type="button" class="s2" id="fks" hidden>Pause machen</button></div></div><div class="fkset" id="fkset" hidden><label>Fokus <input id="fkf" type="number" inputmode="numeric" min="1" max="240" aria-label="Fokuszeit in Minuten"> Min.</label><label>Pause <input id="fkbr" type="number" inputmode="numeric" min="1" max="120" aria-label="Pausenzeit in Minuten"> Min.</label><span class="fkpre"><button type="button" data-f="25" data-b="5">25/5</button><button type="button" data-f="30" data-b="5">30/5</button><button type="button" data-f="50" data-b="10">50/10</button><button type="button" data-f="60" data-b="10">60/10</button></span></div><i class="fkp" id="fkp"></i></div><div class="tr"><div class="streak" id="streak">🔥 0</div><label class="wbox"><button type="button" class="wgo" id="wgo" aria-label="Gewichtsverlauf anzeigen">⚖️</button><input id="win" type="number" inputmode="decimal" min="40" max="1100" step="0.1" placeholder="0,0" aria-label="Gewicht in Pfund (lbs)"><button type="button" class="wu" id="wu" aria-label="Einheit wechseln zwischen lbs und kg">lbs</button></label><span class="wcv" id="wcv"></span></div></div></div>
 <div class="colL">
-<div class="hud" id="hud" role="img" aria-label="Ziele diese Woche"></div>
+<div class="hud" id="hud" role="group" aria-label="Ziele diese Woche"></div>
 <div class="sub" id="week"></div>
 <div class="wkb" id="wkb"><div class="wkh"><span>📋 To-dos diese Woche</span><button type="button" class="wklt" id="wklt" aria-label="To-dos für kommende Wochen" aria-expanded="false" title="Kommende Wochen"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M3 9h18M8 2v4M16 2v4M9 15h7M13.5 12.5 16 15l-2.5 2.5"/></svg><b id="wkltn"></b></button><small id="wkc"></small></div><div id="wkl"></div><button type="button" class="wkcar" id="wkcar" hidden></button><div class="wka"><input id="wki" placeholder="Neues To-do für diese Woche …" maxlength="120"><button id="wkbtn" type="button" aria-label="To-do hinzufügen">+</button></div></div>
 <div class="open" id="open" hidden></div>
@@ -426,6 +438,13 @@ h2,.wkh span{text-transform:uppercase;letter-spacing:.14em;font-size:13px!import
 <div class="c1g" id="c1g"></div>
 <div class="rsbt"><button type="button" id="c1ok">✓ Geschafft</button><button type="button" class="s2" id="c1no">✗ Nicht geschafft</button></div>
 <button type="button" class="c1z" id="c1z" hidden>Zurücksetzen</button>
+</div></div>
+<div class="rsb" id="nyb" role="dialog" aria-modal="true" aria-labelledby="nyt" hidden><div class="rs">
+<div class="rsh"><b id="nyt">Become that someone</b><button type="button" class="x" id="nyx" aria-label="Schließen">×</button></div>
+<div class="rsp">Meine New Year’s Resolutions 2027</div>
+<div class="bar"><i id="nyf"></i></div>
+<div class="cnt" id="nyc" role="status"></div>
+<div id="nyl"></div>
 </div></div>
 <div class="wm" id="wm" role="dialog" aria-label="Mein Why" hidden><button class="cl" id="wcl" type="button" aria-label="Schließen">×</button><div id="wim"></div></div>
 <div class="qbar"><div class="ql">Your entire life is built upon how often you keep your own word.</div><div class="qr">Don’t dream of it, work for it.</div></div>
@@ -808,7 +827,7 @@ var WHY=["data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwg
  };
  document.getElementById("bim").onclick=function(){fi.value="";fi.click()};
  function apply(obj){
-  var base={tasks:{},notes:{},wtodo:{},seeded:{},hours:{},grat:{},budget:{},recSeeded:{},weight:{},dl:[],dlSeeded:1,dlSeeded2:1};
+  var base={tasks:{},notes:{},wtodo:{},seeded:{},hours:{},grat:{},budget:{},recSeeded:{},weight:{},dl:[],dlSeeded:1,dlSeeded2:1,nyr:S.nyr||{}};
   S=Object.assign(base,obj.daten);days.forEach(function(d){seedDay(iso(d))});save();
   Array.prototype.forEach.call(document.querySelectorAll("#bud input,#sav input"),function(i){var v=S.budget[i.dataset.k];i.value=(v===undefined||v===null)?"":v});
   upBud();render();try{fkSetIn();fkLoop();ltBadge()}catch(e){}say("Sicherung eingespielt.");
@@ -1222,10 +1241,49 @@ function hudDraw(){
   else if(n.ind==="dots")n.d.forEach(function(st,i){var dx=n.l?tx+4.5+i*13:tx-4.5-(6-i)*13;s+='<circle cx="'+dx+'" cy="'+iy+'" r="4.5" fill="'+(st==="ok"?GR:st==="bad"?RD2:"none")+'" stroke="'+(st==="open"?OP:"none")+'" stroke-width="1.4"><title>'+DL[days[i].getDay()]+': '+(st==="ok"?"geschafft":st==="bad"?"nicht geschafft":"offen")+'</title></circle>'});
   else for(var j=0;j<3;j++){var qx=n.l?tx+6+j*17:tx-6-(2-j)*17,ok=j<n.n;s+='<path d="'+hudHex(qx,iy,6)+'" fill="'+(ok?GR:"none")+'" stroke="'+(ok?GR:OP)+'" stroke-width="1.4"/>'}
  });
- box.innerHTML=s+'</svg>';
+ var rb=R*1.42;
+ box.innerHTML=s+'</svg><button type="button" class="nyo" id="nyo" aria-haspopup="dialog" aria-label="Become that someone: New Year’s Resolutions öffnen" style="left:'+f1(cx-rb)+'px;top:'+f1(cy-rb)+'px;width:'+f1(2*rb)+'px;height:'+f1(2*rb)+'px"></button>';
  box.setAttribute("aria-label","Ziele diese Woche: "+pct+" Prozent. Richtig studieren "+N[0].v+", Lesen "+N[1].v+", Halbmarathon "+N[2].v+", Um 6 Uhr aufstehen "+N[3].v+".");
 }
 if(window.ResizeObserver){var hudRO=new ResizeObserver(function(){hudDraw()});hudRO.observe(document.getElementById("hud"))}else window.addEventListener("resize",hudDraw);
+// New Year's Resolutions: öffnen sich über den Ring "Become that someone". S.nyr merkt sich pro Kennung das Datum, an dem der Haken gesetzt wurde. Kennungen nicht ändern, sonst gehen Haken verloren.
+var NY=[
+ ["bachelor","Den Bachelor mit 1,x abschließen"],
+ ["vocabulary","English Modern Vocabulary Advanced fertig lernen"],
+ ["activate","Activate Advanced Pass C1 fertig lernen"],
+ ["awareness","Language Awareness komplett lernen"],
+ ["app","Vocabulary App fertig"],
+ ["job","Job an einer Schule finden und Praxiserfahrung sammeln"],
+ ["buecher","10 Bücher lesen"],
+ ["gym","3 Mal die Woche ins Gym gehen"],
+ ["halbmarathon","Halbmarathon"]
+];
+S.nyr=S.nyr||{};
+function nyUp(){
+ var n=0,rows=rn$("nyl").children;
+ NY.forEach(function(o,i){
+  var k=S.nyr[o[0]],p=k?k.split("-"):null,r=rows[i];if(k)n++;
+  r.classList.toggle("done",!!k);r.querySelector("input").checked=!!k;
+  r.querySelector("small").textContent=p?"Geschafft am "+(+p[2])+"."+(+p[1])+"."+p[0]:"";
+ });
+ rn$("nyf").style.width=(n/NY.length*100)+"%";
+ rn$("nyc").textContent=n===NY.length?"🎉 Alle "+n+" geschafft – stark!":n+" von "+NY.length+" geschafft";
+}
+function openNY(){
+ var box=rn$("nyl");
+ if(!box.children.length)NY.forEach(function(o){
+  var r=document.createElement("label"),c=document.createElement("input"),s=document.createElement("span");
+  r.className="nyr";c.type="checkbox";c.id="ny-"+o[0];s.textContent=o[1];s.appendChild(document.createElement("small"));
+  c.onchange=function(){if(c.checked)S.nyr[o[0]]=iso(new Date());else delete S.nyr[o[0]];save();nyUp()};
+  r.appendChild(c);r.appendChild(s);box.appendChild(r);
+ });
+ nyUp();rn$("nyb").hidden=false;rn$("nyb").scrollTop=0;document.body.style.overflow="hidden";rn$("nyx").focus();
+}
+function closeNY(){rn$("nyb").hidden=true;document.body.style.overflow="";var b=rn$("nyo");if(b)b.focus({preventScroll:true})}
+rn$("hud").onclick=function(e){if(e.target.closest&&e.target.closest("#nyo"))openNY()};
+rn$("nyx").onclick=closeNY;
+rn$("nyb").onclick=function(e){if(e.target===this)closeNY()};
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!rn$("nyb").hidden)closeNY()});
 ltBadge();
 fkSetIn();fkLoop();
 render();
